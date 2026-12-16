@@ -1678,6 +1678,15 @@
             text-decoration: none;
         }
 
+        html[dir="ltr"] .sys-card::before {
+            right: auto;
+            left: 0;
+            border-radius: 16px 0 0 16px;
+        }
+        html[dir="ltr"] .featured-cta-link .fa-arrow-left {
+            transform: rotate(180deg);
+        }
+
         /* ===== Responsive ===== */
         @media (max-width: 768px) {
             .ai-workflow-strip { grid-template-columns: 1fr 1fr; }
@@ -1708,16 +1717,16 @@
 <nav class="nav" id="nav">
     <a href="#hero" class="nav-logo">
         <span class="dot"></span>
-        م. إدريس فتح الله الهرى
+        <span data-i18n="nav_logo">م. إدريس فتح الله الهرى</span>
     </a>
     <div style="display: flex; align-items: center; gap: 15px;">
         <ul class="nav-links">
-            <li><a href="#about" class="active">نبذة</a></li>
-            <li><a href="#career">المسار الوظيفي</a></li>
-            <li><a href="#training">التدريب</a></li>
-            <li><a href="#systems">الإنجازات</a></li>
-            <li><a href="#skills">المهارات</a></li>
-            <li><a href="#contact">التواصل</a></li>
+            <li><a href="#about" class="active" data-i18n="nav_about">نبذة</a></li>
+            <li><a href="#career" data-i18n="nav_career">المسار الوظيفي</a></li>
+            <li><a href="#training" data-i18n="nav_training">التدريب</a></li>
+            <li><a href="#systems" data-i18n="nav_systems">الإنجازات</a></li>
+            <li><a href="#skills" data-i18n="nav_skills">المهارات</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">التواصل</a></li>
         </ul>
         <button id="lang-toggle" class="lang-toggle-btn" title="Switch Language">
             <i class="fas fa-globe"></i>
@@ -1751,19 +1760,19 @@
         <div class="hero-stats">
             <div class="stat-item">
                 <span class="stat-number" data-target="24">0</span>
-                <span class="stat-label">عاماً من الخبرة</span>
+                <span class="stat-label" data-i18n="stat_exp">عاماً من الخبرة</span>
             </div>
             <div class="stat-item">
                 <span class="stat-number" data-target="7">0</span>
-                <span class="stat-label">منظومات رقمية</span>
+                <span class="stat-label" data-i18n="stat_sys">منظومات رقمية</span>
             </div>
             <div class="stat-item">
                 <span class="stat-number" data-target="5">0</span>
-                <span class="stat-label">دورات دولية</span>
+                <span class="stat-label" data-i18n="stat_intl">دورات دولية</span>
             </div>
             <div class="stat-item">
                 <span class="stat-number" data-target="2">0</span>
-                <span class="stat-label">دورات محلية</span>
+                <span class="stat-label" data-i18n="stat_local">دورات محلية</span>
             </div>
         </div>
 
@@ -1791,30 +1800,30 @@
 <!-- About -->
 <section class="section" id="about">
     <div class="section-header reveal">
-        <div class="section-label"><i class="fas fa-user-tie"></i> نبذة تعريفية</div>
-        <h2 class="section-heading">الملخص المهني</h2>
+        <div class="section-label"><i class="fas fa-user-tie"></i> <span data-i18n="about_lbl">نبذة تعريفية</span></div>
+        <h2 class="section-heading" data-i18n="about_hd">الملخص المهني</h2>
         <div class="section-line"></div>
     </div>
 
     <div class="about-grid">
         <div class="summary-card about-card reveal">
-            <p>
-                مهندس قياسات إشعاعية بخبرة تمتد لأكثر من <strong>24 عاماً</strong> في مجال الرقابة والقياسات الإشعاعية بمؤسسة الطاقة الذرية الليبية. تدرّجت في المناصب القيادية من مهندس إلى مدير إدارة ثم مدير مركز ورئيس مختبر، مع تخصص دقيق في الكشف الإشعاعي وتحليل أطياف أشعة غاما وأجهزة المسح والقياس الإشعاعي. صمّمت ونفّذت <strong>خمس منظومات رقمية متكاملة</strong> لتحويل العمليات الورقية إلى أنظمة رقمية ذكية في المركز.
+            <p data-i18n="about_p">
+                مهندس قياسات إشعاعية بخبرة تمتد لأكثر من <strong>24 عاماً</strong> في مجال الرقابة والقياسات الإشعاعية بمؤسسة الطاقة الذرية الليبية. تدرّجت في المناصب القيادية من مهندس إلى مدير إدارة ثم مدير مركز ورئيس مختبر، مع تخصص دقيق في الكشف الإشعاعي وتحليل أطياف أشعة غاما وأجهزة المسح والقياس الإشعاعي. صمّمت ونفّذت <strong>سبع منظومات رقمية متكاملة</strong> لتحويل العمليات الورقية إلى أنظمة رقمية ذكية في المركز.
             </p>
         </div>
 
         <div class="about-card reveal">
-            <h3><i class="fas fa-graduation-cap"></i> المؤهل العلمي</h3>
-            <div class="sub">كلية العلوم - جامعة بنغازي</div>
-            <p>بكالوريوس فيزياء — 2000</p>
+            <h3><i class="fas fa-graduation-cap"></i> <span data-i18n="edu_hd">المؤهل العلمي</span></h3>
+            <div class="sub" data-i18n="edu_sub">كلية العلوم - جامعة بنغازي</div>
+            <p data-i18n="edu_p">بكالوريوس فيزياء — 2000</p>
         </div>
 
         <div class="about-card reveal">
-            <h3><i class="fas fa-microscope"></i> مجال الخبرة</h3>
+            <h3><i class="fas fa-microscope"></i> <span data-i18n="exp_hd">مجال الخبرة</span></h3>
             <ul>
                 <li><i class="fas fa-circle"></i> Radiation Detection</li>
                 <li><i class="fas fa-circle"></i> Gamma-ray Spectroscopy</li>
-                <li><i class="fas fa-circle"></i> Radiation Survey Meters & Dosimeters</li>
+                <li><i class="fas fa-circle"></i> Radiation Survey Meters &amp; Dosimeters</li>
             </ul>
         </div>
     </div>
@@ -1823,8 +1832,8 @@
 <!-- Career -->
 <section class="section" id="career">
     <div class="section-header reveal">
-        <div class="section-label"><i class="fas fa-chart-line"></i> المسار المهني</div>
-        <h2 class="section-heading">التسلسل الوظيفي</h2>
+        <div class="section-label"><i class="fas fa-chart-line"></i> <span data-i18n="career_lbl">المسار المهني</span></div>
+        <h2 class="section-heading" data-i18n="career_hd">التسلسل الوظيفي</h2>
         <div class="section-line"></div>
     </div>
 
@@ -1832,27 +1841,27 @@
         <div class="timeline-line"></div>
         
         <div class="tl-item reveal">
-            <span class="tl-date">2025 - حتى الآن</span>
-            <div class="tl-title">رئيس مختبر التحاليل والقياسات الاشعاعية - بنغازى</div>
-            <div class="tl-org">مركز القياسات الاشعاعية والتدريب</div>
+            <span class="tl-date" data-i18n="tl1_d">2025 - حتى الآن</span>
+            <div class="tl-title" data-i18n="tl1_t">رئيس مختبر التحاليل والقياسات الاشعاعية - بنغازى</div>
+            <div class="tl-org" data-i18n="tl1_o">مركز القياسات الاشعاعية والتدريب</div>
         </div>
 
         <div class="tl-item reveal">
             <span class="tl-date">2023 - 2025</span>
-            <div class="tl-title">مدير مركز القياسات الإشعاعية</div>
-            <div class="tl-org">مؤسسة الطاقة الذرية - بنغازي</div>
+            <div class="tl-title" data-i18n="tl2_t">مدير مركز القياسات الإشعاعية</div>
+            <div class="tl-org" data-i18n="tl2_o">مؤسسة الطاقة الذرية - بنغازي</div>
         </div>
 
         <div class="tl-item reveal">
             <span class="tl-date">2020 - 2023</span>
-            <div class="tl-title">مدير إدارة القياسات الإشعاعية</div>
-            <div class="tl-org">مؤسسة الطاقة الذرية - بنغازي</div>
+            <div class="tl-title" data-i18n="tl3_t">مدير إدارة القياسات الإشعاعية</div>
+            <div class="tl-org" data-i18n="tl3_o">مؤسسة الطاقة الذرية - بنغازي</div>
         </div>
 
         <div class="tl-item reveal">
             <span class="tl-date">2002 - 2020</span>
-            <div class="tl-title">مهندس قياسات إشعاعية</div>
-            <div class="tl-org">مكتب بنغازي للقياسات الإشعاعية</div>
+            <div class="tl-title" data-i18n="tl4_t">مهندس قياسات إشعاعية</div>
+            <div class="tl-org" data-i18n="tl4_o">مكتب بنغازي للقياسات الإشعاعية</div>
         </div>
     </div>
 
@@ -1862,8 +1871,8 @@
             <i class="fas fa-award"></i>
         </div>
         <div class="achievement-content">
-            <h4>إنجاز بارز</h4>
-            <p>
+            <h4 data-i18n="ach_hd">إنجاز بارز</h4>
+            <p data-i18n="ach_p">
                 <span class="decree">قرار رقم 121-2024</span>
                 رئيس اللجنة الفرعية بمراقبة وقياسات الإشعاع، بموجب قرار رئيس مجلس الوزراء بالحكومة الليبية، الخاص بـ<strong>تشكيل لجنة فنية لدراسة أسباب ارتفاع معدلات الإصابة بأمراض الأورام السرطانية</strong>.
             </p>
@@ -1874,8 +1883,8 @@
 <!-- Training -->
 <section class="section" id="training">
     <div class="section-header reveal">
-        <div class="section-label"><i class="fas fa-chalkboard-teacher"></i> التدريب والتأهيل</div>
-        <h2 class="section-heading">التدريب والبرامج التخصصية</h2>
+        <div class="section-label"><i class="fas fa-chalkboard-teacher"></i> <span data-i18n="tr_lbl">التدريب والتأهيل</span></div>
+        <h2 class="section-heading" data-i18n="tr_hd">التدريب والبرامج التخصصية</h2>
         <div class="section-line"></div>
     </div>
 
@@ -1884,26 +1893,26 @@
         <div class="featured-badge-row">
             <span class="featured-role-badge">
                 <i class="fas fa-user-tie"></i>
-                المُعِد والمحاضر الرئيسي
+                <span data-i18n="tr_role">المُعِد والمحاضر الرئيسي</span>
             </span>
             <span class="featured-meta-badge">
                 <i class="fas fa-calendar-check"></i>
-                إصدار 2026 • بنغازي
+                <span data-i18n="tr_meta1">إصدار 2026 • بنغازي</span>
             </span>
             <span class="featured-meta-badge">
                 <i class="fas fa-certificate"></i>
-                ISO/IEC 17025 &amp; م ق ل 1106:2024
+                <span data-i18n="tr_meta2">ISO/IEC 17025 &amp; م ق ل 1106:2024</span>
             </span>
         </div>
 
-        <h3 class="featured-course-title">
+        <h3 class="featured-course-title" data-i18n="tr_ctitle">
             الدورة المستندية لمختبر التحاليل الإشعاعية
         </h3>
-        <div class="featured-course-sub">
+        <div class="featured-course-sub" data-i18n="tr_csub">
             (من استلام العينة إلى إصدار الشهادة الرسمية)
         </div>
 
-        <p class="featured-course-desc">
+        <p class="featured-course-desc" data-i18n="tr_cdesc">
             برنامج تدريبي تطبيقي ومؤسسي متكامل، قمت بإعداده وتقديمه لتدريب وتأهيل الكوادر الفنية بمختبر التحاليل والقياسات الإشعاعية التابع لمركز القياسات الإشعاعية والتدريب. يغطي البرنامج المسار الإجرائي والمستندي الكامل للتحاليل الإشعاعية، مدعوماً بـ <strong>منصة ويب رقمية وتفاعلية متكاملة</strong> تتضمن المنهج التدريبي، محاكاة صوتية وبصرية، خرائط ذهنية، ونماذج السجلات المعتمدة.
         </p>
 
@@ -1911,28 +1920,28 @@
         <div class="featured-stages-grid">
             <div class="featured-stage-item">
                 <i class="fas fa-barcode featured-stage-icon"></i>
-                <div class="featured-stage-text">
+                <div class="featured-stage-text" data-i18n="tr_s1">
                     <strong>1. الاستلام والتكويد الموحد</strong>
                     توثيق العينات وسجل الاستلام ونظام التكويد الموحد وفق ISO/IEC 17025.
                 </div>
             </div>
             <div class="featured-stage-item">
                 <i class="fas fa-flask-vial featured-stage-icon"></i>
-                <div class="featured-stage-text">
+                <div class="featured-stage-text" data-i18n="tr_s2">
                     <strong>2. المعالجة وتجهيز الحاويات</strong>
                     عمليات التجفيف والطحن والتجنيس وتعبئة أوعية مارينيلي (Marinelli).
                 </div>
             </div>
             <div class="featured-stage-item">
                 <i class="fas fa-chart-line featured-stage-icon"></i>
-                <div class="featured-stage-text">
+                <div class="featured-stage-text" data-i18n="tr_s3">
                     <strong>3. القياس الطيفي والحسابات</strong>
                     كواشف HPGe وحساب النشاط النوعي ومطابقته مع المواصفة القياسية الليبية م ق ل 1106:2024.
                 </div>
             </div>
             <div class="featured-stage-item">
                 <i class="fas fa-file-shield featured-stage-icon"></i>
-                <div class="featured-stage-text">
+                <div class="featured-stage-text" data-i18n="tr_s4">
                     <strong>4. التدقيق وإصدار الشهادات</strong>
                     المراجعة الفنية، سلسلة التوقيع الثلاثي، وتوليد الشهادات الرسمية المشفرة بـ QR.
                 </div>
@@ -1942,7 +1951,7 @@
         <div class="featured-cta-row">
             <a href="https://radiological-lab-2026-v2.netlify.app/" target="_blank" class="featured-cta-link">
                 <i class="fas fa-desktop"></i>
-                استعراض منصة الدورة التدريبية التفاعلية
+                <span data-i18n="tr_cta">استعراض منصة الدورة التدريبية التفاعلية</span>
                 <i class="fas fa-arrow-left" style="font-size: 9pt;"></i>
             </a>
             <div class="featured-live-url">
@@ -1955,37 +1964,37 @@
     <!-- Attended Courses Header -->
     <h3 style="font-size: 13pt; margin: 40px 0 20px; color: var(--gold-light); display: flex; align-items: center; gap: 10px;" class="reveal">
         <i class="fas fa-award"></i>
-        الدورات التدريبية والمشاركات الدولية والمحلية
+        <span data-i18n="tr_att_hd">الدورات التدريبية والمشاركات الدولية والمحلية</span>
     </h3>
 
     <div class="courses-grid">
         <div class="course-card reveal">
             <div class="course-num">1</div>
             <div class="course-info">
-                <h4>الوقاية والقياسات الإشعاعية</h4>
+                <h4 data-i18n="c1_t">الوقاية والقياسات الإشعاعية</h4>
                 <div class="course-meta">
                     <span><i class="fas fa-calendar"></i> 2003</span>
-                    <span><i class="fas fa-map-marker-alt"></i> طرابلس</span>
+                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c1_l">طرابلس</span></span>
                 </div>
             </div>
         </div>
         <div class="course-card reveal">
             <div class="course-num">2</div>
             <div class="course-info">
-                <h4>طرق الرصد الإشعاعي البيئي</h4>
+                <h4 data-i18n="c2_t">طرق الرصد الإشعاعي البيئي</h4>
                 <div class="course-meta">
                     <span><i class="fas fa-calendar"></i> 2007</span>
-                    <span><i class="fas fa-map-marker-alt"></i> القاهرة</span>
+                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c2_l">القاهرة</span></span>
                 </div>
             </div>
         </div>
         <div class="course-card reveal">
             <div class="course-num">3</div>
             <div class="course-info">
-                <h4>أيزو 22000</h4>
+                <h4 data-i18n="c3_t">أيزو 22000</h4>
                 <div class="course-meta">
                     <span><i class="fas fa-calendar"></i> 2007</span>
-                    <span><i class="fas fa-map-marker-alt"></i> بنغازي</span>
+                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c3_l">بنغازي</span></span>
                 </div>
             </div>
         </div>
@@ -1995,7 +2004,7 @@
                 <h4>Nuclear Security Workshop</h4>
                 <div class="course-meta">
                     <span><i class="fas fa-calendar"></i> 2014</span>
-                    <span><i class="fas fa-map-marker-alt"></i> إسطنبول</span>
+                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c4_l">إسطنبول</span></span>
                 </div>
             </div>
         </div>
@@ -2005,7 +2014,7 @@
                 <h4>Orphan Source Basic</h4>
                 <div class="course-meta">
                     <span><i class="fas fa-calendar"></i> 2023</span>
-                    <span><i class="fas fa-map-marker-alt"></i> عمان</span>
+                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c5_l">عمان</span></span>
                 </div>
             </div>
         </div>
@@ -2015,7 +2024,7 @@
                 <h4>Engagement and Transport Assessment</h4>
                 <div class="course-meta">
                     <span><i class="fas fa-calendar"></i> 2024</span>
-                    <span><i class="fas fa-map-marker-alt"></i> قبرص</span>
+                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c6_l">قبرص</span></span>
                 </div>
             </div>
         </div>
@@ -2025,7 +2034,7 @@
                 <h4>Orphan Source Advanced</h4>
                 <div class="course-meta">
                     <span><i class="fas fa-calendar"></i> 2024</span>
-                    <span><i class="fas fa-map-marker-alt"></i> قبرص</span>
+                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c7_l">قبرص</span></span>
                 </div>
             </div>
         </div>
@@ -2035,8 +2044,8 @@
 <!-- Systems -->
 <section class="section" id="systems">
     <div class="section-header reveal">
-        <div class="section-label"><i class="fas fa-rocket"></i> الإنجازات الرقمية</div>
-        <h2 class="section-heading">إنجازات خارج نطاق مجال الخبرة</h2>
+        <div class="section-label"><i class="fas fa-rocket"></i> <span data-i18n="sys_lbl">الإنجازات الرقمية</span></div>
+        <h2 class="section-heading" data-i18n="sys_hd">إنجازات خارج نطاق مجال الخبرة</h2>
         <div class="section-line"></div>
     </div>
 
@@ -2299,15 +2308,15 @@
 <!-- Skills -->
 <section class="section" id="skills">
     <div class="section-header reveal">
-        <div class="section-label"><i class="fas fa-star"></i> القدرات</div>
-        <h2 class="section-heading">المهارات</h2>
+        <div class="section-label"><i class="fas fa-star"></i> <span data-i18n="sk_lbl">القدرات</span></div>
+        <h2 class="section-heading" data-i18n="sk_hd">المهارات</h2>
         <div class="section-line"></div>
     </div>
 
     <div class="skills-grid">
         <div class="skills-card reveal">
-            <h3><i class="fas fa-user-shield"></i> المهارات الشخصية</h3>
-            <div class="skill-tags">
+            <h3><i class="fas fa-user-shield"></i> <span data-i18n="sk_pers_hd">المهارات الشخصية</span></h3>
+            <div class="skill-tags" data-i18n="sk_pers_tags">
                 <span class="skill-tag">القيادة الاستراتيجية واتخاذ القرار</span>
                 <span class="skill-tag">إدارة التحول الرقمي والتغيير</span>
                 <span class="skill-tag">إدارة الفريق</span>
@@ -2327,7 +2336,7 @@
         <div class="skills-card reveal">
             <h3><i class="fas fa-laptop-code"></i> <span data-i18n="tech_skills_title">المهارات التقنية والبرمجية</span></h3>
             <div class="skill-tags">
-                <span class="skill-tag gold">أدوات الذكاء الاصطناعي (AI Workflows)</span>
+                <span class="skill-tag gold" data-i18n="sk_ai">أدوات الذكاء الاصطناعي (AI Workflows)</span>
                 <span class="skill-tag gold">C# / .NET 8</span>
                 <span class="skill-tag gold">WPF Desktop Architecture</span>
                 <span class="skill-tag">SQLite &amp; EF Core</span>
@@ -2337,21 +2346,21 @@
                 <span class="skill-tag">Microsoft Office</span>
             </div>
 
-            <h3 style="margin-top: 28px;"><i class="fas fa-language"></i> اللغات</h3>
+            <h3 style="margin-top: 28px;"><i class="fas fa-language"></i> <span data-i18n="lang_hd">اللغات</span></h3>
             <div style="margin-top: 12px;">
                 <div class="lang-row">
-                    <span class="lang-label">العربية</span>
+                    <span class="lang-label" data-i18n="lang_ar">العربية</span>
                     <div class="lang-bar-outer">
                         <div class="lang-bar-fill gold-fill" data-width="100"></div>
                     </div>
-                    <span class="lang-level">لغة أم</span>
+                    <span class="lang-level" data-i18n="lang_ar_lvl">لغة أم</span>
                 </div>
                 <div class="lang-row">
-                    <span class="lang-label">الإنجليزية</span>
+                    <span class="lang-label" data-i18n="lang_en">الإنجليزية</span>
                     <div class="lang-bar-outer">
                         <div class="lang-bar-fill" data-width="65"></div>
                     </div>
-                    <span class="lang-level">جيد</span>
+                    <span class="lang-level" data-i18n="lang_en_lvl">جيد</span>
                 </div>
             </div>
         </div>
@@ -2365,8 +2374,8 @@
         <div class="vision-icon">
             <i class="fas fa-eye"></i>
         </div>
-        <h2 class="vision-title">الرؤية المهنية</h2>
-        <p class="vision-text">
+        <h2 class="vision-title" data-i18n="vis_hd">الرؤية المهنية</h2>
+        <p class="vision-text" data-i18n="vis_p">
             أمتلك خبرة تمتد لأكثر من عقدين في مجال القياسات والرقابة الإشعاعية، مدعومة بشغف مستمر بالتطوير والابتكار. نجحت في توظيف أدوات الذكاء الاصطناعي وتقنيات التحول الرقمي لتصميم وتنفيذ منظومات رقمية متكاملة أسهمت في تعزيز كفاءة العمل المؤسسي. وأسعى دائمًا إلى تقديم قيمة مضافة تجمع بين الخبرة العلمية المتخصصة والقدرة على تطوير حلول تقنية مبتكرة تدعم الأداء المؤسسي وتحسن جودة العمل.
         </p>
     </div>
@@ -2375,8 +2384,8 @@
 <!-- Contact -->
 <section class="section" id="contact">
     <div class="section-header reveal">
-        <div class="section-label"><i class="fas fa-address-card"></i> تواصل</div>
-        <h2 class="section-heading">معلومات الاتصال</h2>
+        <div class="section-label"><i class="fas fa-address-card"></i> <span data-i18n="con_lbl">تواصل</span></div>
+        <h2 class="section-heading" data-i18n="con_hd">معلومات الاتصال</h2>
         <div class="section-line"></div>
     </div>
 
@@ -2437,7 +2446,7 @@
 
 <!-- Footer -->
 <footer class="footer">
-    <p>© 2026 م. إدريس فتح الله الهرى — جميع الحقوق محفوظة</p>
+    <p data-i18n="footer_p">© 2026 م. إدريس فتح الله الهرى — جميع الحقوق محفوظة</p>
 </footer>
 
 <!-- Download FAB -->
@@ -2697,13 +2706,64 @@
     // ===== Bilingual AR / EN Switcher =====
     const i18nStrings = {
         ar: {
+            nav_logo: 'م. إدريس فتح الله الهرى',
+            nav_about: 'نبذة',
+            nav_career: 'المسار الوظيفي',
+            nav_training: 'التدريب',
+            nav_systems: 'الإنجازات',
+            nav_skills: 'المهارات',
+            nav_contact: 'التواصل',
             hero_badge: '24+ عاماً في القياسات الإشعاعية • مطور برمجيات باستخدام ادوات الذكاء الاصطناعى',
             hero_name: 'م. إدريس فتح الله الهرى',
             hero_title: 'مهندس قياسات إشعاعية ومصمم منظومات رقمية',
             hero_org: 'مركز القياسات الإشعاعية والتدريب<br>مختبر التحاليل والقياسات الإشعاعية - بنغازي',
+            stat_exp: 'عاماً من الخبرة',
+            stat_sys: 'منظومات رقمية',
+            stat_intl: 'دورات دولية',
+            stat_local: 'دورات محلية',
             cta_systems: 'استعراض المنظومات الرقمية',
             cta_cv: 'عرض السيرة الذاتية',
             cta_contact: 'تواصل معي',
+            about_lbl: 'نبذة تعريفية',
+            about_hd: 'الملخص المهني',
+            about_p: 'مهندس قياسات إشعاعية بخبرة تمتد لأكثر من <strong>24 عاماً</strong> في مجال الرقابة والقياسات الإشعاعية بمؤسسة الطاقة الذرية الليبية. تدرّجت في المناصب القيادية من مهندس إلى مدير إدارة ثم مدير مركز ورئيس مختبر، مع تخصص دقيق في الكشف الإشعاعي وتحليل أطياف أشعة غاما وأجهزة المسح والقياس الإشعاعي. صمّمت ونفّذت <strong>سبع منظومات رقمية متكاملة</strong> لتحويل العمليات الورقية إلى أنظمة رقمية ذكية في المركز.',
+            edu_hd: 'المؤهل العلمي',
+            edu_sub: 'كلية العلوم - جامعة بنغازي',
+            edu_p: 'بكالوريوس فيزياء — 2000',
+            exp_hd: 'مجال الخبرة',
+            career_lbl: 'المسار المهني',
+            career_hd: 'التسلسل الوظيفي',
+            tl1_d: '2025 - حتى الآن',
+            tl1_t: 'رئيس مختبر التحاليل والقياسات الاشعاعية - بنغازى',
+            tl1_o: 'مركز القياسات الاشعاعية والتدريب',
+            tl2_t: 'مدير مركز القياسات الإشعاعية',
+            tl2_o: 'مؤسسة الطاقة الذرية - بنغازي',
+            tl3_t: 'مدير إدارة القياسات الإشعاعية',
+            tl3_o: 'مؤسسة الطاقة الذرية - بنغازي',
+            tl4_t: 'مهندس قياسات إشعاعية',
+            tl4_o: 'مكتب بنغازي للقياسات الإشعاعية',
+            ach_hd: 'إنجاز بارز',
+            ach_p: '<span class="decree">قرار رقم 121-2024</span> رئيس اللجنة الفرعية بمراقبة وقياسات الإشعاع، بموجب قرار رئيس مجلس الوزراء بالحكومة الليبية، الخاص بـ<strong>تشكيل لجنة فنية لدراسة أسباب ارتفاع معدلات الإصابة بأمراض الأورام السرطانية</strong>.',
+            tr_lbl: 'التدريب والتأهيل',
+            tr_hd: 'التدريب والبرامج التخصصية',
+            tr_role: 'المُعِد والمحاضر الرئيسي',
+            tr_meta1: 'إصدار 2026 • بنغازي',
+            tr_meta2: 'ISO/IEC 17025 &amp; م ق ل 1106:2024',
+            tr_ctitle: 'الدورة المستندية لمختبر التحاليل الإشعاعية',
+            tr_csub: '(من استلام العينة إلى إصدار الشهادة الرسمية)',
+            tr_cdesc: 'برنامج تدريبي تطبيقي ومؤسسي متكامل، قمت بإعداده وتقديمه لتدريب وتأهيل الكوادر الفنية بمختبر التحاليل والقياسات الإشعاعية التابع لمركز القياسات الإشعاعية والتدريب. يغطي البرنامج المسار الإجرائي والمستندي الكامل للتحاليل الإشعاعية، مدعوماً بـ <strong>منصة ويب رقمية وتفاعلية متكاملة</strong> تتضمن المنهج التدريبي، محاكاة صوتية وبصرية، خرائط ذهنية، ونماذج السجلات المعتمدة.',
+            tr_s1: '<strong>1. الاستلام والتكويد الموحد</strong> توثيق العينات وسجل الاستلام ونظام التكويد الموحد وفق ISO/IEC 17025.',
+            tr_s2: '<strong>2. المعالجة وتجهيز الحاويات</strong> عمليات التجفيف والطحن والتجنيس وتعبئة أوعية مارينيلي (Marinelli).',
+            tr_s3: '<strong>3. القياس الطيفي والحسابات</strong> كواشف HPGe وحساب النشاط النوعي ومطابقته مع المواصفة القياسية الليبية م ق ل 1106:2024.',
+            tr_s4: '<strong>4. التدقيق وإصدار الشهادات</strong> المراجعة الفنية، سلسلة التوقيع الثلاثي، وتوليد الشهادات الرسمية المشفرة بـ QR.',
+            tr_cta: 'استعراض منصة الدورة التدريبية التفاعلية',
+            tr_att_hd: 'الدورات التدريبية والمشاركات الدولية والمحلية',
+            c1_t: 'الوقاية والقياسات الإشعاعية', c1_l: 'طرابلس',
+            c2_t: 'طرق الرصد الإشعاعي البيئي', c2_l: 'القاهرة',
+            c3_t: 'أيزو 22000', c3_l: 'بنغازي',
+            c4_l: 'إسطنبول', c5_l: 'عمان', c6_l: 'قبرص', c7_l: 'قبرص',
+            sys_lbl: 'الإنجازات الرقمية',
+            sys_hd: 'إنجازات خارج نطاق مجال الخبرة',
             systems_intro: 'في إطار تتبع التقنيات الحديثة والاستفادة من أدوات الذكاء الاصطناعي، قمت بتصميم وتنفيذ <strong>سبع منظومات رقمية متكاملة</strong> لحل مشاكل العمل في المركز، معتمداً على التحليل الاستراتيجي للتحديات المؤسسية وإيجاد الحلول التقنية المناسبة.',
             wf1_t: 'تحليل التحدي الميداني',
             wf1_d: 'حصر الثغرات الورقية والرقابية في المختبرات',
@@ -2718,39 +2778,114 @@
             f_sources: 'المصادر والرقابة (2)',
             f_dosimetry: 'الجرعات والمعايرة (2)',
             btn_details: 'عرض التفاصيل',
-            private_repo: 'مستودع خاص',
+            sk_lbl: 'القدرات',
+            sk_hd: 'المهارات',
+            sk_pers_hd: 'المهارات الشخصية',
+            sk_pers_tags: '<span class="skill-tag">القيادة الاستراتيجية واتخاذ القرار</span><span class="skill-tag">إدارة التحول الرقمي والتغيير</span><span class="skill-tag">إدارة الفريق</span><span class="skill-tag">التوجيه والتدريب ونقل المعرفة</span><span class="skill-tag">التفكير النقدي وحل المشكلات المعقدة</span><span class="skill-tag">التحليل الاستراتيجي</span><span class="skill-tag">حل المشكلات</span><span class="skill-tag">التواصل المؤسسي الفعّال</span><span class="skill-tag">التواصل العلمي</span><span class="skill-tag">المرونة والتكيف المهني</span><span class="skill-tag">التعلم الذاتي</span><span class="skill-tag">إدارة الوقت</span><span class="skill-tag">البحث العلمي</span>',
             tech_skills_title: 'المهارات التقنية والبرمجية',
+            sk_ai: 'أدوات الذكاء الاصطناعي (AI Workflows)',
+            lang_hd: 'اللغات',
+            lang_ar: 'العربية', lang_ar_lvl: 'لغة أم',
+            lang_en: 'الإنجليزية', lang_en_lvl: 'جيد',
+            vis_hd: 'الرؤية المهنية',
+            vis_p: 'أمتلك خبرة تمتد لأكثر من عقدين في مجال القياسات والرقابة الإشعاعية، مدعومة بشغف مستمر بالتطوير والابتكار. نجحت في توظيف أدوات الذكاء الاصطناعي وتقنيات التحول الرقمي لتصميم وتنفيذ منظومات رقمية متكاملة أسهمت في تعزيز كفاءة العمل المؤسسي. وأسعى دائمًا إلى تقديم قيمة مضافة تجمع بين الخبرة العلمية المتخصصة والقدرة على تطوير حلول تقنية مبتكرة تدعم الأداء المؤسسي وتحسن جودة العمل.',
+            con_lbl: 'تواصل',
+            con_hd: 'معلومات الاتصال',
             c_phone: 'الهاتف',
             c_email: 'البريد الإلكتروني',
-            c_loc: 'الموقع'
+            c_loc: 'الموقع',
+            footer_p: '© 2026 م. إدريس فتح الله الهرى — جميع الحقوق محفوظة'
         },
         en: {
-            hero_badge: '24+ Years in Radiation Measurements • 7 AI-Powered Digital Systems',
+            nav_logo: 'Eng. Edrees F. Elhery',
+            nav_about: 'About',
+            nav_career: 'Career',
+            nav_training: 'Training',
+            nav_systems: 'Systems',
+            nav_skills: 'Skills',
+            nav_contact: 'Contact',
+            hero_badge: '24+ Years in Radiation Measurements • Software Developer Using AI Tools',
             hero_name: 'Eng. Edrees F. Elhery',
             hero_title: 'Radiation Measurements Engineer & Digital Systems Architect',
             hero_org: 'Radiation Measurements & Training Center<br>Radiological Analysis & Measurements Lab - Benghazi',
+            stat_exp: 'Years of Experience',
+            stat_sys: 'Digital Systems',
+            stat_intl: 'International Courses',
+            stat_local: 'Local Courses',
             cta_systems: 'Explore Digital Systems',
             cta_cv: 'View Full CV (PDF)',
             cta_contact: 'Contact Me',
+            about_lbl: 'Introduction',
+            about_hd: 'Professional Summary',
+            about_p: 'Radiation Measurements Engineer with over <strong>24 years</strong> of experience in radiological monitoring and measurements at the Libyan Atomic Energy Establishment. Progressed through leadership roles from Engineer to Department Director, Center Director, and Lab Head, specializing in radiation detection, gamma-ray spectroscopy, and survey/dosimetry instrumentation. Designed and built <strong>seven integrated digital systems</strong> to transform manual paper workflows into smart digital platforms.',
+            edu_hd: 'Education',
+            edu_sub: 'Faculty of Science - University of Benghazi',
+            edu_p: 'B.Sc. in Physics — 2000',
+            exp_hd: 'Areas of Expertise',
+            career_lbl: 'Career Path',
+            career_hd: 'Professional Timeline',
+            tl1_d: '2025 - Present',
+            tl1_t: 'Head of Radiological Analysis & Measurements Lab - Benghazi',
+            tl1_o: 'Radiation Measurements & Training Center',
+            tl2_t: 'Director of Radiation Measurements Center',
+            tl2_o: 'Libyan Atomic Energy Establishment - Benghazi',
+            tl3_t: 'Director of Radiation Measurements Department',
+            tl3_o: 'Libyan Atomic Energy Establishment - Benghazi',
+            tl4_t: 'Radiation Measurements Engineer',
+            tl4_o: 'Benghazi Office for Radiation Measurements',
+            ach_hd: 'Key Achievement',
+            ach_p: '<span class="decree">Decree No. 121-2024</span> Chairman of the Subcommittee on Radiation Monitoring and Measurements, by decree of the Prime Minister of the Libyan Government, for the <strong>Technical Committee Investigating Rising Cancer Incidence Rates</strong>.',
+            tr_lbl: 'Training & Capacity Building',
+            tr_hd: 'Specialized Programs & Courses',
+            tr_role: 'Author & Lead Instructor',
+            tr_meta1: '2026 Edition • Benghazi',
+            tr_meta2: 'ISO/IEC 17025 &amp; LNS 1106:2024',
+            tr_ctitle: 'Documentary Workflow Course for Radiological Analysis Lab',
+            tr_csub: '(From Sample Intake to Official Certificate Issuance)',
+            tr_cdesc: 'A comprehensive applied institutional training program designed and delivered for technical staff at the Radiological Analysis &amp; Measurements Lab. It covers the full procedural and documentary lifecycle, supported by an <strong>interactive digital web platform</strong> featuring curriculum modules, audio/visual simulations, mind maps, and approved record templates.',
+            tr_s1: '<strong>1. Intake &amp; Unified Coding</strong> Sample documentation, intake log, and unified coding per ISO/IEC 17025.',
+            tr_s2: '<strong>2. Preparation &amp; Marinelli Packing</strong> Drying, grinding, homogenization, and Marinelli beaker preparation.',
+            tr_s3: '<strong>3. Gamma Spectroscopy &amp; Calculations</strong> HPGe detectors, specific activity calculation, and compliance with LNS 1106:2024.',
+            tr_s4: '<strong>4. Audit &amp; Certificate Issuance</strong> Technical review, 3-tier signature chain, and QR-verified official certificates.',
+            tr_cta: 'Explore Interactive Training Platform',
+            tr_att_hd: 'International &amp; Local Training Courses',
+            c1_t: 'Radiation Protection &amp; Measurements', c1_l: 'Tripoli',
+            c2_t: 'Environmental Radiation Monitoring Methods', c2_l: 'Cairo',
+            c3_t: 'ISO 22000', c3_l: 'Benghazi',
+            c4_l: 'Istanbul', c5_l: 'Amman', c6_l: 'Cyprus', c7_l: 'Cyprus',
+            sys_lbl: 'Digital Achievements',
+            sys_hd: 'Software Systems &amp; Digital Transformation',
             systems_intro: 'Leveraging modern software engineering and AI-native workflows, I designed and built <strong>seven integrated digital systems</strong> to solve real-world operational, regulatory, and laboratory challenges.',
             wf1_t: 'Field Challenge Analysis',
-            wf1_d: 'Identifying paper & regulatory bottlenecks in labs',
+            wf1_d: 'Identifying paper &amp; regulatory bottlenecks in labs',
             wf2_t: 'System Architecture',
             wf2_d: 'Designing databases, clean UI, and brand identity',
             wf3_t: 'AI-Native Engineering',
             wf3_d: 'Rapid, high-precision development using AI tools',
-            wf4_t: 'Verification & Release',
-            wf4_d: 'Automated testing, HMAC/QR security, & deployment',
+            wf4_t: 'Verification &amp; Release',
+            wf4_d: 'Automated testing, HMAC/QR security, &amp; deployment',
             f_all: 'All (7)',
             f_lims: 'Lab Systems LIMS (3)',
-            f_sources: 'Sources & Regulatory (2)',
-            f_dosimetry: 'Dosimetry & Calibration (2)',
+            f_sources: 'Sources &amp; Regulatory (2)',
+            f_dosimetry: 'Dosimetry &amp; Calibration (2)',
             btn_details: 'Case Study',
-            private_repo: 'Private Repo',
-            tech_skills_title: 'Technical & Engineering Skills',
+            sk_lbl: 'Capabilities',
+            sk_hd: 'Skills',
+            sk_pers_hd: 'Leadership &amp; Soft Skills',
+            sk_pers_tags: '<span class="skill-tag">Strategic Leadership &amp; Decision Making</span><span class="skill-tag">Digital Transformation Management</span><span class="skill-tag">Team Management</span><span class="skill-tag">Coaching &amp; Knowledge Transfer</span><span class="skill-tag">Critical Thinking &amp; Complex Problem Solving</span><span class="skill-tag">Strategic Analysis</span><span class="skill-tag">Institutional Communication</span><span class="skill-tag">Scientific Communication</span><span class="skill-tag">Adaptability</span><span class="skill-tag">Self-Learning</span><span class="skill-tag">Time Management</span><span class="skill-tag">Scientific Research</span>',
+            tech_skills_title: 'Technical &amp; Engineering Skills',
+            sk_ai: 'AI Tools &amp; Workflows',
+            lang_hd: 'Languages',
+            lang_ar: 'Arabic', lang_ar_lvl: 'Native',
+            lang_en: 'English', lang_en_lvl: 'Good',
+            vis_hd: 'Professional Vision',
+            vis_p: 'I bring over two decades of experience in radiation measurements and regulatory oversight, driven by a passion for innovation and continuous improvement. By harnessing AI tools and digital transformation, I have designed and delivered integrated software systems that elevate institutional efficiency—combining deep scientific expertise with practical technology solutions.',
+            con_lbl: 'Get in Touch',
+            con_hd: 'Contact Information',
             c_phone: 'Phone',
             c_email: 'Email',
-            c_loc: 'Location'
+            c_loc: 'Location',
+            footer_p: '© 2026 Eng. Edrees F. Elhery — All Rights Reserved'
         }
     };
 
@@ -2759,12 +2894,25 @@
 
     function applyLanguage(lang) {
         const dict = i18nStrings[lang] || i18nStrings.ar;
+        const isEn = lang === 'en';
         document.documentElement.lang = lang;
-        document.documentElement.dir = lang === 'en' ? 'ltr' : 'rtl';
-        langLabel.textContent = lang === 'en' ? 'عربي' : 'EN';
+        document.documentElement.dir = isEn ? 'ltr' : 'rtl';
+        langLabel.textContent = isEn ? 'عربي' : 'EN';
         document.querySelectorAll('[data-i18n]').forEach(el => {
             const k = el.getAttribute('data-i18n');
             if (dict[k] !== undefined) el.innerHTML = dict[k];
+        });
+        document.querySelectorAll('.sys-card[data-system]').forEach(card => {
+            const d = systemsData[card.dataset.system];
+            if (!d) return;
+            const nameEl = card.querySelector('.sys-name');
+            const dateEl = card.querySelector('.sys-date');
+            const probEl = card.querySelector('.sys-problem');
+            const featEl = card.querySelector('.sys-features');
+            if (nameEl) nameEl.innerHTML = isEn ? d.titleEn : d.titleAr;
+            if (dateEl) dateEl.textContent = isEn ? d.subEn : d.subAr;
+            if (probEl) probEl.innerHTML = `<strong>${isEn ? 'Problem:' : 'المشكلة:'}</strong> ${isEn ? d.probEn : d.probAr}`;
+            if (featEl) featEl.innerHTML = (isEn ? d.featEn : d.featAr).map(f => `<li>${f}</li>`).join('');
         });
         localStorage.setItem('site_lang', lang);
     }
