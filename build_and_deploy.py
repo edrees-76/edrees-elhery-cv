@@ -19,8 +19,9 @@ if os.path.exists(zip_path):
 
 with zipfile.ZipFile(zip_path, 'w', compression=zipfile.ZIP_DEFLATED) as zf:
     for root, dirs, files in os.walk(base_dir):
+        dirs[:] = [d for d in dirs if d not in ('.git', '__pycache__')]
         for f in files:
-            if f.endswith('.py') or f.endswith('.zip'):
+            if f.endswith('.py') or f.endswith('.zip') or f == '.gitignore':
                 continue
             full = os.path.join(root, f)
             rel = os.path.relpath(full, base_dir).replace('\\', '/')
