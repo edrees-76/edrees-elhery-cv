@@ -3,116 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>م. إدريس فتح الله الهرى | مهندس قياسات إشعاعية</title>
-    <meta name="description" content="السيرة الذاتية للمهندس إدريس فتح الله الهرى - مهندس قياسات إشعاعية بخبرة تمتد لأكثر من 24 عاماً في مؤسسة الطاقة الذرية الليبية">
+    <title>م. إدريس فتح الله الهرى | مهندس قياسات إشعاعية ومصمم منظومات رقمية</title>
+    <meta name="description" content="الموقع الرسمي والسيرة الذاتية للمهندس إدريس فتح الله الهرى - مهندس قياسات إشعاعية بخبرة تمتد لأكثر من 24 عاماً ومصمم منظومات رقمية">
+    <link rel="icon" type="image/png" href="logo/efh_favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
-        /* ===== CSS Variables ===== */
+        /* =========================================================
+           EFH BRAND IDENTITY SYSTEM — BRUSHED TITANIUM & COPPER
+           ========================================================= */
         :root {
-            --primary-dark: #050d1a;
-            --primary: #0a1628;
-            --primary-mid: #0d1f3c;
-            --primary-light: #162d50;
-            --accent: #3a7bd5;
-            --accent-light: #5a9be6;
-            --accent-glow: rgba(58, 123, 213, 0.3);
-            --gold: #c9a84c;
-            --gold-light: #e8cc73;
-            --gold-glow: rgba(201, 168, 76, 0.25);
-            --text-light: #ffffff;
-            --text-muted: #8a9bb5;
-            --text-body: #c0cfe0;
-            --glass-bg: rgba(13, 31, 60, 0.6);
-            --glass-border: rgba(255, 255, 255, 0.08);
-            --glass-hover: rgba(255, 255, 255, 0.12);
-            --card-bg: rgba(22, 45, 80, 0.4);
-            --section-gap: 100px;
+            --bg-void: #07090d;
+            --bg-base: #0c0f15;
+            --bg-surface: #131720;
+            --bg-elevated: #1a202c;
+            --bg-card: rgba(19, 23, 32, 0.78);
+            --bg-glass: rgba(12, 15, 21, 0.82);
+
+            --copper: #e08a4f;
+            --copper-bright: #f4b27a;
+            --copper-deep: #b5612c;
+            --copper-soft: rgba(224, 138, 79, 0.12);
+            --copper-glow: rgba(224, 138, 79, 0.28);
+
+            --titanium: #94a0b2;
+            --titanium-light: #d0d7e2;
+            --titanium-dark: #2b3240;
+
+            --text-primary: #f3f5f8;
+            --text-secondary: #b0bac9;
+            --text-muted: #7b8798;
+
+            --border-subtle: rgba(255, 255, 255, 0.08);
+            --border-strong: rgba(255, 255, 255, 0.14);
+            --border-copper: rgba(224, 138, 79, 0.38);
+
+            --shadow-card: 0 18px 45px rgba(0, 0, 0, 0.45);
+            --shadow-copper: 0 12px 35px rgba(224, 138, 79, 0.22);
+
+            --radius-sm: 10px;
+            --radius-md: 16px;
+            --radius-lg: 22px;
+            --section-pad: 96px;
+            --font-sans: 'Readex Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
         }
 
-        /* ===== Light Theme ===== */
+        /* ===== Light Theme (Brushed Alabaster & Warm Copper) ===== */
         .light-theme {
-            --primary-dark: #f0f4f8;
-            --primary: #ffffff;
-            --primary-mid: #e1e8f0;
-            --primary-light: #d0dceb;
-            --accent: #3a7bd5;
-            --accent-light: #1e64c3;
-            --accent-glow: rgba(58, 123, 213, 0.12);
-            --gold: #b29033;
-            --gold-light: #8e7020;
-            --gold-glow: rgba(178, 144, 51, 0.15);
-            --text-light: #0d1f3c;
-            --text-muted: #62758f;
-            --text-body: #33445c;
-            --glass-bg: rgba(255, 255, 255, 0.7);
-            --glass-border: rgba(13, 31, 60, 0.08);
-            --glass-hover: rgba(13, 31, 60, 0.04);
-            --card-bg: rgba(255, 255, 255, 0.55);
+            --bg-void: #e9edf3;
+            --bg-base: #f5f7fa;
+            --bg-surface: #ffffff;
+            --bg-elevated: #edf1f6;
+            --bg-card: rgba(255, 255, 255, 0.88);
+            --bg-glass: rgba(245, 247, 250, 0.88);
+
+            --copper: #b85d22;
+            --copper-bright: #d47335;
+            --copper-deep: #8c4314;
+            --copper-soft: rgba(184, 93, 34, 0.09);
+            --copper-glow: rgba(184, 93, 34, 0.18);
+
+            --titanium: #5b6778;
+            --titanium-light: #2b3545;
+            --titanium-dark: #d5dce6;
+
+            --text-primary: #11161f;
+            --text-secondary: #3b4759;
+            --text-muted: #647287;
+
+            --border-subtle: rgba(17, 22, 31, 0.09);
+            --border-strong: rgba(17, 22, 31, 0.16);
+            --border-copper: rgba(184, 93, 34, 0.34);
+
+            --shadow-card: 0 14px 36px rgba(17, 22, 31, 0.08);
+            --shadow-copper: 0 10px 28px rgba(184, 93, 34, 0.18);
         }
 
-        .light-theme .hero-bg {
-            background: 
-                radial-gradient(ellipse at 30% 20%, rgba(58, 123, 213, 0.08) 0%, transparent 50%),
-                radial-gradient(ellipse at 70% 80%, rgba(178, 144, 51, 0.06) 0%, transparent 50%),
-                radial-gradient(ellipse at 50% 50%, rgba(208, 220, 235, 0.3) 0%, transparent 70%);
-        }
-
-        .light-theme .hero-grid {
-            background-image: 
-                linear-gradient(rgba(58, 123, 213, 0.04) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(58, 123, 213, 0.04) 1px, transparent 1px);
-        }
-
-        .light-theme .nav.scrolled {
-            background: rgba(240, 244, 248, 0.9);
-            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
-        }
-
-        .light-theme .summary-card {
-            background: linear-gradient(135deg, var(--card-bg), rgba(58, 123, 213, 0.04));
-        }
-
-        .light-theme .sys-problem {
-            background: rgba(232, 168, 48, 0.06);
-            border-color: rgba(232, 168, 48, 0.15);
-            color: #79550b;
-        }
-
-        .light-theme .sys-problem strong {
-            color: #b27f12;
-        }
-
-        .light-theme .particle {
-            background: var(--accent);
-            opacity: 0.15;
-        }
-
-        /* ===== Theme Toggle Button ===== */
-        .theme-toggle-btn {
-            background: var(--glass-bg);
-            border: 1px solid var(--glass-border);
-            color: var(--text-light);
-            width: 40px;
-            height: 40px;
-            border-radius: 10px;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 14px;
-            transition: all 0.3s ease;
-        }
-
-        .theme-toggle-btn:hover {
-            background: var(--glass-hover);
-            border-color: var(--accent);
-            transform: scale(1.05);
-        }
-
-        /* ===== Reset & Base ===== */
+        /* ===== Base & Reset ===== */
         *, *::before, *::after {
             margin: 0;
             padding: 0;
@@ -121,357 +91,1896 @@
 
         html {
             scroll-behavior: smooth;
-            scroll-padding-top: 80px;
+            font-size: 16px;
         }
 
         body {
-            font-family: 'Cairo', sans-serif;
-            background: var(--primary-dark);
-            color: var(--text-body);
-            line-height: 1.8;
+            font-family: var(--font-sans);
+            background-color: var(--bg-base);
+            color: var(--text-secondary);
+            line-height: 1.75;
             overflow-x: hidden;
+            transition: background-color 0.35s ease, color 0.35s ease;
         }
 
-        /* ===== Scrollbar ===== */
-        ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: var(--primary-dark); }
-        ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 10px; }
-        ::-webkit-scrollbar-thumb:hover { background: var(--accent-light); }
+        ::selection {
+            background: var(--copper);
+            color: #07090d;
+        }
 
-        /* ===== Navigation ===== */
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .mono {
+            font-family: var(--font-mono);
+            direction: ltr;
+            display: inline-block;
+        }
+
+        /* ===== Subtle Circuit Grid Overlay ===== */
+        .page-grid-bg {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            background-image:
+                linear-gradient(rgba(224, 138, 79, 0.028) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(224, 138, 79, 0.028) 1px, transparent 1px);
+            background-size: 64px 64px;
+            mask-image: radial-gradient(ellipse at 50% 20%, black 25%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at 50% 20%, black 25%, transparent 80%);
+        }
+
+        .light-theme .page-grid-bg {
+            background-image:
+                linear-gradient(rgba(184, 93, 34, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(184, 93, 34, 0.04) 1px, transparent 1px);
+        }
+
+        /* =========================================================
+           NAVIGATION BAR
+           ========================================================= */
         .nav {
             position: fixed;
             top: 0;
-            right: 0;
-            left: 0;
+            inset-inline: 0;
             z-index: 1000;
-            padding: 16px 40px;
+            padding: 14px clamp(16px, 4vw, 48px);
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            justify-content: space-between;
+            gap: 16px;
+            background: transparent;
+            border-bottom: 1px solid transparent;
+            transition: all 0.35s ease;
         }
 
         .nav.scrolled {
-            background: rgba(5, 13, 26, 0.92);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            padding: 10px 40px;
-            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
-            border-bottom: 1px solid var(--glass-border);
+            background: var(--bg-glass);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom-color: var(--border-subtle);
+            padding-block: 10px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
         }
 
-        .nav-logo {
-            font-size: 16pt;
-            font-weight: 800;
-            color: var(--text-light);
-            text-decoration: none;
+        .light-theme .nav.scrolled {
+            box-shadow: 0 6px 24px rgba(17, 22, 31, 0.06);
+        }
+
+        .nav-brand {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 12px;
+            flex-shrink: 0;
         }
 
-        .nav-logo .dot {
-            width: 10px;
-            height: 10px;
-            background: var(--gold);
-            border-radius: 50%;
-            display: inline-block;
-            animation: pulse-dot 2s infinite;
+        .nav-efh-logo {
+            height: 36px;
+            width: auto;
+            filter: drop-shadow(0 2px 10px rgba(224, 138, 79, 0.25));
+            transition: transform 0.3s ease, filter 0.3s ease;
         }
 
-        @keyframes pulse-dot {
-            0%, 100% { box-shadow: 0 0 0 0 var(--gold-glow); }
-            50% { box-shadow: 0 0 0 8px transparent; }
+        .nav-brand:hover .nav-efh-logo {
+            transform: scale(1.06);
+            filter: drop-shadow(0 4px 16px rgba(224, 138, 79, 0.45));
         }
 
-        .nav-links {
+        .nav-brand-text {
             display: flex;
-            gap: 8px;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+
+        .nav-brand-name {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: 0;
+        }
+
+        .nav-brand-sub {
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            letter-spacing: 0.16em;
+            color: var(--copper);
+            text-transform: uppercase;
+        }
+
+        .nav-center {
+            display: flex;
+            align-items: center;
+            gap: 6px;
             list-style: none;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 5px 8px;
+            border-radius: 999px;
+            backdrop-filter: blur(12px);
         }
 
-        .nav-links a {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: 10pt;
+        .nav-center a {
+            padding: 7px 14px;
+            border-radius: 999px;
+            font-size: 0.86rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            transition: all 0.25s ease;
+            white-space: nowrap;
+        }
+
+        .nav-center a:hover {
+            color: var(--text-primary);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .light-theme .nav-center a:hover {
+            background: rgba(17, 22, 31, 0.05);
+        }
+
+        .nav-center a.active {
+            color: #07090d;
+            background: linear-gradient(135deg, var(--copper-bright), var(--copper));
             font-weight: 600;
-            padding: 8px 16px;
-            border-radius: 8px;
-            transition: all 0.3s ease;
-            position: relative;
+            box-shadow: 0 4px 14px var(--copper-glow);
         }
 
-        .nav-links a:hover,
-        .nav-links a.active {
-            color: var(--text-light);
-            background: rgba(58, 123, 213, 0.15);
+        .light-theme .nav-center a.active {
+            color: #ffffff;
         }
 
-        .nav-links a.active::after {
-            content: '';
-            position: absolute;
-            bottom: 2px;
-            right: 50%;
-            transform: translateX(50%);
-            width: 20px;
-            height: 2px;
-            background: var(--gold);
-            border-radius: 2px;
+        .nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-shrink: 0;
         }
 
-        /* ===== Hero ===== */
+        .icon-btn {
+            height: 38px;
+            min-width: 38px;
+            padding: 0 11px;
+            border-radius: 10px;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-card);
+            color: var(--text-primary);
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            transition: all 0.25s ease;
+        }
+
+        .icon-btn:hover {
+            border-color: var(--border-copper);
+            color: var(--copper-bright);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 18px var(--copper-glow);
+        }
+
+        .menu-toggle-btn {
+            display: none;
+        }
+
+        /* Mobile Drawer */
+        .mobile-drawer {
+            position: fixed;
+            top: 66px;
+            inset-inline: 16px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-copper);
+            border-radius: var(--radius-md);
+            padding: 16px;
+            z-index: 999;
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            box-shadow: var(--shadow-card);
+        }
+
+        .mobile-drawer.open {
+            display: flex;
+            animation: slideDown 0.25s ease;
+        }
+
+        .mobile-drawer a {
+            padding: 11px 14px;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            transition: background 0.2s;
+        }
+
+        .mobile-drawer a:hover,
+        .mobile-drawer a.active {
+            background: var(--copper-soft);
+            color: var(--copper-bright);
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* =========================================================
+           HERO SECTION — EXECUTIVE SPLIT + 3D PRECISION CANVAS
+           ========================================================= */
         .hero {
+            position: relative;
             min-height: 100vh;
             display: flex;
             align-items: center;
-            justify-content: center;
-            position: relative;
+            padding: 108px clamp(18px, 5vw, 64px) 72px;
             overflow: hidden;
-            padding: 120px 40px 80px;
+            z-index: 1;
         }
 
-        .hero-bg {
+        #hero-3d-canvas {
             position: absolute;
             inset: 0;
-            background: 
-                radial-gradient(ellipse at 30% 20%, rgba(58, 123, 213, 0.15) 0%, transparent 50%),
-                radial-gradient(ellipse at 70% 80%, rgba(201, 168, 76, 0.08) 0%, transparent 50%),
-                radial-gradient(ellipse at 50% 50%, rgba(22, 45, 80, 0.5) 0%, transparent 70%);
-            animation: hero-glow 8s ease-in-out infinite alternate;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
         }
 
-        @keyframes hero-glow {
-            0% { opacity: 0.8; }
-            100% { opacity: 1; }
-        }
-
-        .hero-grid {
+        .hero-radial-glow {
             position: absolute;
             inset: 0;
-            background-image: 
-                linear-gradient(rgba(58, 123, 213, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(58, 123, 213, 0.03) 1px, transparent 1px);
-            background-size: 60px 60px;
-            animation: grid-move 20s linear infinite;
+            pointer-events: none;
+            z-index: 0;
+            background:
+                radial-gradient(circle at 22% 35%, rgba(224, 138, 79, 0.14) 0%, transparent 45%),
+                radial-gradient(circle at 80% 70%, rgba(148, 160, 178, 0.10) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 100%, var(--bg-base) 0%, transparent 55%);
         }
 
-        @keyframes grid-move {
-            0% { transform: translate(0, 0); }
-            100% { transform: translate(60px, 60px); }
+        .light-theme .hero-radial-glow {
+            background:
+                radial-gradient(circle at 22% 35%, rgba(184, 93, 34, 0.09) 0%, transparent 48%),
+                radial-gradient(circle at 80% 70%, rgba(91, 103, 120, 0.08) 0%, transparent 50%);
         }
 
-        .hero-content {
-            text-align: center;
+        .hero-container {
             position: relative;
             z-index: 2;
-            max-width: 800px;
+            width: 100%;
+            max-width: 1240px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.88fr);
+            gap: clamp(32px, 5vw, 68px);
+            align-items: center;
+        }
+
+        /* Hero Right (Text & Identity) */
+        .hero-text-col {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 20px;
         }
 
         .hero-badge {
             display: inline-flex;
             align-items: center;
-            gap: 8px;
-            background: rgba(201, 168, 76, 0.12);
-            border: 1px solid rgba(201, 168, 76, 0.25);
-            padding: 6px 20px;
-            border-radius: 30px;
-            font-size: 9pt;
-            color: var(--gold-light);
-            font-weight: 600;
-            margin-bottom: 24px;
-            animation: fade-in-up 0.8s ease 0.2s both;
+            gap: 10px;
+            padding: 8px 16px;
+            border-radius: 999px;
+            background: var(--copper-soft);
+            border: 1px solid var(--border-copper);
+            color: var(--copper-bright);
+            font-size: 0.84rem;
+            font-weight: 500;
+            backdrop-filter: blur(8px);
         }
 
-        .hero-badge i {
-            font-size: 10px;
-            animation: spin-slow 4s linear infinite;
-        }
-
-        @keyframes spin-slow {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
-
-        .hero-photo {
-            width: 115px;
-            height: 115px;
+        .badge-pulse {
+            width: 8px;
+            height: 8px;
             border-radius: 50%;
-            border: 3px solid var(--gold);
-            object-fit: cover;
-            object-position: top;
-            margin-bottom: 24px;
-            box-shadow: 0 0 40px var(--gold-glow), 0 0 80px rgba(201, 168, 76, 0.1);
-            animation: fade-in-up 0.8s ease 0.3s both;
+            background: var(--copper-bright);
+            box-shadow: 0 0 12px var(--copper);
+            animation: pulseDot 2.2s infinite ease-in-out;
+            flex-shrink: 0;
+        }
+
+        @keyframes pulseDot {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.45); opacity: 0.55; }
         }
 
         .hero-name {
-            font-size: 38pt;
-            font-weight: 900;
-            color: var(--text-light);
-            margin-bottom: 8px;
-            letter-spacing: 1px;
-            animation: fade-in-up 0.8s ease 0.4s both;
-            text-shadow: 0 4px 30px rgba(0,0,0,0.3);
+            font-size: clamp(2.15rem, 4.2vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1.42;
+            padding-bottom: 0.14em;
+            letter-spacing: 0;
+            background: linear-gradient(135deg, var(--text-primary) 45%, var(--titanium-light) 78%, var(--copper-bright) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .light-theme .hero-name {
+            background: linear-gradient(135deg, #11161f 40%, #2c3747 75%, var(--copper) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
         }
 
         .hero-title {
-            font-size: 16pt;
+            font-size: clamp(1.12rem, 1.9vw, 1.42rem);
             font-weight: 500;
-            color: var(--gold-light);
-            margin-bottom: 12px;
-            animation: fade-in-up 0.8s ease 0.5s both;
+            color: var(--copper-bright);
+            line-height: 1.5;
         }
 
         .hero-org {
-            font-size: 11pt;
-            color: var(--text-muted);
-            margin-bottom: 32px;
-            animation: fade-in-up 0.8s ease 0.6s both;
-            line-height: 2;
-        }
-
-        .hero-stats {
             display: flex;
-            justify-content: center;
-            gap: 40px;
-            margin-bottom: 40px;
-            animation: fade-in-up 0.8s ease 0.7s both;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 12px 16px;
+            border-inline-start: 3px solid var(--copper);
+            background: linear-gradient(90deg, transparent, var(--copper-soft));
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            font-size: 0.96rem;
+            color: var(--text-secondary);
+            line-height: 1.65;
         }
 
-        .stat-item {
-            text-align: center;
+        html[dir="rtl"] .hero-org {
+            background: linear-gradient(270deg, var(--copper-soft), transparent);
+            border-radius: var(--radius-sm) 0 0 var(--radius-sm);
         }
 
-        .stat-number {
-            font-size: 28pt;
-            font-weight: 900;
-            color: var(--accent-light);
-            line-height: 1;
-            display: block;
-        }
-
-        .stat-label {
-            font-size: 9pt;
-            color: var(--text-muted);
-            font-weight: 500;
+        .hero-org i {
+            color: var(--copper);
+            margin-top: 5px;
+            flex-shrink: 0;
         }
 
         .hero-cta {
             display: flex;
-            justify-content: center;
-            gap: 16px;
-            animation: fade-in-up 0.8s ease 0.8s both;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 6px;
         }
 
         .btn {
             display: inline-flex;
             align-items: center;
-            gap: 8px;
-            padding: 12px 28px;
+            justify-content: center;
+            gap: 9px;
+            padding: 13px 24px;
             border-radius: 12px;
-            font-family: 'Cairo', sans-serif;
-            font-size: 11pt;
-            font-weight: 700;
-            text-decoration: none;
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            font-family: var(--font-sans);
+            font-size: 0.94rem;
+            font-weight: 600;
             cursor: pointer;
-            border: none;
+            transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+            border: 1px solid transparent;
+            position: relative;
+            overflow: hidden;
         }
 
         .btn-primary {
-            background: linear-gradient(135deg, var(--accent), var(--accent-light));
-            color: white;
-            box-shadow: 0 4px 20px var(--accent-glow);
+            background: linear-gradient(135deg, var(--copper-bright) 0%, var(--copper) 55%, var(--copper-deep) 100%);
+            color: #07090d;
+            box-shadow: var(--shadow-copper);
+        }
+
+        .light-theme .btn-primary {
+            color: #ffffff;
         }
 
         .btn-primary:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 30px var(--accent-glow);
+            transform: translateY(-2px);
+            box-shadow: 0 16px 38px rgba(224, 138, 79, 0.38);
+            filter: brightness(1.06);
         }
 
         .btn-outline {
-            background: transparent;
-            color: var(--text-light);
-            border: 1.5px solid var(--glass-border);
+            background: var(--bg-card);
+            border-color: var(--border-strong);
+            color: var(--text-primary);
+            backdrop-filter: blur(10px);
         }
 
         .btn-outline:hover {
-            background: var(--glass-hover);
-            border-color: var(--accent);
-            transform: translateY(-3px);
+            border-color: var(--copper);
+            color: var(--copper-bright);
+            background: var(--copper-soft);
+            transform: translateY(-2px);
         }
 
-        .hero-scroll {
-            position: absolute;
-            bottom: 30px;
-            left: 50%;
-            transform: translateX(-50%);
-            animation: bounce 2s infinite;
-            color: var(--text-muted);
-            font-size: 20px;
+        /* Hero KPI Strip */
+        .hero-stats {
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 10px;
+            padding-top: 22px;
+            border-top: 1px solid var(--border-subtle);
         }
 
-        @keyframes bounce {
-            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
-            40% { transform: translateX(-50%) translateY(-10px); }
-            60% { transform: translateX(-50%) translateY(-5px); }
-        }
-
-        @keyframes fade-in-up {
-            from { opacity: 0; transform: translateY(30px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* ===== Section Common ===== */
-        .section {
-            padding: 80px 40px;
-            max-width: 1100px;
-            margin: 0 auto;
+        .stat-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-sm);
+            padding: 14px 12px;
+            text-align: center;
+            transition: all 0.3s ease;
             position: relative;
         }
 
+        .stat-box:hover {
+            border-color: var(--border-copper);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-copper);
+        }
+
+        .stat-number {
+            font-family: var(--font-mono);
+            font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+            font-weight: 700;
+            color: var(--copper-bright);
+            line-height: 1.15;
+            display: block;
+            direction: ltr;
+        }
+
+        .stat-label {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            margin-top: 5px;
+            display: block;
+            font-weight: 500;
+        }
+
+        /* Hero Left (Enlarged 3D Portrait Stage) */
+        .hero-visual-col {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            perspective: 1200px;
+        }
+
+        .portrait-orbit-ring {
+            position: absolute;
+            width: min(470px, 95%);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            border: 1px dashed rgba(224, 138, 79, 0.28);
+            animation: slowSpin 38s linear infinite;
+            pointer-events: none;
+        }
+
+        .portrait-orbit-ring::before {
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: 50%;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--copper-bright);
+            box-shadow: 0 0 18px var(--copper);
+        }
+
+        .portrait-orbit-ring-2 {
+            position: absolute;
+            width: min(530px, 108%);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            border: 1px solid rgba(148, 160, 178, 0.12);
+            animation: slowSpinReverse 54s linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes slowSpin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes slowSpinReverse {
+            from { transform: rotate(360deg); }
+            to { transform: rotate(0deg); }
+        }
+
+        .portrait-stage {
+            position: relative;
+            width: min(410px, 100%);
+            border-radius: 26px;
+            padding: 10px;
+            background: linear-gradient(145deg, rgba(224, 138, 79, 0.48) 0%, rgba(43, 50, 64, 0.65) 45%, rgba(224, 138, 79, 0.22) 100%);
+            box-shadow:
+                0 30px 70px rgba(0, 0, 0, 0.58),
+                0 0 50px rgba(224, 138, 79, 0.16);
+            transform-style: preserve-3d;
+            transition: transform 0.18s ease-out, box-shadow 0.3s ease;
+        }
+
+        .light-theme .portrait-stage {
+            box-shadow:
+                0 25px 60px rgba(17, 22, 31, 0.18),
+                0 0 36px rgba(184, 93, 34, 0.14);
+        }
+
+        .portrait-inner {
+            position: relative;
+            border-radius: 19px;
+            overflow: hidden;
+            background: #0d1015;
+            aspect-ratio: 3 / 4;
+        }
+
+        .portrait-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            transition: transform 0.6s ease;
+        }
+
+        .portrait-stage:hover .portrait-img {
+            transform: scale(1.03);
+        }
+
+        .portrait-vignette {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 58%, rgba(7, 9, 13, 0.85) 100%);
+            pointer-events: none;
+        }
+
+        .portrait-sheen {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(244, 178, 122, 0.22), transparent 55%);
+        }
+
+        .portrait-stage:hover .portrait-sheen {
+            opacity: 1;
+        }
+
+        /* Precision Corner Brackets */
+        .corner-bracket {
+            position: absolute;
+            width: 22px;
+            height: 22px;
+            border-color: var(--copper-bright);
+            border-style: solid;
+            pointer-events: none;
+            z-index: 4;
+        }
+        .cb-tl { top: 18px; left: 18px; border-width: 2px 0 0 2px; border-radius: 4px 0 0 0; }
+        .cb-tr { top: 18px; right: 18px; border-width: 2px 2px 0 0; border-radius: 0 4px 0 0; }
+        .cb-bl { bottom: 18px; left: 18px; border-width: 0 0 2px 2px; border-radius: 0 0 0 4px; }
+        .cb-br { bottom: 18px; right: 18px; border-width: 0 2px 2px 0; border-radius: 0 0 4px 0; }
+
+        /* Floating EFH Metallic Signature Chip on Portrait */
+        .portrait-efh-chip {
+            position: absolute;
+            bottom: 18px;
+            inset-inline: 18px;
+            z-index: 5;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 10px 14px;
+            border-radius: 14px;
+            background: rgba(11, 14, 20, 0.82);
+            border: 1px solid rgba(224, 138, 79, 0.36);
+            backdrop-filter: blur(12px);
+            transform: translateZ(28px);
+        }
+
+        .portrait-efh-chip img {
+            height: 30px;
+            width: auto;
+        }
+
+        .portrait-chip-meta {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            text-align: end;
+        }
+
+        .portrait-chip-code {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--copper-bright);
+            letter-spacing: 0.08em;
+        }
+
+        .portrait-chip-sub {
+            font-size: 0.72rem;
+            color: #c5cedb;
+        }
+
+        /* Scroll Indicator */
+        .hero-scroll {
+            position: absolute;
+            bottom: 22px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 3;
+            color: var(--copper);
+            font-size: 1.1rem;
+            opacity: 0.75;
+            animation: floatDown 2.2s infinite ease-in-out;
+        }
+
+        @keyframes floatDown {
+            0%, 100% { transform: translate(-50%, 0); opacity: 0.5; }
+            50% { transform: translate(-50%, 7px); opacity: 1; }
+        }
+
+        /* =========================================================
+           SECTIONS & PRECISION HEADERS
+           ========================================================= */
+        .section {
+            position: relative;
+            z-index: 2;
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: var(--section-pad) clamp(18px, 5vw, 48px);
+        }
+
+        .circuit-divider {
+            position: relative;
+            z-index: 2;
+            max-width: 1140px;
+            margin: 0 auto;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--border-strong) 25%, var(--border-copper) 50%, var(--border-strong) 75%, transparent);
+        }
+
+        .circuit-divider::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(45deg);
+            width: 8px;
+            height: 8px;
+            background: var(--copper);
+            box-shadow: 0 0 14px var(--copper);
+        }
+
         .section-header {
-            text-align: center;
-            margin-bottom: 50px;
+            margin-bottom: 48px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
         }
 
         .section-label {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            font-size: 9pt;
-            font-weight: 700;
-            color: var(--accent-light);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin-bottom: 10px;
-        }
-
-        .section-label i {
-            font-size: 12px;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--copper-bright);
+            background: var(--copper-soft);
+            border: 1px solid var(--border-copper);
+            padding: 5px 14px;
+            border-radius: 999px;
+            letter-spacing: 0.04em;
         }
 
         .section-heading {
-            font-size: 24pt;
-            font-weight: 800;
-            color: var(--text-light);
+            font-size: clamp(1.7rem, 3vw, 2.35rem);
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: 0;
+        }
+
+        .section-accent-bar {
+            width: 72px;
+            height: 3px;
+            border-radius: 3px;
+            background: linear-gradient(90deg, var(--copper-bright), var(--copper-deep));
+        }
+
+        /* =========================================================
+           PRECISION 3D CARD BASE
+           ========================================================= */
+        .card-3d {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(12px);
+            box-shadow: var(--shadow-card);
+            transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease-out;
+            transform-style: preserve-3d;
+        }
+
+        .card-3d::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 50%), rgba(224, 138, 79, 0.16), transparent 60%);
+        }
+
+        .card-3d:hover {
+            border-color: var(--border-copper);
+            box-shadow: 0 24px 55px rgba(0, 0, 0, 0.42), 0 0 28px rgba(224, 138, 79, 0.14);
+        }
+
+        .light-theme .card-3d:hover {
+            box-shadow: 0 20px 44px rgba(17, 22, 31, 0.11), 0 0 22px rgba(184, 93, 34, 0.12);
+        }
+
+        .card-3d:hover::before {
+            opacity: 1;
+        }
+
+        /* =========================================================
+           ABOUT SECTION (BENTO GRID)
+           ========================================================= */
+        .about-bento {
+            display: grid;
+            grid-template-columns: 1.55fr 1fr;
+            gap: 22px;
+        }
+
+        .about-summary {
+            grid-row: span 2;
+            padding: 34px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-inline-start: 3px solid var(--copper);
+        }
+
+        .about-summary p {
+            font-size: 1.07rem;
+            line-height: 1.95;
+            color: var(--text-secondary);
+        }
+
+        .about-summary strong {
+            color: var(--copper-bright);
+            font-weight: 600;
+        }
+
+        .about-mini-card {
+            padding: 26px 28px;
+        }
+
+        .about-mini-card h3 {
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
             margin-bottom: 12px;
         }
 
-        .section-line {
-            width: 60px;
-            height: 3px;
-            background: linear-gradient(90deg, var(--accent), var(--gold));
-            margin: 0 auto;
-            border-radius: 3px;
+        .about-mini-card h3 i {
+            color: var(--copper);
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            background: var(--copper-soft);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.92rem;
         }
 
-        /* ===== Reveal Animation ===== */
+        .about-mini-card .sub {
+            color: var(--copper-bright);
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-bottom: 4px;
+        }
+
+        .expertise-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .expertise-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: var(--font-mono);
+            font-size: 0.86rem;
+            color: var(--text-secondary);
+            direction: ltr;
+            justify-content: flex-end;
+        }
+
+        html[dir="ltr"] .expertise-list li {
+            justify-content: flex-start;
+        }
+
+        .expertise-list li::before {
+            content: '';
+            width: 7px;
+            height: 7px;
+            border-radius: 2px;
+            transform: rotate(45deg);
+            background: var(--copper);
+            flex-shrink: 0;
+        }
+
+        /* =========================================================
+           CAREER TIMELINE & ACHIEVEMENT BANNER
+           ========================================================= */
+        .timeline-wrap {
+            position: relative;
+            padding-inline-start: 34px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .timeline-wrap::before {
+            content: '';
+            position: absolute;
+            top: 8px;
+            bottom: 8px;
+            inset-inline-start: 10px;
+            width: 2px;
+            background: linear-gradient(180deg, var(--copper-bright), var(--titanium-dark));
+        }
+
+        .tl-card {
+            padding: 24px 28px;
+            position: relative;
+        }
+
+        .tl-node {
+            position: absolute;
+            top: 28px;
+            inset-inline-start: -31px;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: var(--bg-base);
+            border: 3px solid var(--copper);
+            box-shadow: 0 0 14px var(--copper-glow);
+            z-index: 2;
+        }
+
+        .tl-card.active-role .tl-node {
+            background: var(--copper-bright);
+            box-shadow: 0 0 20px var(--copper);
+        }
+
+        .tl-date {
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--copper-bright);
+            background: var(--copper-soft);
+            border: 1px solid var(--border-copper);
+            padding: 4px 12px;
+            border-radius: 999px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .tl-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .tl-org {
+            font-size: 0.94rem;
+            color: var(--text-muted);
+        }
+
+        /* Decree Achievement Banner */
+        .achievement-banner {
+            margin-top: 34px;
+            padding: 28px 32px;
+            border-radius: var(--radius-md);
+            background: linear-gradient(135deg, var(--copper-soft) 0%, var(--bg-card) 70%);
+            border: 1px solid var(--border-copper);
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            box-shadow: var(--shadow-copper);
+        }
+
+        .achievement-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--copper-bright), var(--copper-deep));
+            color: #07090d;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            flex-shrink: 0;
+            box-shadow: 0 8px 22px var(--copper-glow);
+        }
+
+        .light-theme .achievement-icon {
+            color: #ffffff;
+        }
+
+        .achievement-content h4 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--copper-bright);
+            margin-bottom: 6px;
+        }
+
+        .achievement-content p {
+            font-size: 0.98rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .decree {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.82rem;
+            font-weight: 700;
+            padding: 2px 10px;
+            border-radius: 6px;
+            background: var(--copper);
+            color: #07090d;
+            margin-inline-end: 8px;
+        }
+
+        .light-theme .decree {
+            color: #ffffff;
+        }
+
+        /* =========================================================
+           TRAINING SECTION
+           ========================================================= */
+        .course-featured-card {
+            padding: 34px;
+            border: 1px solid var(--border-copper);
+            background: linear-gradient(155deg, var(--bg-surface) 0%, rgba(224, 138, 79, 0.07) 100%);
+            margin-bottom: 42px;
+        }
+
+        .featured-badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+
+        .f-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 6px 13px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .f-badge-primary {
+            background: linear-gradient(135deg, var(--copper-bright), var(--copper));
+            color: #07090d;
+        }
+
+        .light-theme .f-badge-primary {
+            color: #ffffff;
+        }
+
+        .f-badge-meta {
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+        }
+
+        .featured-course-title {
+            font-size: clamp(1.35rem, 2.3vw, 1.75rem);
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .featured-course-sub {
+            color: var(--copper-bright);
+            font-size: 0.98rem;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+
+        .featured-course-desc {
+            font-size: 0.98rem;
+            color: var(--text-secondary);
+            margin-bottom: 24px;
+            max-width: 920px;
+        }
+
+        .featured-stages-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 14px;
+            margin-bottom: 26px;
+        }
+
+        .stage-box {
+            background: var(--bg-base);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-sm);
+            padding: 16px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .stage-box:hover {
+            border-color: var(--border-copper);
+            transform: translateY(-3px);
+        }
+
+        .stage-box i {
+            color: var(--copper-bright);
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .stage-box strong {
+            display: block;
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            margin-bottom: 6px;
+        }
+
+        .stage-box {
+            font-size: 0.83rem;
+            line-height: 1.65;
+            color: var(--text-muted);
+        }
+
+        .featured-cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .live-url-pill {
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 8px 14px;
+            border-radius: 10px;
+            background: var(--bg-base);
+            border: 1px solid var(--border-subtle);
+            direction: ltr;
+        }
+
+        .sub-section-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .sub-section-title i {
+            color: var(--copper);
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+            gap: 14px;
+        }
+
+        .course-card {
+            padding: 18px 20px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .course-num {
+            font-family: var(--font-mono);
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: var(--copper-soft);
+            border: 1px solid var(--border-copper);
+            color: var(--copper-bright);
+            font-weight: 700;
+            font-size: 0.92rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .course-info h4 {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 5px;
+        }
+
+        .course-meta {
+            display: flex;
+            gap: 14px;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .course-meta i {
+            color: var(--copper);
+            margin-inline-end: 4px;
+        }
+
+        /* =========================================================
+           DIGITAL SYSTEMS SHOWCASE (3D PRECISION TECH)
+           ========================================================= */
+        .systems-intro-text {
+            max-width: 860px;
+            font-size: 1.03rem;
+            color: var(--text-secondary);
+            margin-bottom: 30px;
+        }
+
+        .systems-intro-text strong {
+            color: var(--copper-bright);
+        }
+
+        /* AI Workflow Strip */
+        .ai-workflow-strip {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 14px;
+            margin-bottom: 34px;
+        }
+
+        .ai-step {
+            padding: 20px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-sm);
+            position: relative;
+            transition: border-color 0.25s ease;
+        }
+
+        .ai-step:hover {
+            border-color: var(--border-copper);
+        }
+
+        .ai-step-num {
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--copper-bright);
+            margin-bottom: 8px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-step-num::before {
+            content: '';
+            width: 18px;
+            height: 2px;
+            background: var(--copper);
+        }
+
+        .ai-step-title {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .ai-step-desc {
+            font-size: 0.83rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+        }
+
+        /* Filters */
+        .sys-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+
+        .sys-filter-btn {
+            padding: 9px 18px;
+            border-radius: 999px;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            font-family: var(--font-sans);
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .sys-filter-btn:hover {
+            border-color: var(--border-copper);
+            color: var(--text-primary);
+        }
+
+        .sys-filter-btn.active {
+            background: linear-gradient(135deg, var(--copper-bright), var(--copper));
+            color: #07090d;
+            border-color: transparent;
+            box-shadow: 0 6px 20px var(--copper-glow);
+        }
+
+        .light-theme .sys-filter-btn.active {
+            color: #ffffff;
+        }
+
+        /* Systems Grid */
+        .system-showcase {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 22px;
+        }
+
+        .sys-card {
+            padding: 26px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .sys-card.hidden-card {
+            display: none;
+        }
+
+        .sys-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .sys-logo-frame {
+            width: 58px;
+            height: 58px;
+            border-radius: 14px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-strong);
+            padding: 7px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            overflow: hidden;
+        }
+
+        .sys-logo {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        .sys-name {
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.35;
+        }
+
+        .sys-name-en {
+            font-family: var(--font-mono);
+            font-size: 0.82rem;
+            color: var(--copper-bright);
+            font-weight: 500;
+        }
+
+        .sys-date {
+            font-family: var(--font-mono);
+            font-size: 0.76rem;
+            color: var(--text-muted);
+            margin-top: 3px;
+        }
+
+        .sys-problem {
+            padding: 12px 14px;
+            border-radius: var(--radius-sm);
+            background: var(--copper-soft);
+            border: 1px solid var(--border-copper);
+            font-size: 0.86rem;
+            line-height: 1.65;
+            color: var(--text-secondary);
+        }
+
+        .sys-problem strong {
+            color: var(--copper-bright);
+        }
+
+        .sys-features {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex: 1;
+        }
+
+        .sys-features li {
+            font-size: 0.87rem;
+            color: var(--text-secondary);
+            padding-inline-start: 18px;
+            position: relative;
+            line-height: 1.6;
+        }
+
+        .sys-features li::before {
+            content: '▸';
+            position: absolute;
+            inset-inline-start: 0;
+            color: var(--copper);
+            font-weight: 700;
+        }
+
+        .sys-footer {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        .sys-tech-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+        }
+
+        .tech-pill {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 500;
+            padding: 4px 10px;
+            border-radius: 6px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            color: var(--titanium-light);
+            direction: ltr;
+        }
+
+        .sys-btn-details {
+            width: 100%;
+            padding: 10px 16px;
+            border-radius: 10px;
+            border: 1px solid var(--border-copper);
+            background: var(--copper-soft);
+            color: var(--copper-bright);
+            font-family: var(--font-sans);
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: all 0.25s ease;
+        }
+
+        .sys-btn-details:hover {
+            background: linear-gradient(135deg, var(--copper-bright), var(--copper));
+            color: #07090d;
+            box-shadow: 0 8px 22px var(--copper-glow);
+        }
+
+        .light-theme .sys-btn-details:hover {
+            color: #ffffff;
+        }
+
+        /* =========================================================
+           SKILLS SECTION
+           ========================================================= */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .skills-card {
+            padding: 30px;
+        }
+
+        .skills-card h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+
+        .skills-card h3 i {
+            color: var(--copper);
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+        }
+
+        .skill-tag {
+            padding: 7px 14px;
+            border-radius: 9px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            transition: all 0.22s ease;
+        }
+
+        .skill-tag:hover {
+            border-color: var(--border-copper);
+            color: var(--text-primary);
+            transform: translateY(-2px);
+        }
+
+        .skill-tag.copper-tag {
+            background: var(--copper-soft);
+            border-color: var(--border-copper);
+            color: var(--copper-bright);
+            font-weight: 600;
+        }
+
+        .lang-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-top: 14px;
+        }
+
+        .lang-row {
+            display: grid;
+            grid-template-columns: 88px 1fr 64px;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .lang-label {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .lang-bar-outer {
+            height: 8px;
+            border-radius: 999px;
+            background: var(--bg-elevated);
+            overflow: hidden;
+            border: 1px solid var(--border-subtle);
+        }
+
+        .lang-bar-fill {
+            height: 100%;
+            width: 0;
+            border-radius: 999px;
+            background: linear-gradient(90deg, var(--copper-deep), var(--copper-bright));
+            transition: width 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .lang-level {
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            color: var(--copper-bright);
+            text-align: end;
+        }
+
+        /* =========================================================
+           VISION STATEMENT BANNER
+           ========================================================= */
+        .vision-section {
+            position: relative;
+            z-index: 2;
+            padding: 84px clamp(18px, 5vw, 48px);
+            margin-block: 24px;
+            background: linear-gradient(135deg, var(--bg-void) 0%, var(--bg-surface) 50%, var(--bg-void) 100%);
+            border-block: 1px solid var(--border-copper);
+            overflow: hidden;
+        }
+
+        .vision-watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: min(460px, 80vw);
+            opacity: 0.055;
+            pointer-events: none;
+            filter: grayscale(20%);
+        }
+
+        .vision-content {
+            position: relative;
+            z-index: 2;
+            max-width: 880px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .vision-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            background: var(--copper-soft);
+            border: 1px solid var(--border-copper);
+            color: var(--copper-bright);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.35rem;
+            margin-bottom: 18px;
+        }
+
+        .vision-title {
+            font-size: clamp(1.55rem, 2.6vw, 2.1rem);
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 18px;
+        }
+
+        .vision-text {
+            font-size: clamp(1rem, 1.5vw, 1.15rem);
+            line-height: 2;
+            color: var(--text-secondary);
+        }
+
+        /* =========================================================
+           CONTACT SECTION
+           ========================================================= */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+            gap: 18px;
+        }
+
+        .contact-card {
+            padding: 22px 24px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            cursor: default;
+        }
+
+        .contact-card.clickable {
+            cursor: pointer;
+        }
+
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 13px;
+            background: var(--copper-soft);
+            border: 1px solid var(--border-copper);
+            color: var(--copper-bright);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+            transition: transform 0.25s ease;
+        }
+
+        .contact-card:hover .contact-icon {
+            transform: scale(1.08);
+        }
+
+        .info-label {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            margin-bottom: 3px;
+        }
+
+        .info-value {
+            font-family: var(--font-mono);
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            direction: ltr;
+            word-break: break-all;
+        }
+
+        /* =========================================================
+           MODAL & TOAST
+           ========================================================= */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(5, 7, 11, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal-overlay.open {
+            display: flex;
+            animation: fadeIn 0.22s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-box {
+            width: min(640px, 100%);
+            max-height: 88vh;
+            overflow-y: auto;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-copper);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            position: relative;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            inset-inline-end: 20px;
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-elevated);
+            color: var(--text-primary);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+
+        .modal-close:hover {
+            border-color: var(--copper);
+            color: var(--copper-bright);
+        }
+
+        .modal-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 22px;
+            padding-inline-end: 42px;
+        }
+
+        .modal-logo {
+            width: 62px;
+            height: 62px;
+            border-radius: 14px;
+            object-fit: contain;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-strong);
+            padding: 6px;
+        }
+
+        .modal-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .modal-subtitle {
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            color: var(--copper-bright);
+            margin-top: 3px;
+        }
+
+        .modal-section-title {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--copper-bright);
+            margin: 18px 0 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        .modal-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .modal-list li {
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            padding-inline-start: 18px;
+            position: relative;
+        }
+
+        .modal-list li::before {
+            content: '▸';
+            position: absolute;
+            inset-inline-start: 0;
+            color: var(--copper);
+        }
+
+        .copy-toast {
+            position: fixed;
+            bottom: 28px;
+            left: 50%;
+            transform: translateX(-50%) translateY(24px);
+            background: var(--bg-surface);
+            border: 1px solid var(--copper);
+            color: var(--text-primary);
+            padding: 11px 22px;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            box-shadow: var(--shadow-copper);
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s ease;
+            z-index: 3000;
+        }
+
+        .copy-toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* =========================================================
+           FOOTER & FLOATING CV BUTTON
+           ========================================================= */
+        .footer {
+            position: relative;
+            z-index: 2;
+            border-top: 1px solid var(--border-subtle);
+            background: var(--bg-void);
+            padding: 36px clamp(18px, 5vw, 48px);
+        }
+
+        .footer-inner {
+            max-width: 1240px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .footer-brand img {
+            height: 34px;
+            width: auto;
+        }
+
+        .footer p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        .back-to-top {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-surface);
+            color: var(--copper-bright);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.25s ease;
+        }
+
+        .back-to-top:hover {
+            border-color: var(--copper);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-copper);
+        }
+
+        .download-fab {
+            position: fixed;
+            bottom: 24px;
+            inset-inline-end: 24px;
+            z-index: 900;
+            width: 52px;
+            height: 52px;
+            border-radius: 15px;
+            background: linear-gradient(135deg, var(--copper-bright), var(--copper-deep));
+            color: #07090d;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 12px 30px rgba(224, 138, 79, 0.38);
+            transition: all 0.3s ease;
+        }
+
+        .light-theme .download-fab {
+            color: #ffffff;
+        }
+
+        .download-fab:hover {
+            transform: translateY(-4px) scale(1.06);
+        }
+
+        /* =========================================================
+           SCROLL REVEAL ANIMATION
+           ========================================================= */
         .reveal {
             opacity: 0;
-            transform: translateY(40px);
-            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: translateY(24px);
+            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
         }
 
         .reveal.visible {
@@ -479,1393 +1988,300 @@
             transform: translateY(0);
         }
 
-        /* ===== About Section ===== */
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 40px;
-            align-items: start;
-        }
-
-        .about-card {
-            background: var(--card-bg);
-            border: 1px solid var(--glass-border);
-            border-radius: 16px;
-            padding: 32px;
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-        }
-
-        .about-card h3 {
-            font-size: 13pt;
-            font-weight: 700;
-            color: var(--text-light);
-            margin-bottom: 6px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .about-card h3 i {
-            color: var(--accent);
-            font-size: 16px;
-        }
-
-        .about-card .sub {
-            font-size: 9.5pt;
-            color: var(--accent-light);
-            margin-bottom: 10px;
-        }
-
-        .about-card p, .about-card li {
-            font-size: 10.5pt;
-            color: var(--text-body);
-            line-height: 1.8;
-        }
-
-        .about-card ul {
-            list-style: none;
-            padding: 0;
-        }
-
-        .about-card ul li {
-            padding: 6px 0;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .about-card ul li i {
-            color: var(--gold);
-            font-size: 8px;
-            flex-shrink: 0;
-        }
-
-        /* Summary special card */
-        .summary-card {
-            grid-column: 1 / -1;
-            background: linear-gradient(135deg, var(--card-bg), rgba(58, 123, 213, 0.08));
-            border-right: 3px solid var(--accent);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .summary-card::before {
-            content: '\f10d';
-            font-family: 'Font Awesome 6 Free';
-            font-weight: 900;
-            position: absolute;
-            top: 20px;
-            left: 30px;
-            font-size: 40pt;
-            color: rgba(58, 123, 213, 0.05);
-            pointer-events: none;
-        }
-
-        .summary-card p {
-            font-size: 11pt;
-            line-height: 2;
-            color: var(--text-body);
-        }
-
-        .summary-card strong {
-            color: var(--gold-light);
-        }
-
-        /* ===== Timeline ===== */
-        .timeline-container {
-            position: relative;
-            padding-right: 40px;
-        }
-
-        .timeline-line {
-            position: absolute;
-            right: 15px;
-            top: 0;
-            bottom: 0;
-            width: 2px;
-            background: linear-gradient(180deg, var(--accent), var(--gold), transparent);
-        }
-
-        .tl-item {
-            position: relative;
-            margin-bottom: 30px;
-            padding: 24px 28px;
-            background: var(--card-bg);
-            border: 1px solid var(--glass-border);
-            border-radius: 14px;
-            transition: all 0.4s ease;
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-        }
-
-        .tl-item:hover {
-            border-color: var(--accent);
-            transform: translateX(-5px);
-            box-shadow: 0 8px 30px rgba(58, 123, 213, 0.1);
-        }
-
-        .tl-item::before {
-            content: '';
-            position: absolute;
-            right: -33px;
-            top: 28px;
-            width: 14px;
-            height: 14px;
-            background: var(--primary-dark);
-            border: 3px solid var(--accent);
-            border-radius: 50%;
-            z-index: 2;
-        }
-
-        .tl-item:first-child::before {
-            border-color: var(--gold);
-            box-shadow: 0 0 12px var(--gold-glow);
-        }
-
-        .tl-date {
-            display: inline-block;
-            background: rgba(58, 123, 213, 0.12);
-            color: var(--accent-light);
-            padding: 3px 14px;
-            border-radius: 20px;
-            font-size: 9pt;
-            font-weight: 700;
-            margin-bottom: 8px;
-            direction: ltr;
-        }
-
-        .tl-title {
-            font-size: 12pt;
-            font-weight: 700;
-            color: var(--text-light);
-            margin-bottom: 4px;
-        }
-
-        .tl-org {
-            font-size: 10pt;
-            color: var(--text-muted);
-        }
-
-        /* ===== Achievement Banner ===== */
-        .achievement-banner {
-            background: linear-gradient(135deg, rgba(201, 168, 76, 0.1), rgba(201, 168, 76, 0.05));
-            border: 1px solid rgba(201, 168, 76, 0.2);
-            border-radius: 16px;
-            padding: 28px 32px;
-            margin-top: 30px;
-            display: flex;
-            align-items: flex-start;
-            gap: 20px;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .achievement-banner::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            right: 0;
-            width: 4px;
-            height: 100%;
-            background: linear-gradient(180deg, var(--gold), var(--gold-light));
-        }
-
-        .achievement-icon {
-            width: 52px;
-            height: 52px;
-            background: linear-gradient(135deg, var(--gold), var(--gold-light));
-            border-radius: 14px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--primary-dark);
-            font-size: 22px;
-            flex-shrink: 0;
-        }
-
-        .achievement-content h4 {
-            font-size: 12pt;
-            font-weight: 700;
-            color: var(--gold-light);
-            margin-bottom: 6px;
-        }
-
-        .achievement-content p {
-            font-size: 10pt;
-            color: var(--text-body);
-            line-height: 1.8;
-        }
-
-        .achievement-content .decree {
-            display: inline-block;
-            background: var(--gold);
-            color: var(--primary-dark);
-            padding: 2px 12px;
-            border-radius: 12px;
-            font-size: 9pt;
-            font-weight: 700;
-            margin-left: 6px;
-        }
-
-        /* ===== Courses Grid ===== */
-        .courses-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 16px;
-        }
-
-        .course-card {
-            background: var(--card-bg);
-            border: 1px solid var(--glass-border);
-            border-radius: 12px;
-            padding: 20px 24px;
-            transition: all 0.4s ease;
-            display: flex;
-            align-items: flex-start;
-            gap: 16px;
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-        }
-
-        .course-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-3px);
-            box-shadow: 0 8px 24px rgba(58, 123, 213, 0.08);
-        }
-
-        .course-num {
-            width: 36px;
-            height: 36px;
-            background: linear-gradient(135deg, var(--accent), var(--accent-light));
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-weight: 800;
-            font-size: 11pt;
-            flex-shrink: 0;
-        }
-
-        .course-info h4 {
-            font-size: 10.5pt;
-            font-weight: 700;
-            color: var(--text-light);
-            margin-bottom: 4px;
-        }
-
-        .course-meta {
-            font-size: 9pt;
-            color: var(--text-muted);
-            display: flex;
-            gap: 12px;
-        }
-
-        .course-meta span {
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
-
-        .course-meta i {
-            font-size: 10px;
-            color: var(--accent);
-        }
-
-        /* ===== Featured Training Program Card ===== */
-        .course-featured-card {
-            background: linear-gradient(135deg, rgba(22, 45, 80, 0.6) 0%, rgba(13, 31, 60, 0.7) 100%);
-            border: 1px solid rgba(58, 123, 213, 0.3);
-            border-radius: 16px;
-            padding: 30px 32px;
-            margin-bottom: 35px;
-            position: relative;
-            overflow: hidden;
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            transition: all 0.4s ease;
-            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
-        }
-
-        .course-featured-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            right: 0;
-            width: 4px;
-            height: 100%;
-            background: linear-gradient(180deg, var(--gold), var(--accent));
-            border-radius: 0 16px 16px 0;
-        }
-
-        .course-featured-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-3px);
-            box-shadow: 0 16px 45px rgba(58, 123, 213, 0.15);
-        }
-
-        .featured-badge-row {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-bottom: 16px;
-        }
-
-        .featured-role-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(201, 168, 76, 0.15);
-            border: 1px solid rgba(201, 168, 76, 0.35);
-            padding: 6px 16px;
-            border-radius: 30px;
-            font-size: 9pt;
-            color: var(--gold-light);
-            font-weight: 700;
-        }
-
-        .featured-meta-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: rgba(58, 123, 213, 0.15);
-            border: 1px solid rgba(58, 123, 213, 0.25);
-            padding: 6px 14px;
-            border-radius: 30px;
-            font-size: 8.5pt;
-            color: var(--accent-light);
-            font-weight: 600;
-        }
-
-        .featured-course-title {
-            font-size: 15pt;
-            font-weight: 800;
-            color: var(--text-light);
-            margin-bottom: 6px;
-            line-height: 1.5;
-        }
-
-        .featured-course-sub {
-            font-size: 10pt;
-            color: var(--gold-light);
-            margin-bottom: 16px;
-            font-weight: 600;
-        }
-
-        .featured-course-desc {
-            font-size: 10.5pt;
-            color: var(--text-body);
-            line-height: 1.9;
-            margin-bottom: 20px;
-        }
-
-        .featured-course-desc strong {
-            color: var(--text-light);
-        }
-
-        .featured-stages-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 12px;
-            margin-bottom: 24px;
-        }
-
-        .featured-stage-item {
-            background: rgba(13, 31, 60, 0.4);
-            border: 1px solid var(--glass-border);
-            border-radius: 10px;
-            padding: 12px 14px;
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-            transition: all 0.3s ease;
-        }
-
-        .featured-stage-item:hover {
-            border-color: var(--accent-light);
-            background: rgba(58, 123, 213, 0.1);
-        }
-
-        .featured-stage-icon {
-            color: var(--gold);
-            font-size: 11pt;
-            margin-top: 3px;
-            flex-shrink: 0;
-        }
-
-        .featured-stage-text {
-            font-size: 9pt;
-            color: var(--text-body);
-            line-height: 1.6;
-        }
-
-        .featured-stage-text strong {
-            color: var(--text-light);
-            display: block;
-            margin-bottom: 2px;
-        }
-
-        .featured-cta-row {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 16px;
-            padding-top: 18px;
-            border-top: 1px solid var(--glass-border);
-        }
-
-        .featured-cta-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background: linear-gradient(135deg, var(--accent), #2b6cb0);
-            color: white;
-            padding: 12px 24px;
-            border-radius: 10px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 10pt;
-            box-shadow: 0 4px 15px var(--accent-glow);
-            transition: all 0.3s ease;
-        }
-
-        .featured-cta-link:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px var(--accent-glow);
-            color: white;
-        }
-
-        .featured-live-url {
-            direction: ltr;
-            font-family: monospace;
-            font-size: 9pt;
-            color: var(--accent-light);
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        /* Light theme overrides */
-        .light-theme .course-featured-card {
-            background: linear-gradient(135deg, #ffffff 0%, #f4f8fc 100%);
-            border-color: rgba(58, 123, 213, 0.2);
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
-        }
-
-        .light-theme .featured-stage-item {
-            background: #ffffff;
-            border-color: rgba(13, 31, 60, 0.08);
-        }
-
-        .light-theme .featured-role-badge {
-            background: rgba(178, 144, 51, 0.12);
-            color: #8e7020;
-            border-color: rgba(178, 144, 51, 0.25);
-        }
-
-        /* ===== Systems Showcase ===== */
-        .systems-intro-text {
-            text-align: center;
-            max-width: 750px;
-            margin: 0 auto 40px;
-            font-size: 11pt;
-            color: var(--text-body);
-            line-height: 2;
-        }
-
-        .systems-intro-text strong {
-            color: var(--gold-light);
-        }
-
-        .system-showcase {
-            display: grid;
-            gap: 24px;
-        }
-
-        .sys-card {
-            background: var(--card-bg);
-            border: 1px solid var(--glass-border);
-            border-radius: 16px;
-            padding: 28px 32px;
-            position: relative;
-            overflow: hidden;
-            transition: all 0.4s ease;
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-        }
-
-        .sys-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            right: 0;
-            width: 4px;
-            height: 100%;
-            background: linear-gradient(180deg, var(--accent), var(--gold));
-            border-radius: 0 16px 16px 0;
-        }
-
-        .sys-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-3px);
-            box-shadow: 0 12px 40px rgba(58, 123, 213, 0.1);
-        }
-
-        .sys-header {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            margin-bottom: 14px;
-        }
-
-        .sys-logo {
-            width: 52px;
-            height: 52px;
-            object-fit: contain;
-            border-radius: 12px;
-            background: white;
-            padding: 4px;
-            border: 1px solid var(--glass-border);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-        }
-
-        .sys-icon {
-            width: 52px;
-            height: 52px;
-            background: linear-gradient(135deg, var(--primary-mid), var(--accent));
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 22px;
-            flex-shrink: 0;
-        }
-
-        .sys-name {
-            font-size: 13pt;
-            font-weight: 700;
-            color: var(--text-light);
-        }
-
-        .sys-name-en {
-            font-size: 9pt;
-            color: var(--accent-light);
-            font-weight: 400;
-            direction: ltr;
-            display: inline;
-        }
-
-        .sys-date {
-            font-size: 8.5pt;
-            color: var(--text-muted);
-            margin-top: 2px;
-        }
-
-        .sys-problem {
-            background: rgba(232, 168, 48, 0.08);
-            border: 1px solid rgba(232, 168, 48, 0.15);
-            border-radius: 10px;
-            padding: 12px 16px;
-            margin-bottom: 14px;
-            font-size: 10pt;
-            color: var(--text-body);
-            line-height: 1.8;
-        }
-
-        .sys-problem strong {
-            color: var(--gold-light);
-        }
-
-        .sys-features {
-            list-style: none;
-            padding: 0;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 6px;
-        }
-
-        .sys-features li {
-            font-size: 9.5pt;
-            color: var(--text-body);
-            display: flex;
-            align-items: flex-start;
-            gap: 8px;
-            line-height: 1.7;
-        }
-
-        .sys-features li::before {
-            content: '✦';
-            color: var(--accent-light);
-            font-size: 8px;
-            margin-top: 6px;
-            flex-shrink: 0;
-        }
-
-        /* ===== Skills ===== */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 24px;
-        }
-
-        .skills-card {
-            background: var(--card-bg);
-            border: 1px solid var(--glass-border);
-            border-radius: 16px;
-            padding: 28px;
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-        }
-
-        .skills-card h3 {
-            font-size: 13pt;
-            font-weight: 700;
-            color: var(--text-light);
-            margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .skills-card h3 i {
-            color: var(--accent);
-        }
-
-        .skill-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        .skill-tag {
-            background: rgba(58, 123, 213, 0.1);
-            color: var(--accent-light);
-            border: 1px solid rgba(58, 123, 213, 0.2);
-            padding: 6px 14px;
-            border-radius: 25px;
-            font-size: 9.5pt;
-            font-weight: 500;
-            transition: all 0.3s ease;
-        }
-
-        .skill-tag:hover {
-            background: rgba(58, 123, 213, 0.2);
-            border-color: var(--accent);
-            transform: translateY(-2px);
-        }
-
-        .skill-tag.gold {
-            background: rgba(201, 168, 76, 0.1);
-            color: var(--gold-light);
-            border-color: rgba(201, 168, 76, 0.2);
-        }
-
-        .skill-tag.gold:hover {
-            background: rgba(201, 168, 76, 0.2);
-            border-color: var(--gold);
-        }
-
-        /* ===== Languages ===== */
-        .lang-row {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            margin-bottom: 14px;
-        }
-
-        .lang-label {
-            font-size: 10.5pt;
-            color: var(--text-light);
-            font-weight: 600;
-            min-width: 80px;
-        }
-
-        .lang-bar-outer {
-            flex: 1;
-            height: 8px;
-            background: rgba(255,255,255,0.06);
-            border-radius: 10px;
-            overflow: hidden;
-        }
-
-        .lang-bar-fill {
-            height: 100%;
-            border-radius: 10px;
-            background: linear-gradient(90deg, var(--accent), var(--accent-light));
-            transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
-            width: 0;
-        }
-
-        .lang-bar-fill.gold-fill {
-            background: linear-gradient(90deg, var(--gold), var(--gold-light));
-        }
-
-        .lang-level {
-            font-size: 9pt;
-            color: var(--text-muted);
-            min-width: 50px;
-            text-align: left;
-        }
-
-        /* ===== Vision ===== */
-        .vision-section {
-            padding: 80px 40px;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .vision-bg {
-            position: absolute;
-            inset: 0;
-            background: 
-                radial-gradient(ellipse at 50% 50%, rgba(58, 123, 213, 0.08) 0%, transparent 60%),
-                linear-gradient(180deg, var(--primary-dark), rgba(13, 31, 60, 0.5), var(--primary-dark));
-        }
-
-        .vision-content {
-            max-width: 750px;
-            margin: 0 auto;
-            text-align: center;
-            position: relative;
-            z-index: 2;
-        }
-
-        .vision-icon {
-            width: 64px;
-            height: 64px;
-            background: linear-gradient(135deg, var(--accent), var(--gold));
-            border-radius: 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 26px;
-            margin: 0 auto 24px;
-            box-shadow: 0 8px 30px var(--accent-glow);
-        }
-
-        .vision-title {
-            font-size: 22pt;
-            font-weight: 800;
-            color: var(--text-light);
-            margin-bottom: 20px;
-        }
-
-        .vision-text {
-            font-size: 12pt;
-            line-height: 2.2;
-            color: var(--text-body);
-            font-weight: 500;
-        }
-
-        /* ===== Contact ===== */
-        .contact-grid {
-            display: flex;
-            justify-content: center;
-            gap: 24px;
-            flex-wrap: wrap;
-        }
-
-        .contact-card {
-            background: var(--card-bg);
-            border: 1px solid var(--glass-border);
-            border-radius: 14px;
-            padding: 20px 28px;
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            min-width: 250px;
-            transition: all 0.4s ease;
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-        }
-
-        .contact-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-3px);
-            box-shadow: 0 8px 24px rgba(58, 123, 213, 0.1);
-        }
-
-        .contact-card i {
-            width: 42px;
-            height: 42px;
-            background: linear-gradient(135deg, var(--accent), var(--accent-light));
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 16px;
-            flex-shrink: 0;
-        }
-
-        .contact-card .info-label {
-            font-size: 8.5pt;
-            color: var(--text-muted);
-            font-weight: 500;
-        }
-
-        .contact-card .info-value {
-            font-size: 10.5pt;
-            color: var(--text-light);
-            font-weight: 600;
-            direction: ltr;
-            unicode-bidi: embed;
-        }
-
-        /* ===== Footer ===== */
-        .footer {
-            text-align: center;
-            padding: 30px 40px;
-            border-top: 1px solid var(--glass-border);
-            font-size: 9pt;
-            color: var(--text-muted);
-        }
-
-        /* ===== Floating Particles ===== */
-        .particles {
-            position: absolute;
-            inset: 0;
-            overflow: hidden;
-            pointer-events: none;
-        }
-
-        .particle {
-            position: absolute;
-            width: 3px;
-            height: 3px;
-            background: var(--accent-light);
-            border-radius: 50%;
-            opacity: 0.3;
-            animation: float-up linear infinite;
-        }
-
-        @keyframes float-up {
-            0% { transform: translateY(100vh) scale(0); opacity: 0; }
-            10% { opacity: 0.3; }
-            90% { opacity: 0.3; }
-            100% { transform: translateY(-10vh) scale(1); opacity: 0; }
-        }
-
-        /* ===== Download CV Button ===== */
-        .download-fab {
-            position: fixed;
-            bottom: 30px;
-            left: 30px;
-            width: 56px;
-            height: 56px;
-            background: linear-gradient(135deg, var(--accent), var(--gold));
-            border-radius: 16px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 20px;
-            text-decoration: none;
-            box-shadow: 0 8px 30px var(--accent-glow);
-            transition: all 0.4s ease;
-            z-index: 999;
-        }
-
-        .download-fab:hover {
-            transform: translateY(-4px) scale(1.05);
-            box-shadow: 0 12px 40px var(--accent-glow);
-        }
-
-        /* ===== Language Toggle & AI Workflow & Filters & Modal ===== */
-        .lang-toggle-btn {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid var(--glass-border);
-            color: var(--text-light);
-            height: 36px;
-            padding: 0 12px;
-            border-radius: 18px;
-            cursor: pointer;
-            font-family: 'Cairo', 'Inter', sans-serif;
-            font-size: 8.5pt;
-            font-weight: 700;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            transition: all 0.25s ease;
-        }
-        .lang-toggle-btn:hover {
-            border-color: var(--gold);
-            color: var(--gold-light);
-            transform: translateY(-1px);
-        }
-
-        .hero-ai-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(212, 168, 67, 0.12);
-            border: 1px solid rgba(212, 168, 67, 0.35);
-            color: var(--gold-light);
-            padding: 6px 16px;
-            border-radius: 30px;
-            font-size: 9pt;
-            font-weight: 600;
-            margin-bottom: 18px;
-        }
-
-        .ai-workflow-strip {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 14px;
-            margin-bottom: 32px;
-        }
-        .ai-step {
-            background: var(--card-bg);
-            border: 1px solid var(--glass-border);
-            border-radius: 14px;
-            padding: 16px 18px;
-            text-align: center;
-            transition: all 0.3s ease;
-            position: relative;
-        }
-        .ai-step:hover {
-            border-color: var(--gold);
-            transform: translateY(-2px);
-        }
-        .ai-step-num {
-            width: 28px;
-            height: 28px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, var(--gold), var(--gold-light));
-            color: #0b1628;
-            font-weight: 800;
-            font-size: 9pt;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 8px;
-        }
-        .ai-step-title {
-            font-size: 9.5pt;
-            font-weight: 700;
-            color: var(--text-light);
-            margin-bottom: 4px;
-        }
-        .ai-step-desc {
-            font-size: 8.2pt;
-            color: var(--text-muted);
-            line-height: 1.5;
-        }
-
-        .sys-filters {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 10px;
-            margin-bottom: 28px;
-        }
-        .sys-filter-btn {
-            background: var(--card-bg);
-            border: 1px solid var(--glass-border);
-            color: var(--text-body);
-            padding: 8px 18px;
-            border-radius: 24px;
-            font-family: inherit;
-            font-size: 9pt;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.25s ease;
-        }
-        .sys-filter-btn:hover {
-            border-color: var(--accent);
-            color: var(--text-light);
-        }
-        .sys-filter-btn.active {
-            background: linear-gradient(135deg, var(--accent), var(--primary-mid));
-            border-color: var(--accent);
-            color: #fff;
-            box-shadow: 0 4px 15px rgba(58, 123, 213, 0.25);
-        }
-
-        .sys-card.hidden-card {
-            display: none !important;
-        }
-
-        .sys-footer {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            margin-top: 16px;
-            padding-top: 14px;
-            border-top: 1px solid var(--glass-border);
-        }
-        .sys-tech-pills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px;
-        }
-        .tech-pill {
-            font-size: 7.8pt;
-            padding: 3px 10px;
-            border-radius: 12px;
-            background: rgba(58, 123, 213, 0.12);
-            border: 1px solid rgba(58, 123, 213, 0.28);
-            color: var(--accent-light);
-            font-weight: 600;
-            direction: ltr;
-        }
-        .sys-actions {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .sys-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 6px 14px;
-            border-radius: 8px;
-            font-family: inherit;
-            font-size: 8.3pt;
-            font-weight: 700;
-            cursor: pointer;
-            text-decoration: none;
-            transition: all 0.2s ease;
-            border: 1px solid var(--glass-border);
-        }
-        .sys-btn-details {
-            background: rgba(212, 168, 67, 0.14);
-            border-color: rgba(212, 168, 67, 0.4);
-            color: var(--gold-light);
-        }
-        .sys-btn-details:hover {
-            background: var(--gold);
-            color: #0b1628;
-        }
-        .sys-btn-gh {
-            background: rgba(255, 255, 255, 0.06);
-            color: var(--text-light);
-        }
-        .sys-btn-gh:hover {
-            border-color: var(--accent-light);
-            color: var(--accent-light);
-        }
-        .sys-btn-private {
-            background: transparent;
-            color: var(--text-muted);
-            cursor: default;
-            font-weight: 600;
-        }
-
-        /* Case Study Modal */
-        .modal-overlay {
-            position: fixed;
-            inset: 0;
-            background: rgba(5, 10, 20, 0.78);
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
-            display: none;
-            align-items: center;
-            justify-content: center;
-            z-index: 2000;
-            padding: 20px;
-        }
-        .modal-overlay.open {
-            display: flex;
-        }
-        .modal-box {
-            background: var(--bg-mid, #0f1d33);
-            border: 1px solid var(--glass-border);
-            border-radius: 20px;
-            max-width: 680px;
-            width: 100%;
-            max-height: 88vh;
-            overflow-y: auto;
-            padding: 28px 32px;
-            position: relative;
-            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
-            color: var(--text-body);
-        }
-        html.light-theme .modal-box {
-            background: #ffffff;
-        }
-        .modal-close {
-            position: absolute;
-            top: 18px;
-            left: 18px;
-            width: 34px;
-            height: 34px;
-            border-radius: 50%;
-            border: 1px solid var(--glass-border);
-            background: rgba(255, 255, 255, 0.06);
-            color: var(--text-light);
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 14px;
-        }
-        html[dir="ltr"] .modal-close {
-            left: auto;
-            right: 18px;
-        }
-        .modal-close:hover {
-            border-color: var(--gold);
-            color: var(--gold);
-        }
-        .modal-header {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            margin-bottom: 18px;
-            padding-bottom: 14px;
-            border-bottom: 1px solid var(--glass-border);
-        }
-        .modal-logo {
-            width: 58px;
-            height: 58px;
-            object-fit: contain;
-            background: #fff;
-            border-radius: 12px;
-            padding: 5px;
-        }
-        .modal-title {
-            font-size: 14pt;
-            font-weight: 800;
-            color: var(--text-light);
-        }
-        .modal-subtitle {
-            font-size: 9pt;
-            color: var(--text-muted);
-        }
-        .modal-section-title {
-            font-size: 9.5pt;
-            font-weight: 700;
-            color: var(--gold-light);
-            margin: 14px 0 6px;
-        }
-        .modal-list {
-            padding-inline-start: 20px;
-            line-height: 1.85;
-            font-size: 9.5pt;
-        }
-        .copy-toast {
-            position: fixed;
-            bottom: 28px;
-            left: 50%;
-            transform: translateX(-50%) translateY(20px);
-            background: var(--gold);
-            color: #0b1628;
-            padding: 10px 22px;
-            border-radius: 30px;
-            font-weight: 700;
-            font-size: 9pt;
-            opacity: 0;
-            pointer-events: none;
-            transition: all 0.3s ease;
-            z-index: 3000;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
-        }
-        .copy-toast.show {
-            opacity: 1;
-            transform: translateX(-50%) translateY(0);
-        }
-        .contact-card.clickable {
-            cursor: pointer;
-            text-decoration: none;
-        }
-
-        html[dir="ltr"] .sys-card::before {
-            right: auto;
-            left: 0;
-            border-radius: 16px 0 0 16px;
-        }
-        html[dir="ltr"] .featured-cta-link .fa-arrow-left {
-            transform: rotate(180deg);
-        }
-
-        /* ===== Responsive ===== */
-        @media (max-width: 768px) {
-            .ai-workflow-strip { grid-template-columns: 1fr 1fr; }
-            .nav { padding: 12px 20px; }
-            .nav-links { display: none; }
-            .hero { padding: 100px 20px 60px; }
-            .hero-name { font-size: 24pt; }
-            .hero-title { font-size: 13pt; }
-            .hero-stats { gap: 24px; }
-            .stat-number { font-size: 22pt; }
-            .section { padding: 60px 20px; }
-            .about-grid { grid-template-columns: 1fr; }
-            .skills-grid { grid-template-columns: 1fr; }
-            .sys-features { grid-template-columns: 1fr; }
-            .courses-grid { grid-template-columns: 1fr; }
-            .contact-grid { flex-direction: column; align-items: center; }
+        /* =========================================================
+           RESPONSIVE DESIGN (TABLET & MOBILE)
+           ========================================================= */
+        @media (max-width: 1040px) {
+            .nav-center {
+                display: none;
+            }
+            .menu-toggle-btn {
+                display: inline-flex;
+            }
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 42px;
+            }
+            .hero-text-col {
+                align-items: center;
+            }
+            .hero-org {
+                text-align: start;
+            }
+            .hero-cta {
+                justify-content: center;
+            }
+            .portrait-stage {
+                width: min(360px, 88vw);
+            }
+            .about-bento {
+                grid-template-columns: 1fr;
+            }
+            .about-summary {
+                grid-row: auto;
+            }
+            .featured-stages-grid,
+            .ai-workflow-strip {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 640px) {
+            :root {
+                --section-pad: 68px;
+            }
+            .hero {
+                padding-top: 94px;
+            }
+            .hero-stats {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .featured-stages-grid,
+            .ai-workflow-strip {
+                grid-template-columns: 1fr;
+            }
+            .system-showcase {
+                grid-template-columns: 1fr;
+            }
+            .achievement-banner {
+                flex-direction: column;
+            }
+            .nav-brand-sub {
+                display: none;
+            }
+            .portrait-orbit-ring,
+            .portrait-orbit-ring-2 {
+                display: none;
+            }
         }
     </style>
     <script>
-        if (localStorage.getItem('theme') === 'light') {
-            document.documentElement.classList.add('light-theme');
-        }
+        (function() {
+            try {
+                if (localStorage.getItem('theme') === 'light') {
+                    document.documentElement.classList.add('light-theme');
+                }
+            } catch (e) {}
+        })();
     </script>
 </head>
 <body>
 
+<div class="page-grid-bg" aria-hidden="true"></div>
+
 <!-- Navigation -->
 <nav class="nav" id="nav">
-    <a href="#hero" class="nav-logo">
-        <span class="dot"></span>
-        <span data-i18n="nav_logo">م. إدريس فتح الله الهرى</span>
+    <a href="#hero" class="nav-brand">
+        <img src="logo/efh_monogram.png" alt="EFH Logo" class="nav-efh-logo">
+        <div class="nav-brand-text">
+            <span class="nav-brand-name" data-i18n="nav_logo">م. إدريس فتح الله الهرى</span>
+            <span class="nav-brand-sub">EFH • RADIATION &amp; SYSTEMS</span>
+        </div>
     </a>
-    <div style="display: flex; align-items: center; gap: 15px;">
-        <ul class="nav-links">
-            <li><a href="#about" class="active" data-i18n="nav_about">نبذة</a></li>
-            <li><a href="#career" data-i18n="nav_career">المسار الوظيفي</a></li>
-            <li><a href="#training" data-i18n="nav_training">التدريب</a></li>
-            <li><a href="#systems" data-i18n="nav_systems">الإنجازات</a></li>
-            <li><a href="#skills" data-i18n="nav_skills">المهارات</a></li>
-            <li><a href="#contact" data-i18n="nav_contact">التواصل</a></li>
-        </ul>
-        <button id="lang-toggle" class="lang-toggle-btn" title="Switch Language">
-            <i class="fas fa-globe"></i>
+
+    <ul class="nav-center" id="nav-links">
+        <li><a href="#about" class="active" data-i18n="nav_about">نبذة</a></li>
+        <li><a href="#career" data-i18n="nav_career">المسار الوظيفي</a></li>
+        <li><a href="#training" data-i18n="nav_training">التدريب</a></li>
+        <li><a href="#systems" data-i18n="nav_systems">الإنجازات</a></li>
+        <li><a href="#skills" data-i18n="nav_skills">المهارات</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">التواصل</a></li>
+    </ul>
+
+    <div class="nav-controls">
+        <button id="lang-toggle" class="icon-btn" type="button" title="Switch Language">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
             <span id="lang-label">EN</span>
         </button>
-        <button id="theme-toggle" class="theme-toggle-btn" title="تبديل المظهر">
-            <i class="fas fa-moon"></i>
+        <button id="theme-toggle" class="icon-btn" type="button" title="تبديل المظهر"><span id="theme-icon-slot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span></button>
+        <button id="menu-toggle" class="icon-btn menu-toggle-btn" type="button" aria-label="Menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
     </div>
 </nav>
 
-<!-- Hero -->
+<!-- Mobile Navigation Drawer -->
+<div class="mobile-drawer" id="mobile-drawer">
+    <a href="#about" data-i18n="nav_about">نبذة</a>
+    <a href="#career" data-i18n="nav_career">المسار الوظيفي</a>
+    <a href="#training" data-i18n="nav_training">التدريب</a>
+    <a href="#systems" data-i18n="nav_systems">الإنجازات</a>
+    <a href="#skills" data-i18n="nav_skills">المهارات</a>
+    <a href="#contact" data-i18n="nav_contact">التواصل</a>
+</div>
+
+<!-- Hero Section (Executive Split + 3D Precision Field) -->
 <section class="hero" id="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-grid"></div>
-    <div class="particles" id="particles"></div>
-    
-    <div class="hero-content">
-        <img src="صورة شخصية 2026.jpg" alt="م. إدريس فتح الله الهرى" class="hero-photo">
-        <div class="hero-ai-badge">
-            <i class="fas fa-microchip"></i>
-            <span data-i18n="hero_badge">24+ عاماً في القياسات الإشعاعية • مطور برمجيات باستخدام ادوات الذكاء الاصطناعى</span>
-        </div>
-        <h1 class="hero-name" data-i18n="hero_name">م. إدريس فتح الله الهرى</h1>
-        <p class="hero-title" data-i18n="hero_title">مهندس قياسات إشعاعية ومصمم منظومات رقمية</p>
-        <div class="hero-org" data-i18n="hero_org">
-            مركز القياسات الإشعاعية والتدريب<br>
-            مختبر التحاليل والقياسات الإشعاعية - بنغازي
-        </div>
-        
-        <div class="hero-stats">
-            <div class="stat-item">
-                <span class="stat-number" data-target="24">0</span>
-                <span class="stat-label" data-i18n="stat_exp">عاماً من الخبرة</span>
+    <canvas id="hero-3d-canvas" aria-hidden="true"></canvas>
+    <div class="hero-radial-glow" aria-hidden="true"></div>
+
+    <div class="hero-container">
+        <!-- Executive Identity Column -->
+        <div class="hero-text-col">
+            <div class="hero-badge">
+                <span class="badge-pulse"></span>
+                <span data-i18n="hero_badge">24+ عاماً في القياسات الإشعاعية • مطور برمجيات باستخدام ادوات الذكاء الاصطناعى</span>
             </div>
-            <div class="stat-item">
-                <span class="stat-number" data-target="7">0</span>
-                <span class="stat-label" data-i18n="stat_sys">منظومات رقمية</span>
+
+            <h1 class="hero-name" data-i18n="hero_name">م. إدريس فتح الله الهرى</h1>
+
+            <p class="hero-title" data-i18n="hero_title">مهندس قياسات إشعاعية ومصمم منظومات رقمية</p>
+
+            <div class="hero-org">
+                <i class="fas fa-atom"></i>
+                <div data-i18n="hero_org">
+                    مركز القياسات الإشعاعية والتدريب<br>
+                    مختبر التحاليل والقياسات الإشعاعية - بنغازي
+                </div>
             </div>
-            <div class="stat-item">
-                <span class="stat-number" data-target="5">0</span>
-                <span class="stat-label" data-i18n="stat_intl">دورات دولية</span>
+
+            <div class="hero-cta">
+                <a href="#systems" class="btn btn-primary">
+                    <i class="fas fa-cubes"></i>
+                    <span data-i18n="cta_systems">استعراض المنظومات الرقمية</span>
+                </a>
+                <a class="btn btn-outline" href="/edrees_cv_2026" target="_blank" rel="noopener">
+                    <i class="fas fa-file-pdf"></i>
+                    <span data-i18n="cta_cv">عرض السيرة الذاتية</span>
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-envelope"></i>
+                    <span data-i18n="cta_contact">تواصل معي</span>
+                </a>
             </div>
-            <div class="stat-item">
-                <span class="stat-number" data-target="2">0</span>
-                <span class="stat-label" data-i18n="stat_local">دورات محلية</span>
+
+            <div class="hero-stats">
+                <div class="stat-box">
+                    <span class="stat-number" data-target="24" data-suffix="+">24+</span>
+                    <span class="stat-label" data-i18n="stat_exp">عاماً من الخبرة</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number" data-target="7" data-suffix="">7</span>
+                    <span class="stat-label" data-i18n="stat_sys">منظومات رقمية</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number" data-target="5" data-suffix="">5</span>
+                    <span class="stat-label" data-i18n="stat_intl">دورات دولية</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number" data-target="2" data-suffix="">2</span>
+                    <span class="stat-label" data-i18n="stat_local">دورات محلية</span>
+                </div>
             </div>
         </div>
 
-        <div class="hero-cta">
-            <a href="#systems" class="btn btn-primary">
-                <i class="fas fa-rocket"></i>
-                <span data-i18n="cta_systems">استعراض المنظومات الرقمية</span>
-            </a>
-            <a class='btn btn-outline' href='/edrees_cv_2026' target='_blank'>
-                <i class="fas fa-file-pdf"></i>
-                <span data-i18n="cta_cv">عرض السيرة الذاتية</span>
-            </a>
-            <a href="#contact" class="btn btn-outline">
-                <i class="fas fa-envelope"></i>
-                <span data-i18n="cta_contact">تواصل معي</span>
-            </a>
+        <!-- Enlarged 3D Portrait Stage -->
+        <div class="hero-visual-col">
+            <div class="portrait-orbit-ring" aria-hidden="true"></div>
+            <div class="portrait-orbit-ring-2" aria-hidden="true"></div>
+
+            <div class="portrait-stage" id="portrait-stage" data-tilt data-tilt-max="7">
+                <div class="portrait-inner">
+                    <span class="corner-bracket cb-tl"></span>
+                    <span class="corner-bracket cb-tr"></span>
+                    <span class="corner-bracket cb-bl"></span>
+                    <span class="corner-bracket cb-br"></span>
+
+                    <img src="edrees_portrait_studio.jpg" alt="م. إدريس فتح الله الهرى" class="portrait-img">
+                    <div class="portrait-vignette"></div>
+                    <div class="portrait-sheen"></div>
+
+                    <div class="portrait-efh-chip">
+                        <img src="logo/efh_monogram.png" alt="EFH">
+                        <div class="portrait-chip-meta">
+                            <span class="portrait-chip-code">EFH • LAB HEAD</span>
+                            <span class="portrait-chip-sub" data-i18n="chip_loc">بنغازي — ليبيا</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
-    <div class="hero-scroll">
-        <i class="fas fa-chevron-down"></i>
-    </div>
+    <a href="#about" class="hero-scroll" aria-label="Scroll down">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </a>
 </section>
+
+<div class="circuit-divider"></div>
 
 <!-- About -->
 <section class="section" id="about">
     <div class="section-header reveal">
         <div class="section-label"><i class="fas fa-user-tie"></i> <span data-i18n="about_lbl">نبذة تعريفية</span></div>
         <h2 class="section-heading" data-i18n="about_hd">الملخص المهني</h2>
-        <div class="section-line"></div>
+        <div class="section-accent-bar"></div>
     </div>
 
-    <div class="about-grid">
-        <div class="summary-card about-card reveal">
+    <div class="about-bento">
+        <div class="card-3d about-summary reveal" data-tilt data-tilt-max="3">
             <p data-i18n="about_p">
                 مهندس قياسات إشعاعية بخبرة تمتد لأكثر من <strong>24 عاماً</strong> في مجال الرقابة والقياسات الإشعاعية بمؤسسة الطاقة الذرية الليبية. تدرّجت في المناصب القيادية من مهندس إلى مدير إدارة ثم مدير مركز ورئيس مختبر، مع تخصص دقيق في الكشف الإشعاعي وتحليل أطياف أشعة غاما وأجهزة المسح والقياس الإشعاعي. صمّمت ونفّذت <strong>سبع منظومات رقمية متكاملة</strong> لتحويل العمليات الورقية إلى أنظمة رقمية ذكية في المركز.
             </p>
         </div>
 
-        <div class="about-card reveal">
+        <div class="card-3d about-mini-card reveal" data-tilt data-tilt-max="5">
             <h3><i class="fas fa-graduation-cap"></i> <span data-i18n="edu_hd">المؤهل العلمي</span></h3>
             <div class="sub" data-i18n="edu_sub">كلية العلوم - جامعة بنغازي</div>
             <p data-i18n="edu_p">بكالوريوس فيزياء — 2000</p>
         </div>
 
-        <div class="about-card reveal">
+        <div class="card-3d about-mini-card reveal" data-tilt data-tilt-max="5">
             <h3><i class="fas fa-microscope"></i> <span data-i18n="exp_hd">مجال الخبرة</span></h3>
-            <ul>
-                <li><i class="fas fa-circle"></i> Radiation Detection</li>
-                <li><i class="fas fa-circle"></i> Gamma-ray Spectroscopy</li>
-                <li><i class="fas fa-circle"></i> Radiation Survey Meters &amp; Dosimeters</li>
+            <ul class="expertise-list">
+                <li>Radiation Detection</li>
+                <li>Gamma-ray Spectroscopy</li>
+                <li>Radiation Survey Meters &amp; Dosimeters</li>
             </ul>
         </div>
     </div>
 </section>
+
+<div class="circuit-divider"></div>
 
 <!-- Career -->
 <section class="section" id="career">
     <div class="section-header reveal">
         <div class="section-label"><i class="fas fa-chart-line"></i> <span data-i18n="career_lbl">المسار المهني</span></div>
         <h2 class="section-heading" data-i18n="career_hd">التسلسل الوظيفي</h2>
-        <div class="section-line"></div>
+        <div class="section-accent-bar"></div>
     </div>
 
-    <div class="timeline-container">
-        <div class="timeline-line"></div>
-        
-        <div class="tl-item reveal">
+    <div class="timeline-wrap">
+        <div class="card-3d tl-card active-role reveal" data-tilt data-tilt-max="3">
+            <span class="tl-node"></span>
             <span class="tl-date" data-i18n="tl1_d">2025 - حتى الآن</span>
             <div class="tl-title" data-i18n="tl1_t">رئيس مختبر التحاليل والقياسات الاشعاعية - بنغازى</div>
             <div class="tl-org" data-i18n="tl1_o">مركز القياسات الاشعاعية والتدريب</div>
         </div>
 
-        <div class="tl-item reveal">
+        <div class="card-3d tl-card reveal" data-tilt data-tilt-max="3">
+            <span class="tl-node"></span>
             <span class="tl-date">2023 - 2025</span>
             <div class="tl-title" data-i18n="tl2_t">مدير مركز القياسات الإشعاعية</div>
             <div class="tl-org" data-i18n="tl2_o">مؤسسة الطاقة الذرية - بنغازي</div>
         </div>
 
-        <div class="tl-item reveal">
+        <div class="card-3d tl-card reveal" data-tilt data-tilt-max="3">
+            <span class="tl-node"></span>
             <span class="tl-date">2020 - 2023</span>
             <div class="tl-title" data-i18n="tl3_t">مدير إدارة القياسات الإشعاعية</div>
             <div class="tl-org" data-i18n="tl3_o">مؤسسة الطاقة الذرية - بنغازي</div>
         </div>
 
-        <div class="tl-item reveal">
+        <div class="card-3d tl-card reveal" data-tilt data-tilt-max="3">
+            <span class="tl-node"></span>
             <span class="tl-date">2002 - 2020</span>
             <div class="tl-title" data-i18n="tl4_t">مهندس قياسات إشعاعية</div>
             <div class="tl-org" data-i18n="tl4_o">مكتب بنغازي للقياسات الإشعاعية</div>
         </div>
     </div>
 
-    <!-- Achievement -->
+    <!-- Prime Minister Decree Achievement -->
     <div class="achievement-banner reveal">
         <div class="achievement-icon">
             <i class="fas fa-award"></i>
@@ -1880,68 +2296,65 @@
     </div>
 </section>
 
+<div class="circuit-divider"></div>
+
 <!-- Training -->
 <section class="section" id="training">
     <div class="section-header reveal">
         <div class="section-label"><i class="fas fa-chalkboard-teacher"></i> <span data-i18n="tr_lbl">التدريب والتأهيل</span></div>
         <h2 class="section-heading" data-i18n="tr_hd">التدريب والبرامج التخصصية</h2>
-        <div class="section-line"></div>
+        <div class="section-accent-bar"></div>
     </div>
 
     <!-- Featured Program Delivered -->
-    <div class="course-featured-card reveal">
+    <div class="card-3d course-featured-card reveal">
         <div class="featured-badge-row">
-            <span class="featured-role-badge">
+            <span class="f-badge f-badge-primary">
                 <i class="fas fa-user-tie"></i>
                 <span data-i18n="tr_role">المُعِد والمحاضر الرئيسي</span>
             </span>
-            <span class="featured-meta-badge">
+            <span class="f-badge f-badge-meta">
                 <i class="fas fa-calendar-check"></i>
                 <span data-i18n="tr_meta1">إصدار 2026 • بنغازي</span>
             </span>
-            <span class="featured-meta-badge">
+            <span class="f-badge f-badge-meta mono">
                 <i class="fas fa-certificate"></i>
                 <span data-i18n="tr_meta2">ISO/IEC 17025 &amp; م ق ل 1106:2024</span>
             </span>
         </div>
 
-        <h3 class="featured-course-title" data-i18n="tr_ctitle">
-            الدورة المستندية لمختبر التحاليل الإشعاعية
-        </h3>
-        <div class="featured-course-sub" data-i18n="tr_csub">
-            (من استلام العينة إلى إصدار الشهادة الرسمية)
-        </div>
+        <h3 class="featured-course-title" data-i18n="tr_ctitle">الدورة المستندية لمختبر التحاليل الإشعاعية</h3>
+        <div class="featured-course-sub" data-i18n="tr_csub">(من استلام العينة إلى إصدار الشهادة الرسمية)</div>
 
         <p class="featured-course-desc" data-i18n="tr_cdesc">
             برنامج تدريبي تطبيقي ومؤسسي متكامل، قمت بإعداده وتقديمه لتدريب وتأهيل الكوادر الفنية بمختبر التحاليل والقياسات الإشعاعية التابع لمركز القياسات الإشعاعية والتدريب. يغطي البرنامج المسار الإجرائي والمستندي الكامل للتحاليل الإشعاعية، مدعوماً بـ <strong>منصة ويب رقمية وتفاعلية متكاملة</strong> تتضمن المنهج التدريبي، محاكاة صوتية وبصرية، خرائط ذهنية، ونماذج السجلات المعتمدة.
         </p>
 
-        <!-- 4 Core Stages -->
         <div class="featured-stages-grid">
-            <div class="featured-stage-item">
-                <i class="fas fa-barcode featured-stage-icon"></i>
-                <div class="featured-stage-text" data-i18n="tr_s1">
+            <div class="stage-box">
+                <i class="fas fa-barcode"></i>
+                <div data-i18n="tr_s1">
                     <strong>1. الاستلام والتكويد الموحد</strong>
                     توثيق العينات وسجل الاستلام ونظام التكويد الموحد وفق ISO/IEC 17025.
                 </div>
             </div>
-            <div class="featured-stage-item">
-                <i class="fas fa-flask-vial featured-stage-icon"></i>
-                <div class="featured-stage-text" data-i18n="tr_s2">
+            <div class="stage-box">
+                <i class="fas fa-flask-vial"></i>
+                <div data-i18n="tr_s2">
                     <strong>2. المعالجة وتجهيز الحاويات</strong>
                     عمليات التجفيف والطحن والتجنيس وتعبئة أوعية مارينيلي (Marinelli).
                 </div>
             </div>
-            <div class="featured-stage-item">
-                <i class="fas fa-chart-line featured-stage-icon"></i>
-                <div class="featured-stage-text" data-i18n="tr_s3">
+            <div class="stage-box">
+                <i class="fas fa-chart-line"></i>
+                <div data-i18n="tr_s3">
                     <strong>3. القياس الطيفي والحسابات</strong>
                     كواشف HPGe وحساب النشاط النوعي ومطابقته مع المواصفة القياسية الليبية م ق ل 1106:2024.
                 </div>
             </div>
-            <div class="featured-stage-item">
-                <i class="fas fa-file-shield featured-stage-icon"></i>
-                <div class="featured-stage-text" data-i18n="tr_s4">
+            <div class="stage-box">
+                <i class="fas fa-file-shield"></i>
+                <div data-i18n="tr_s4">
                     <strong>4. التدقيق وإصدار الشهادات</strong>
                     المراجعة الفنية، سلسلة التوقيع الثلاثي، وتوليد الشهادات الرسمية المشفرة بـ QR.
                 </div>
@@ -1949,104 +2362,105 @@
         </div>
 
         <div class="featured-cta-row">
-            <a href="https://radiological-lab-2026-v2.netlify.app/" target="_blank" class="featured-cta-link">
+            <a href="https://radiological-lab-2026-v2.netlify.app/" target="_blank" rel="noopener" class="btn btn-primary">
                 <i class="fas fa-desktop"></i>
                 <span data-i18n="tr_cta">استعراض منصة الدورة التدريبية التفاعلية</span>
-                <i class="fas fa-arrow-left" style="font-size: 9pt;"></i>
+                <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.8rem;"></i>
             </a>
-            <div class="featured-live-url">
+            <div class="live-url-pill">
                 <i class="fas fa-link"></i>
                 radiological-lab-2026-v2.netlify.app
             </div>
         </div>
     </div>
 
-    <!-- Attended Courses Header -->
-    <h3 style="font-size: 13pt; margin: 40px 0 20px; color: var(--gold-light); display: flex; align-items: center; gap: 10px;" class="reveal">
+    <h3 class="sub-section-title reveal">
         <i class="fas fa-award"></i>
         <span data-i18n="tr_att_hd">الدورات التدريبية والمشاركات الدولية والمحلية</span>
     </h3>
 
     <div class="courses-grid">
-        <div class="course-card reveal">
-            <div class="course-num">1</div>
+        <div class="card-3d course-card reveal" data-tilt data-tilt-max="4">
+            <div class="course-num">01</div>
             <div class="course-info">
                 <h4 data-i18n="c1_t">الوقاية والقياسات الإشعاعية</h4>
                 <div class="course-meta">
-                    <span><i class="fas fa-calendar"></i> 2003</span>
-                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c1_l">طرابلس</span></span>
+                    <span class="mono"><i class="fas fa-calendar"></i>2003</span>
+                    <span><i class="fas fa-map-marker-alt"></i><span data-i18n="c1_l">طرابلس</span></span>
                 </div>
             </div>
         </div>
-        <div class="course-card reveal">
-            <div class="course-num">2</div>
+        <div class="card-3d course-card reveal" data-tilt data-tilt-max="4">
+            <div class="course-num">02</div>
             <div class="course-info">
                 <h4 data-i18n="c2_t">طرق الرصد الإشعاعي البيئي</h4>
                 <div class="course-meta">
-                    <span><i class="fas fa-calendar"></i> 2007</span>
-                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c2_l">القاهرة</span></span>
+                    <span class="mono"><i class="fas fa-calendar"></i>2007</span>
+                    <span><i class="fas fa-map-marker-alt"></i><span data-i18n="c2_l">القاهرة</span></span>
                 </div>
             </div>
         </div>
-        <div class="course-card reveal">
-            <div class="course-num">3</div>
+        <div class="card-3d course-card reveal" data-tilt data-tilt-max="4">
+            <div class="course-num">03</div>
             <div class="course-info">
                 <h4 data-i18n="c3_t">أيزو 22000</h4>
                 <div class="course-meta">
-                    <span><i class="fas fa-calendar"></i> 2007</span>
-                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c3_l">بنغازي</span></span>
+                    <span class="mono"><i class="fas fa-calendar"></i>2007</span>
+                    <span><i class="fas fa-map-marker-alt"></i><span data-i18n="c3_l">بنغازي</span></span>
                 </div>
             </div>
         </div>
-        <div class="course-card reveal">
-            <div class="course-num">4</div>
+        <div class="card-3d course-card reveal" data-tilt data-tilt-max="4">
+            <div class="course-num">04</div>
             <div class="course-info">
                 <h4>Nuclear Security Workshop</h4>
                 <div class="course-meta">
-                    <span><i class="fas fa-calendar"></i> 2014</span>
-                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c4_l">إسطنبول</span></span>
+                    <span class="mono"><i class="fas fa-calendar"></i>2014</span>
+                    <span><i class="fas fa-map-marker-alt"></i><span data-i18n="c4_l">إسطنبول</span></span>
                 </div>
             </div>
         </div>
-        <div class="course-card reveal">
-            <div class="course-num">5</div>
+        <div class="card-3d course-card reveal" data-tilt data-tilt-max="4">
+            <div class="course-num">05</div>
             <div class="course-info">
                 <h4>Orphan Source Basic</h4>
                 <div class="course-meta">
-                    <span><i class="fas fa-calendar"></i> 2023</span>
-                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c5_l">عمان</span></span>
+                    <span class="mono"><i class="fas fa-calendar"></i>2023</span>
+                    <span><i class="fas fa-map-marker-alt"></i><span data-i18n="c5_l">عمان</span></span>
                 </div>
             </div>
         </div>
-        <div class="course-card reveal">
-            <div class="course-num">6</div>
+        <div class="card-3d course-card reveal" data-tilt data-tilt-max="4">
+            <div class="course-num">06</div>
             <div class="course-info">
                 <h4>Engagement and Transport Assessment</h4>
                 <div class="course-meta">
-                    <span><i class="fas fa-calendar"></i> 2024</span>
-                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c6_l">قبرص</span></span>
+                    <span class="mono"><i class="fas fa-calendar"></i>2024</span>
+                    <span><i class="fas fa-map-marker-alt"></i><span data-i18n="c6_l">قبرص</span></span>
                 </div>
             </div>
         </div>
-        <div class="course-card reveal">
-            <div class="course-num">7</div>
+        <div class="card-3d course-card reveal" data-tilt data-tilt-max="4">
+            <div class="course-num">07</div>
             <div class="course-info">
                 <h4>Orphan Source Advanced</h4>
                 <div class="course-meta">
-                    <span><i class="fas fa-calendar"></i> 2024</span>
-                    <span><i class="fas fa-map-marker-alt"></i> <span data-i18n="c7_l">قبرص</span></span>
+                    <span class="mono"><i class="fas fa-calendar"></i>2024</span>
+                    <span><i class="fas fa-map-marker-alt"></i><span data-i18n="c7_l">قبرص</span></span>
                 </div>
             </div>
         </div>
     </div>
 </section>
 
+<div class="circuit-divider"></div>
+
 <!-- Systems -->
 <section class="section" id="systems">
     <div class="section-header reveal">
-        <div class="section-label"><i class="fas fa-rocket"></i> <span data-i18n="sys_lbl">الإنجازات الرقمية</span></div>
+        <div class="section-label"><i class="fas fa-microchip"></i> <span data-i18n="sys_lbl">الإنجازات الرقمية</span></div>
         <h2 class="section-heading" data-i18n="sys_hd">إنجازات خارج نطاق مجال الخبرة</h2>
-        <div class="section-line"></div>
+        <div class="section-accent-bar"></div>
     </div>
 
     <p class="systems-intro-text reveal" data-i18n="systems_intro">
@@ -2056,22 +2470,22 @@
     <!-- AI-Native Workflow Strip -->
     <div class="ai-workflow-strip reveal">
         <div class="ai-step">
-            <div class="ai-step-num">1</div>
+            <div class="ai-step-num">STEP 01</div>
             <div class="ai-step-title" data-i18n="wf1_t">تحليل التحدي الميداني</div>
             <div class="ai-step-desc" data-i18n="wf1_d">حصر الثغرات الورقية والرقابية في المختبرات</div>
         </div>
         <div class="ai-step">
-            <div class="ai-step-num">2</div>
+            <div class="ai-step-num">STEP 02</div>
             <div class="ai-step-title" data-i18n="wf2_t">التصميم المعماري</div>
             <div class="ai-step-desc" data-i18n="wf2_d">بناء قواعد البيانات والواجهات والهوية البصرية</div>
         </div>
         <div class="ai-step">
-            <div class="ai-step-num">3</div>
+            <div class="ai-step-num">STEP 03</div>
             <div class="ai-step-title" data-i18n="wf3_t">الهندسة بالذكاء الاصطناعي</div>
             <div class="ai-step-desc" data-i18n="wf3_d">تطوير متسارع وعالي الجودة عبر أدوات AI</div>
         </div>
         <div class="ai-step">
-            <div class="ai-step-num">4</div>
+            <div class="ai-step-num">STEP 04</div>
             <div class="ai-step-title" data-i18n="wf4_t">التحقق والنشر</div>
             <div class="ai-step-desc" data-i18n="wf4_d">اختبارات آلية، تشفير رقمي، ونشر موثوق</div>
         </div>
@@ -2079,17 +2493,17 @@
 
     <!-- Category Filters -->
     <div class="sys-filters reveal">
-        <button class="sys-filter-btn active" data-filter="all" data-i18n="f_all">الكل (7)</button>
-        <button class="sys-filter-btn" data-filter="lims" data-i18n="f_lims">أنظمة المختبرات LIMS (3)</button>
-        <button class="sys-filter-btn" data-filter="sources" data-i18n="f_sources">المصادر والرقابة (2)</button>
-        <button class="sys-filter-btn" data-filter="dosimetry" data-i18n="f_dosimetry">الجرعات والمعايرة (2)</button>
+        <button class="sys-filter-btn active" type="button" data-filter="all" data-i18n="f_all">الكل (7)</button>
+        <button class="sys-filter-btn" type="button" data-filter="lims" data-i18n="f_lims">أنظمة المختبرات LIMS (3)</button>
+        <button class="sys-filter-btn" type="button" data-filter="sources" data-i18n="f_sources">المصادر والرقابة (2)</button>
+        <button class="sys-filter-btn" type="button" data-filter="dosimetry" data-i18n="f_dosimetry">الجرعات والمعايرة (2)</button>
     </div>
 
     <div class="system-showcase">
         <!-- Itqan -->
-        <div class="sys-card reveal" data-category="lims" data-system="itqan">
+        <div class="card-3d sys-card reveal" data-category="lims" data-system="itqan" data-tilt data-tilt-max="6">
             <div class="sys-header">
-                <img src="logo/itqan_logo.png" alt="Itqan" class="sys-logo">
+                <div class="sys-logo-frame"><img src="logo/itqan_logo.png" alt="Itqan" class="sys-logo"></div>
                 <div>
                     <div class="sys-name">منظومة إتقان <span class="sys-name-en">(Itqan)</span></div>
                     <div class="sys-date">2026 | تطبيق سطح المكتب</div>
@@ -2111,16 +2525,16 @@
                     <span class="tech-pill">PDF A4</span>
                     <span class="tech-pill">QR &amp; CODE_128</span>
                 </div>
-                <div class="sys-actions">
-                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('itqan')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                </div>
+                <button class="sys-btn-details" type="button" data-open-system="itqan">
+                    <i class="fas fa-expand-alt"></i> <span data-i18n="btn_details">عرض التفاصيل</span>
+                </button>
             </div>
         </div>
 
         <!-- Enjaz -->
-        <div class="sys-card reveal" data-category="lims" data-system="enjaz">
+        <div class="card-3d sys-card reveal" data-category="lims" data-system="enjaz" data-tilt data-tilt-max="6">
             <div class="sys-header">
-                <img src="logo/enjaz_logo.ico" alt="Enjaz" class="sys-logo">
+                <div class="sys-logo-frame"><img src="logo/enjaz_logo.ico" alt="Enjaz" class="sys-logo"></div>
                 <div>
                     <div class="sys-name">منظومة إنجاز 2026 <span class="sys-name-en">(Enjaz 2026)</span></div>
                     <div class="sys-date">2026 | تطبيق سطح المكتب</div>
@@ -2142,16 +2556,16 @@
                     <span class="tech-pill">SQLite</span>
                     <span class="tech-pill">Audit Log</span>
                 </div>
-                <div class="sys-actions">
-                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('enjaz')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                </div>
+                <button class="sys-btn-details" type="button" data-open-system="enjaz">
+                    <i class="fas fa-expand-alt"></i> <span data-i18n="btn_details">عرض التفاصيل</span>
+                </button>
             </div>
         </div>
 
         <!-- MASAR -->
-        <div class="sys-card reveal" data-category="sources" data-system="masar">
+        <div class="card-3d sys-card reveal" data-category="sources" data-system="masar" data-tilt data-tilt-max="6">
             <div class="sys-header">
-                <img src="logo/masar_logo.png" alt="MASAR" class="sys-logo">
+                <div class="sys-logo-frame"><img src="logo/masar_logo.png" alt="MASAR" class="sys-logo"></div>
                 <div>
                     <div class="sys-name">منظومة مسار <span class="sys-name-en">(MASAR)</span></div>
                     <div class="sys-date">2026 | تطبيق سطح المكتب</div>
@@ -2173,16 +2587,16 @@
                     <span class="tech-pill">Decay Engine</span>
                     <span class="tech-pill">SQLite</span>
                 </div>
-                <div class="sys-actions">
-                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('masar')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                </div>
+                <button class="sys-btn-details" type="button" data-open-system="masar">
+                    <i class="fas fa-expand-alt"></i> <span data-i18n="btn_details">عرض التفاصيل</span>
+                </button>
             </div>
         </div>
 
         <!-- MyDose -->
-        <div class="sys-card reveal" data-category="dosimetry" data-system="mydose">
+        <div class="card-3d sys-card reveal" data-category="dosimetry" data-system="mydose" data-tilt data-tilt-max="6">
             <div class="sys-header">
-                <img src="logo/my dose_logo.png" alt="MyDose" class="sys-logo">
+                <div class="sys-logo-frame"><img src="logo/my dose_logo.png" alt="MyDose" class="sys-logo"></div>
                 <div>
                     <div class="sys-name">منظومة مايدوز <span class="sys-name-en">(MyDose)</span></div>
                     <div class="sys-date">2026 | تطبيق سطح المكتب</div>
@@ -2204,16 +2618,16 @@
                     <span class="tech-pill">OSL / TLD</span>
                     <span class="tech-pill">ECC Calc</span>
                 </div>
-                <div class="sys-actions">
-                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('mydose')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                </div>
+                <button class="sys-btn-details" type="button" data-open-system="mydose">
+                    <i class="fas fa-expand-alt"></i> <span data-i18n="btn_details">عرض التفاصيل</span>
+                </button>
             </div>
         </div>
 
         <!-- Enjaz Web -->
-        <div class="sys-card reveal" data-category="lims" data-system="enjazweb">
+        <div class="card-3d sys-card reveal" data-category="lims" data-system="enjazweb" data-tilt data-tilt-max="6">
             <div class="sys-header">
-                <img src="logo/enjaz web_logo.png" alt="ENJAZ WEB" class="sys-logo">
+                <div class="sys-logo-frame"><img src="logo/enjaz web_logo.png" alt="ENJAZ WEB" class="sys-logo"></div>
                 <div>
                     <div class="sys-name">منظومة إنجاز ويب <span class="sys-name-en">(ENJAZ WEB v1.0)</span></div>
                     <div class="sys-date">2026 | تطبيق ويب سحابي</div>
@@ -2235,16 +2649,16 @@
                     <span class="tech-pill">JWT / RBAC</span>
                     <span class="tech-pill">Cloud LIMS</span>
                 </div>
-                <div class="sys-actions">
-                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('enjazweb')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                </div>
+                <button class="sys-btn-details" type="button" data-open-system="enjazweb">
+                    <i class="fas fa-expand-alt"></i> <span data-i18n="btn_details">عرض التفاصيل</span>
+                </button>
             </div>
         </div>
 
         <!-- Sources -->
-        <div class="sys-card reveal" data-category="sources" data-system="sources">
+        <div class="card-3d sys-card reveal" data-category="sources" data-system="sources" data-tilt data-tilt-max="6">
             <div class="sys-header">
-                <img src="logo/sources_logo.png" alt="Sources" class="sys-logo">
+                <div class="sys-logo-frame"><img src="logo/sources_logo.png" alt="Sources" class="sys-logo"></div>
                 <div>
                     <div class="sys-name">منظومة مصادر <span class="sys-name-en">(Sources)</span></div>
                     <div class="sys-date">2026 | تطبيق سطح المكتب</div>
@@ -2266,16 +2680,16 @@
                     <span class="tech-pill">EF Core + SQLite</span>
                     <span class="tech-pill">ORNL/ICRP</span>
                 </div>
-                <div class="sys-actions">
-                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('sources')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                </div>
+                <button class="sys-btn-details" type="button" data-open-system="sources">
+                    <i class="fas fa-expand-alt"></i> <span data-i18n="btn_details">عرض التفاصيل</span>
+                </button>
             </div>
         </div>
 
         <!-- CAL-QR -->
-        <div class="sys-card reveal" data-category="dosimetry" data-system="calqr">
+        <div class="card-3d sys-card reveal" data-category="dosimetry" data-system="calqr" data-tilt data-tilt-max="6">
             <div class="sys-header">
-                <img src="logo/cal_qr_logo.jpeg" alt="CAL-QR" class="sys-logo">
+                <div class="sys-logo-frame"><img src="logo/cal_qr_logo.jpeg" alt="CAL-QR" class="sys-logo"></div>
                 <div>
                     <div class="sys-name">منظومة CAL-QR <span class="sys-name-en">(CAL-QR)</span></div>
                     <div class="sys-date">2026 | تطبيق سطح المكتب</div>
@@ -2297,24 +2711,26 @@
                     <span class="tech-pill">QRCoder + HMAC</span>
                     <span class="tech-pill">SQLite</span>
                 </div>
-                <div class="sys-actions">
-                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('calqr')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                </div>
+                <button class="sys-btn-details" type="button" data-open-system="calqr">
+                    <i class="fas fa-expand-alt"></i> <span data-i18n="btn_details">عرض التفاصيل</span>
+                </button>
             </div>
         </div>
     </div>
 </section>
+
+<div class="circuit-divider"></div>
 
 <!-- Skills -->
 <section class="section" id="skills">
     <div class="section-header reveal">
         <div class="section-label"><i class="fas fa-star"></i> <span data-i18n="sk_lbl">القدرات</span></div>
         <h2 class="section-heading" data-i18n="sk_hd">المهارات</h2>
-        <div class="section-line"></div>
+        <div class="section-accent-bar"></div>
     </div>
 
     <div class="skills-grid">
-        <div class="skills-card reveal">
+        <div class="card-3d skills-card reveal" data-tilt data-tilt-max="4">
             <h3><i class="fas fa-user-shield"></i> <span data-i18n="sk_pers_hd">المهارات الشخصية</span></h3>
             <div class="skill-tags" data-i18n="sk_pers_tags">
                 <span class="skill-tag">القيادة الاستراتيجية واتخاذ القرار</span>
@@ -2333,25 +2749,25 @@
             </div>
         </div>
 
-        <div class="skills-card reveal">
+        <div class="card-3d skills-card reveal" data-tilt data-tilt-max="4">
             <h3><i class="fas fa-laptop-code"></i> <span data-i18n="tech_skills_title">المهارات التقنية والبرمجية</span></h3>
             <div class="skill-tags">
-                <span class="skill-tag gold" data-i18n="sk_ai">أدوات الذكاء الاصطناعي (AI Workflows)</span>
-                <span class="skill-tag gold">C# / .NET 8</span>
-                <span class="skill-tag gold">WPF Desktop Architecture</span>
-                <span class="skill-tag">SQLite &amp; EF Core</span>
-                <span class="skill-tag">TypeScript / Web (HTML/CSS/JS)</span>
-                <span class="skill-tag">PDF &amp; QR / HMAC Security</span>
-                <span class="skill-tag">Git &amp; GitHub</span>
-                <span class="skill-tag">Microsoft Office</span>
+                <span class="skill-tag copper-tag" data-i18n="sk_ai">أدوات الذكاء الاصطناعي (AI Workflows)</span>
+                <span class="skill-tag copper-tag mono">C# / .NET 8</span>
+                <span class="skill-tag copper-tag mono">WPF Desktop Architecture</span>
+                <span class="skill-tag mono">SQLite &amp; EF Core</span>
+                <span class="skill-tag mono">TypeScript / Web</span>
+                <span class="skill-tag mono">PDF &amp; QR / HMAC Security</span>
+                <span class="skill-tag mono">Git &amp; GitHub</span>
+                <span class="skill-tag mono">Microsoft Office</span>
             </div>
 
             <h3 style="margin-top: 28px;"><i class="fas fa-language"></i> <span data-i18n="lang_hd">اللغات</span></h3>
-            <div style="margin-top: 12px;">
+            <div class="lang-list">
                 <div class="lang-row">
                     <span class="lang-label" data-i18n="lang_ar">العربية</span>
                     <div class="lang-bar-outer">
-                        <div class="lang-bar-fill gold-fill" data-width="100"></div>
+                        <div class="lang-bar-fill" data-width="100"></div>
                     </div>
                     <span class="lang-level" data-i18n="lang_ar_lvl">لغة أم</span>
                 </div>
@@ -2369,7 +2785,7 @@
 
 <!-- Vision -->
 <section class="vision-section" id="vision">
-    <div class="vision-bg"></div>
+    <img src="logo/efh_monogram.png" alt="" class="vision-watermark" aria-hidden="true">
     <div class="vision-content reveal">
         <div class="vision-icon">
             <i class="fas fa-eye"></i>
@@ -2386,33 +2802,33 @@
     <div class="section-header reveal">
         <div class="section-label"><i class="fas fa-address-card"></i> <span data-i18n="con_lbl">تواصل</span></div>
         <h2 class="section-heading" data-i18n="con_hd">معلومات الاتصال</h2>
-        <div class="section-line"></div>
+        <div class="section-accent-bar"></div>
     </div>
 
     <div class="contact-grid">
-        <div class="contact-card reveal clickable" onclick="copyContact('+218-92-5126355')" title="نسخ الرقم">
-            <i class="fas fa-phone"></i>
+        <div class="card-3d contact-card clickable reveal" data-copy="+218-92-5126355" title="نسخ الرقم" data-tilt data-tilt-max="5">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
             <div>
                 <div class="info-label" data-i18n="c_phone">الهاتف</div>
                 <div class="info-value">+218-92-5126355</div>
             </div>
         </div>
-        <div class="contact-card reveal clickable" onclick="copyContact('+218-91-7730110')" title="نسخ الرقم">
-            <i class="fas fa-phone"></i>
+        <div class="card-3d contact-card clickable reveal" data-copy="+218-91-7730110" title="نسخ الرقم" data-tilt data-tilt-max="5">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
             <div>
                 <div class="info-label" data-i18n="c_phone">الهاتف</div>
                 <div class="info-value">+218-91-7730110</div>
             </div>
         </div>
-        <div class="contact-card reveal clickable" onclick="copyContact('edreeselhery@gmail.com')" title="نسخ البريد">
-            <i class="fas fa-envelope"></i>
+        <div class="card-3d contact-card clickable reveal" data-copy="edreeselhery@gmail.com" title="نسخ البريد" data-tilt data-tilt-max="5">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
             <div>
                 <div class="info-label" data-i18n="c_email">البريد الإلكتروني</div>
                 <div class="info-value">edreeselhery@gmail.com</div>
             </div>
         </div>
-        <div class="contact-card reveal">
-            <i class="fas fa-map-marker-alt"></i>
+        <div class="card-3d contact-card reveal" data-tilt data-tilt-max="5">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
             <div>
                 <div class="info-label" data-i18n="c_loc">الموقع</div>
                 <div class="info-value">Benghazi - Libya</div>
@@ -2422,23 +2838,22 @@
 </section>
 
 <!-- Case Study Modal -->
-<div class="modal-overlay" id="system-modal" onclick="if(event.target===this) closeSystemModal()">
+<div class="modal-overlay" id="system-modal">
     <div class="modal-box">
-        <button class="modal-close" onclick="closeSystemModal()" aria-label="Close"><i class="fas fa-times"></i></button>
+        <button class="modal-close" id="modal-close-btn" type="button" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
         <div class="modal-header">
-            <img id="m-logo" src="" alt="" class="modal-logo">
+            <img id="m-logo" src="logo/itqan_logo.png" alt="" class="modal-logo">
             <div>
                 <div id="m-title" class="modal-title"></div>
                 <div id="m-subtitle" class="modal-subtitle"></div>
             </div>
         </div>
         <div class="modal-section-title" id="m-prob-label">المشكلة المستهدفة</div>
-        <p id="m-problem" style="font-size: 9.5pt; line-height: 1.7;"></p>
+        <p id="m-problem" style="font-size: 0.94rem; line-height: 1.75;"></p>
         <div class="modal-section-title" id="m-feat-label">أبرز المميزات والقدرات</div>
         <ul id="m-features" class="modal-list"></ul>
         <div class="modal-section-title" id="m-tech-label">التقنيات المستخدمة</div>
-        <div id="m-tech" class="sys-tech-pills" style="margin-bottom: 16px;"></div>
-        <div id="m-gh-wrap"></div>
+        <div id="m-tech" class="sys-tech-pills" style="margin-bottom: 8px;"></div>
     </div>
 </div>
 
@@ -2446,115 +2861,261 @@
 
 <!-- Footer -->
 <footer class="footer">
-    <p data-i18n="footer_p">© 2026 م. إدريس فتح الله الهرى — جميع الحقوق محفوظة</p>
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <img src="logo/efh_monogram.png" alt="EFH">
+            <p data-i18n="footer_p">© 2026 م. إدريس فتح الله الهرى — جميع الحقوق محفوظة</p>
+        </div>
+        <a href="#hero" class="back-to-top" title="العودة للأعلى" aria-label="Back to top">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+        </a>
+    </div>
 </footer>
 
-<!-- Download FAB -->
-<a class='download-fab' href='/edrees_cv_2026' target='_blank' title='تحميل السيرة الذاتية'>
-    <i class="fas fa-file-download"></i>
-</a>
+<!-- Floating CV Button -->
+<a class="download-fab" href="/edrees_cv_2026" target="_blank" rel="noopener" title="عرض السيرة الذاتية"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></a>
 
 <script>
-    // ===== Theme Switcher =====
-    const themeToggleBtn = document.getElementById('theme-toggle');
-    const themeIcon = themeToggleBtn.querySelector('i');
-    
-    // Check saved theme and update toggle icon state
-    if (document.documentElement.classList.contains('light-theme')) {
-        themeIcon.className = 'fas fa-sun';
-    } else {
-        themeIcon.className = 'fas fa-moon';
+(function() {
+    // ===== Safe Storage Helper =====
+    function getStored(key) {
+        try { return localStorage.getItem(key); } catch (e) { return null; }
     }
+    function setStored(key, val) {
+        try { localStorage.setItem(key, val); } catch (e) {}
+    }
+
+    // ===== Theme Switcher (Default: Dark) =====
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeIconSlot = document.getElementById('theme-icon-slot');
+    const SUN_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
+    const MOON_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    function syncThemeIcon() {
+        const isLight = document.documentElement.classList.contains('light-theme');
+        if (themeIconSlot) themeIconSlot.innerHTML = isLight ? MOON_SVG : SUN_SVG;
+    }
+    syncThemeIcon();
 
     themeToggleBtn.addEventListener('click', () => {
         const isLight = document.documentElement.classList.toggle('light-theme');
-        localStorage.setItem('theme', isLight ? 'light' : 'dark');
-        themeIcon.className = isLight ? 'fas fa-sun' : 'fas fa-moon';
+        setStored('theme', isLight ? 'light' : 'dark');
+        syncThemeIcon();
     });
 
-    // ===== Navbar Scroll Effect =====
+    // ===== Mobile Drawer =====
+    const menuToggleBtn = document.getElementById('menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    menuToggleBtn.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('open');
+    });
+    mobileDrawer.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => mobileDrawer.classList.remove('open'));
+    });
+
+    // ===== Navbar Scroll & Active Section =====
     const nav = document.getElementById('nav');
-    window.addEventListener('scroll', () => {
-        nav.classList.toggle('scrolled', window.scrollY > 50);
-    });
-
-    // ===== Active Nav Link =====
     const sections = document.querySelectorAll('section[id]');
-    const navLinks = document.querySelectorAll('.nav-links a');
+    const navLinks = document.querySelectorAll('#nav-links a, #mobile-drawer a');
 
     window.addEventListener('scroll', () => {
-        let current = '';
+        nav.classList.toggle('scrolled', window.scrollY > 40);
+        let current = 'about';
         sections.forEach(sec => {
-            const top = sec.offsetTop - 120;
-            if (scrollY >= top) current = sec.getAttribute('id');
+            const top = sec.offsetTop - 150;
+            if (window.scrollY >= top) current = sec.getAttribute('id');
         });
         navLinks.forEach(link => {
-            link.classList.remove('active');
-            if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+            link.classList.toggle('active', link.getAttribute('href') === '#' + current);
         });
-    });
+    }, { passive: true });
 
     // ===== Scroll Reveal =====
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry, index) => {
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry, idx) => {
             if (entry.isIntersecting) {
-                setTimeout(() => {
-                    entry.target.classList.add('visible');
-                }, index * 80);
-                observer.unobserve(entry.target);
+                setTimeout(() => entry.target.classList.add('visible'), Math.min(idx * 55, 220));
+                revealObserver.unobserve(entry.target);
             }
         });
-    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
 
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
     // ===== Counter Animation =====
     const counterObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 const el = entry.target;
-                const target = parseInt(el.dataset.target);
-                let count = 0;
-                const step = Math.ceil(target / 40);
+                const target = parseInt(el.dataset.target, 10) || 0;
+                const suffix = el.dataset.suffix || '';
+                let current = 0;
+                const steps = 28;
+                const inc = target / steps;
                 const timer = setInterval(() => {
-                    count += step;
-                    if (count >= target) {
-                        count = target;
+                    current += inc;
+                    if (current >= target) {
+                        el.textContent = target + suffix;
                         clearInterval(timer);
+                    } else {
+                        el.textContent = Math.ceil(current) + suffix;
                     }
-                    el.textContent = count + '+';
-                }, 40);
+                }, 30);
                 counterObserver.unobserve(el);
             }
         });
-    }, { threshold: 0.5 });
+    }, { threshold: 0.4 });
 
     document.querySelectorAll('.stat-number').forEach(el => counterObserver.observe(el));
 
-    // ===== Language Bars Animation =====
+    // ===== Language Bars =====
     const barObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                const bar = entry.target;
-                bar.style.width = bar.dataset.width + '%';
-                barObserver.unobserve(bar);
+                entry.target.style.width = entry.target.dataset.width + '%';
+                barObserver.unobserve(entry.target);
             }
         });
-    }, { threshold: 0.5 });
+    }, { threshold: 0.35 });
 
     document.querySelectorAll('.lang-bar-fill').forEach(el => barObserver.observe(el));
 
-    // ===== Particles =====
-    const particlesEl = document.getElementById('particles');
-    for (let i = 0; i < 25; i++) {
-        const p = document.createElement('div');
-        p.className = 'particle';
-        p.style.left = Math.random() * 100 + '%';
-        p.style.animationDuration = (8 + Math.random() * 12) + 's';
-        p.style.animationDelay = Math.random() * 10 + 's';
-        p.style.width = p.style.height = (2 + Math.random() * 3) + 'px';
-        particlesEl.appendChild(p);
+    // ===== 3D Interactive Tilt + Copper Specular Sheen =====
+    const supportsHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    if (supportsHover) {
+        document.querySelectorAll('[data-tilt]').forEach(card => {
+            const maxTilt = parseFloat(card.dataset.tiltMax) || 6;
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const px = x / rect.width;
+                const py = y / rect.height;
+                const rotY = (px - 0.5) * (maxTilt * 2);
+                const rotX = (0.5 - py) * (maxTilt * 2);
+                card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+                card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+                card.style.transform = `perspective(950px) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg) translateY(-3px)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = '';
+            });
+        });
     }
+
+    // ===== Lightweight 3D Precision Circuit & Orbital Field (Hero Canvas) =====
+    (function initHero3D() {
+        const canvas = document.getElementById('hero-3d-canvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        let w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+        let mouseX = 0, mouseY = 0, targetX = 0, targetY = 0;
+        let nodes = [];
+        let animId = null;
+
+        function resize() {
+            const rect = canvas.parentElement.getBoundingClientRect();
+            w = rect.width;
+            h = rect.height;
+            canvas.width = Math.floor(w * dpr);
+            canvas.height = Math.floor(h * dpr);
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            const count = w < 640 ? 22 : 44;
+            nodes = [];
+            for (let i = 0; i < count; i++) {
+                const theta = Math.random() * Math.PI * 2;
+                const phi = Math.acos(2 * Math.random() - 1);
+                const r = 180 + Math.random() * 240;
+                nodes.push({
+                    x: r * Math.sin(phi) * Math.cos(theta),
+                    y: r * Math.sin(phi) * Math.sin(theta),
+                    z: r * Math.cos(phi),
+                    isCopper: i % 3 === 0,
+                    size: 1.4 + Math.random() * 1.8
+                });
+            }
+        }
+
+        resize();
+        window.addEventListener('resize', resize);
+        window.addEventListener('mousemove', (e) => {
+            targetX = (e.clientX / Math.max(window.innerWidth, 1) - 0.5) * 0.65;
+            targetY = (e.clientY / Math.max(window.innerHeight, 1) - 0.5) * 0.45;
+        }, { passive: true });
+
+        let angle = 0;
+        function render() {
+            ctx.clearRect(0, 0, w, h);
+            const isLight = document.documentElement.classList.contains('light-theme');
+            angle += 0.0022;
+            mouseX += (targetX - mouseX) * 0.04;
+            mouseY += (targetY - mouseY) * 0.04;
+
+            const cx = w < 1040 ? w * 0.5 : (document.documentElement.dir === 'rtl' ? w * 0.28 : w * 0.72);
+            const cy = h * 0.5;
+            const rotY = angle + mouseX;
+            const rotX = 0.25 + mouseY;
+            const cosY = Math.cos(rotY), sinY = Math.sin(rotY);
+            const cosX = Math.cos(rotX), sinX = Math.sin(rotX);
+
+            const projected = nodes.map(n => {
+                // Rotate Y
+                let x1 = n.x * cosY - n.z * sinY;
+                let z1 = n.x * sinY + n.z * cosY;
+                // Rotate X
+                let y2 = n.y * cosX - z1 * sinX;
+                let z2 = n.y * sinX + z1 * cosX;
+                const fov = 560;
+                const scale = fov / (fov + z2 + 260);
+                return {
+                    sx: cx + x1 * scale,
+                    sy: cy + y2 * scale,
+                    scale,
+                    z: z2,
+                    isCopper: n.isCopper,
+                    size: n.size * scale
+                };
+            });
+
+            // Draw precision connecting circuit links
+            const maxDist = w < 640 ? 115 : 155;
+            for (let i = 0; i < projected.length; i++) {
+                for (let j = i + 1; j < projected.length; j++) {
+                    const dx = projected[i].sx - projected[j].sx;
+                    const dy = projected[i].sy - projected[j].sy;
+                    const dist = Math.hypot(dx, dy);
+                    if (dist < maxDist) {
+                        const alpha = (1 - dist / maxDist) * (isLight ? 0.16 : 0.22);
+                        const copperLink = projected[i].isCopper || projected[j].isCopper;
+                        ctx.strokeStyle = copperLink
+                            ? `rgba(224, 138, 79, ${alpha.toFixed(3)})`
+                            : (isLight ? `rgba(91, 103, 120, ${alpha.toFixed(3)})` : `rgba(148, 160, 178, ${(alpha * 0.85).toFixed(3)})`);
+                        ctx.lineWidth = copperLink ? 1 : 0.75;
+                        ctx.beginPath();
+                        ctx.moveTo(projected[i].sx, projected[i].sy);
+                        ctx.lineTo(projected[j].sx, projected[j].sy);
+                        ctx.stroke();
+                    }
+                }
+            }
+
+            // Draw glowing nodes
+            projected.forEach(p => {
+                const a = Math.max(0.18, Math.min(0.88, p.scale * 0.75));
+                ctx.beginPath();
+                ctx.arc(p.sx, p.sy, Math.max(1, p.size), 0, Math.PI * 2);
+                ctx.fillStyle = p.isCopper
+                    ? `rgba(244, 178, 122, ${a.toFixed(2)})`
+                    : (isLight ? `rgba(91, 103, 120, ${(a * 0.55).toFixed(2)})` : `rgba(180, 192, 210, ${(a * 0.55).toFixed(2)})`);
+                ctx.fill();
+            });
+
+            animId = requestAnimationFrame(render);
+        }
+
+        if (animId) cancelAnimationFrame(animId);
+        render();
+    })();
 
     // ===== Systems Category Filter =====
     document.querySelectorAll('.sys-filter-btn').forEach(btn => {
@@ -2563,16 +3124,12 @@
             btn.classList.add('active');
             const filter = btn.dataset.filter;
             document.querySelectorAll('.sys-card').forEach(card => {
-                if (filter === 'all' || card.dataset.category === filter) {
-                    card.classList.remove('hidden-card');
-                } else {
-                    card.classList.add('hidden-card');
-                }
+                card.classList.toggle('hidden-card', !(filter === 'all' || card.dataset.category === filter));
             });
         });
     });
 
-    // ===== Case Study Modal =====
+    // ===== Case Study Modal Data & Handlers =====
     const systemsData = {
         itqan: {
             logo: 'logo/itqan_logo.png',
@@ -2584,8 +3141,7 @@
             probEn: 'Need for a specialized system to issue official radiological analysis certificates with standardized A4 layout and anti-forgery digital verification.',
             featAr: ['إصدار وإدارة شهادات التحاليل الإشعاعية (بيئية واستهلاكية)', 'توليد شهادات PDF رسمية بمعايير A4 مع نظام توقيع ثلاثي', 'تشفير رقمي عبر باركود CODE_128 ورمز QR للتحقق الفوري', 'بحث متقدم وأرشفة رقمية شاملة مع إدارة صلاحيات المستخدمين'],
             featEn: ['Issue and manage environmental & consumer radiological certificates', 'Official A4 PDF generation with 3-tier digital signature workflow', 'Anti-forgery verification via CODE_128 barcode and QR code', 'Advanced search, digital archiving, and role-based user access'],
-            tech: ['C#', 'WPF / .NET', 'PDF A4', 'QR & CODE_128'],
-            gh: 'https://github.com/edrees-76/Itqan-Certificate-System-2026'
+            tech: ['C#', 'WPF / .NET', 'PDF A4', 'QR & CODE_128']
         },
         enjaz: {
             logo: 'logo/enjaz_logo.ico',
@@ -2597,8 +3153,7 @@
             probEn: 'Replacing manual paper-based workflows for sample intake, lab analysis tracking, and certificate issuance.',
             featAr: ['تحول رقمي كامل من استلام العينات إلى إصدار الشهادات', 'لوحة تحكم ذكية مع تقارير إحصائية ورسوم بيانية تفاعلية', 'نظام أمان متعدد الطبقات مع سجل تدقيق كامل وتشفير QR', 'إصدار شهادات بيئية واستهلاكية بتصميم رسمي معتمد'],
             featEn: ['End-to-end digital workflow from sample intake to final certificate', 'Smart dashboard with statistical reports and interactive charts', 'Multi-layer security, full audit log, and QR encryption', 'Official environmental and consumer certificate templates'],
-            tech: ['C#', 'WPF', 'SQLite', 'Audit Log'],
-            gh: null
+            tech: ['C#', 'WPF', 'SQLite', 'Audit Log']
         },
         masar: {
             logo: 'logo/masar_logo.png',
@@ -2610,8 +3165,7 @@
             probEn: 'Difficulty manually tracking radioactive sources, locations, and calibration alerts.',
             featAr: ['إدارة شاملة للمصادر المشعة والنظائر وتتبع مواقعها وحالاتها', 'حساب النشاط الإشعاعي الحالي تلقائياً بناءً على معادلات الاضمحلال', 'نظام استعارة وإرجاع المصادر مع سلسلة موافقات إدارية', 'تنبيهات ذكية لمواعيد المعايرة والنشاط المنخفض'],
             featEn: ['Comprehensive tracking of radioactive sources, isotopes, and locations', 'Automatic real-time activity calculation using decay equations', 'Source loan & return workflow with administrative approvals', 'Smart alerts for calibration due dates and low activity'],
-            tech: ['C#', 'WPF', 'Decay Engine', 'SQLite'],
-            gh: 'https://github.com/edrees-76/MASAR-System'
+            tech: ['C#', 'WPF', 'Decay Engine', 'SQLite']
         },
         mydose: {
             logo: 'logo/my dose_logo.png',
@@ -2623,8 +3177,7 @@
             probEn: 'Lack of a digital system to manage occupational radiation dosimetry records for workers.',
             featAr: ['إدارة متخصصة لقياسات الجرعات الإشعاعية (Dosimetry)', 'التعامل مع أجهزة قراءة بطاقات OSL/TLD وحساب معاملات التصحيح (ECC)', 'إدارة قاعدة بيانات أجهزة القراءة ومتابعة تواريخ المعايرة', 'إصدار شهادات الجرعات الرسمية مع تحليل إحصائي بصري'],
             featEn: ['Specialized occupational radiation dosimetry management', 'OSL/TLD reader integration and ECC calibration factor calculation', 'Reader equipment database and calibration schedule tracking', 'Official dose certificate generation with visual analytics'],
-            tech: ['C#', 'WPF', 'OSL / TLD', 'ECC Calc'],
-            gh: 'https://github.com/edrees-76/My-Dose-System'
+            tech: ['C#', 'WPF', 'OSL / TLD', 'ECC Calc']
         },
         enjazweb: {
             logo: 'logo/enjaz web_logo.png',
@@ -2636,8 +3189,7 @@
             probEn: 'Need for a browser-accessible cloud version of Enjaz enabling remote branch access and real-time tracking.',
             featAr: ['نظام LIMS متكامل على الويب مع واجهة عربية كاملة (RTL)', 'إشعارات لحظية عبر WebSocket ونظام جدولة مهام خلفية', 'أمان مؤسسي متقدم: JWT + RBAC + Rate Limiting + سجل تدقيق', 'لوحة تحكم تفاعلية مع تقارير وتصدير متعدد الصيغ'],
             featEn: ['Full-featured web LIMS with native RTL Arabic interface', 'Real-time WebSocket notifications and background job scheduling', 'Enterprise security: JWT, RBAC, Rate Limiting, and audit trail', 'Interactive analytics dashboard with multi-format export'],
-            tech: ['TypeScript', 'WebSocket', 'JWT / RBAC', 'Cloud LIMS'],
-            gh: null
+            tech: ['TypeScript', 'WebSocket', 'JWT / RBAC', 'Cloud LIMS']
         },
         sources: {
             logo: 'logo/sources_logo.png',
@@ -2649,8 +3201,7 @@
             probEn: 'Need for an advanced regulatory system to inventory and track gamma & neutron sources with strict radiological safety compliance.',
             featAr: ['إدارة شاملة للمصادر والنظائر المشعة وتتبع مواقعها وسجل حيازتها', 'الحساب التلقائي للنشاط الإشعاعي ومعدلات الجرعة (ORNL/ICRP)', 'نظام صلاحيات وأمان متكامل مع تنبيهات ذكية للمعايرة', 'استخراج تقارير التفتيش والرقابة الإشعاعية ولوحة تحكم تفاعلية'],
             featEn: ['Complete inventory & custody tracking for gamma and neutron sources', 'Automated activity decay and dose-rate calculations (ORNL/ICRP)', 'Role-based authorization with smart calibration & activity alerts', 'Regulatory inspection reports and interactive statistics dashboard'],
-            tech: ['C# / .NET 8', 'WPF', 'EF Core + SQLite', 'ORNL/ICRP'],
-            gh: null
+            tech: ['C# / .NET 8', 'WPF', 'EF Core + SQLite', 'ORNL/ICRP']
         },
         calqr: {
             logo: 'logo/cal_qr_logo.jpeg',
@@ -2662,16 +3213,19 @@
             probEn: 'Need for a dedicated SSDL calibration certificate system with cryptographic QR/HMAC verification to prevent forgery.',
             featAr: ['إصدار شهادات المعايرة الرسمية بصيغة PDF وفق قوالب معتمدة', 'تشفير وتوثيق رقمي عبر رمز QR وتوقيع HMAC للتحقق الفوري', 'إدارة الأجهزة والجهات المالكة مع خط زمني تاريخي للمعايرات', 'لوحة تحكم وتنبيهات تلقائية لمواعيد انتهاء المعايرة ونسخ احتياطي'],
             featEn: ['Official SSDL calibration PDF certificates using QuestPDF templates', 'Embedded QR code and HMAC digital signature verification', 'Device & owner management with visual calibration history timeline', 'Dashboard, expiry alerts, reporting, and automated backups'],
-            tech: ['C# / .NET 8', 'QuestPDF', 'QRCoder + HMAC', 'SQLite'],
-            gh: 'https://github.com/edrees-76/cal-qr'
+            tech: ['C# / .NET 8', 'QuestPDF', 'QRCoder + HMAC', 'SQLite']
         }
     };
+
+    const modalOverlay = document.getElementById('system-modal');
+    const modalCloseBtn = document.getElementById('modal-close-btn');
 
     function openSystemModal(key) {
         const d = systemsData[key];
         if (!d) return;
         const isEn = document.documentElement.lang === 'en';
-        document.getElementById('m-logo').src = d.logo;
+        const cardLogo = document.querySelector(`.sys-card[data-system="${key}"] .sys-logo`);
+        document.getElementById('m-logo').src = cardLogo ? cardLogo.src : d.logo;
         document.getElementById('m-title').textContent = isEn ? d.titleEn : d.titleAr;
         document.getElementById('m-subtitle').textContent = isEn ? d.subEn : d.subAr;
         document.getElementById('m-prob-label').textContent = isEn ? 'Target Problem' : 'المشكلة المستهدفة';
@@ -2680,28 +3234,55 @@
         document.getElementById('m-problem').textContent = isEn ? d.probEn : d.probAr;
         document.getElementById('m-features').innerHTML = (isEn ? d.featEn : d.featAr).map(f => `<li>${f}</li>`).join('');
         document.getElementById('m-tech').innerHTML = d.tech.map(t => `<span class="tech-pill">${t}</span>`).join('');
-        document.getElementById('m-gh-wrap').innerHTML = '';
-        document.getElementById('system-modal').classList.add('open');
+        modalOverlay.classList.add('open');
     }
 
     function closeSystemModal() {
-        document.getElementById('system-modal').classList.remove('open');
+        modalOverlay.classList.remove('open');
     }
 
+    document.querySelectorAll('[data-open-system]').forEach(btn => {
+        btn.addEventListener('click', () => openSystemModal(btn.dataset.openSystem));
+    });
+    modalCloseBtn.addEventListener('click', closeSystemModal);
+    modalOverlay.addEventListener('click', (e) => {
+        if (e.target === modalOverlay) closeSystemModal();
+    });
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') closeSystemModal();
     });
 
-    // ===== Click-to-Copy Contact =====
-    function copyContact(text) {
-        if (!navigator.clipboard) return;
-        navigator.clipboard.writeText(text).then(() => {
-            const toast = document.getElementById('copy-toast');
-            toast.textContent = document.documentElement.lang === 'en' ? `Copied: ${text}` : `تم النسخ: ${text}`;
-            toast.classList.add('show');
-            setTimeout(() => toast.classList.remove('show'), 2200);
-        });
+    // ===== Click-to-Copy Contact (with safe fallback) =====
+    function showToast(msg) {
+        const toast = document.getElementById('copy-toast');
+        toast.textContent = msg;
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2200);
     }
+
+    function copyText(text) {
+        const msg = document.documentElement.lang === 'en' ? `Copied: ${text}` : `تم النسخ: ${text}`;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
+        } else {
+            fallbackCopy(text, msg);
+        }
+    }
+
+    function fallbackCopy(text, msg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast(msg); } catch (e) {}
+        document.body.removeChild(ta);
+    }
+
+    document.querySelectorAll('[data-copy]').forEach(card => {
+        card.addEventListener('click', () => copyText(card.dataset.copy));
+    });
 
     // ===== Bilingual AR / EN Switcher =====
     const i18nStrings = {
@@ -2717,6 +3298,7 @@
             hero_name: 'م. إدريس فتح الله الهرى',
             hero_title: 'مهندس قياسات إشعاعية ومصمم منظومات رقمية',
             hero_org: 'مركز القياسات الإشعاعية والتدريب<br>مختبر التحاليل والقياسات الإشعاعية - بنغازي',
+            chip_loc: 'بنغازي — ليبيا',
             stat_exp: 'عاماً من الخبرة',
             stat_sys: 'منظومات رقمية',
             stat_intl: 'دورات دولية',
@@ -2808,6 +3390,7 @@
             hero_name: 'Eng. Edrees F. Elhery',
             hero_title: 'Radiation Measurements Engineer & Digital Systems Architect',
             hero_org: 'Radiation Measurements & Training Center<br>Radiological Analysis & Measurements Lab - Benghazi',
+            chip_loc: 'Benghazi — Libya',
             stat_exp: 'Years of Experience',
             stat_sys: 'Digital Systems',
             stat_intl: 'International Courses',
@@ -2914,17 +3497,15 @@
             if (probEl) probEl.innerHTML = `<strong>${isEn ? 'Problem:' : 'المشكلة:'}</strong> ${isEn ? d.probEn : d.probAr}`;
             if (featEl) featEl.innerHTML = (isEn ? d.featEn : d.featAr).map(f => `<li>${f}</li>`).join('');
         });
-        localStorage.setItem('site_lang', lang);
+        setStored('site_lang', lang);
     }
 
     langToggleBtn.addEventListener('click', () => {
-        const next = document.documentElement.lang === 'en' ? 'ar' : 'en';
-        applyLanguage(next);
+        applyLanguage(document.documentElement.lang === 'en' ? 'ar' : 'en');
     });
 
-    const savedLang = localStorage.getItem('site_lang');
-    if (savedLang === 'en') applyLanguage('en');
+    if (getStored('site_lang') === 'en') applyLanguage('en');
+})();
 </script>
-
 </body>
 </html>
