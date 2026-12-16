@@ -1,0 +1,2100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>م. إدريس فتح الله الهرى | مهندس قياسات إشعاعية</title>
+    <meta name="description" content="السيرة الذاتية للمهندس إدريس فتح الله الهرى - مهندس قياسات إشعاعية بخبرة تمتد لأكثر من 24 عاماً في مؤسسة الطاقة الذرية الليبية">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* ===== CSS Variables ===== */
+        :root {
+            --primary-dark: #050d1a;
+            --primary: #0a1628;
+            --primary-mid: #0d1f3c;
+            --primary-light: #162d50;
+            --accent: #3a7bd5;
+            --accent-light: #5a9be6;
+            --accent-glow: rgba(58, 123, 213, 0.3);
+            --gold: #c9a84c;
+            --gold-light: #e8cc73;
+            --gold-glow: rgba(201, 168, 76, 0.25);
+            --text-light: #ffffff;
+            --text-muted: #8a9bb5;
+            --text-body: #c0cfe0;
+            --glass-bg: rgba(13, 31, 60, 0.6);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --glass-hover: rgba(255, 255, 255, 0.12);
+            --card-bg: rgba(22, 45, 80, 0.4);
+            --section-gap: 100px;
+        }
+
+        /* ===== Light Theme ===== */
+        .light-theme {
+            --primary-dark: #f0f4f8;
+            --primary: #ffffff;
+            --primary-mid: #e1e8f0;
+            --primary-light: #d0dceb;
+            --accent: #3a7bd5;
+            --accent-light: #1e64c3;
+            --accent-glow: rgba(58, 123, 213, 0.12);
+            --gold: #b29033;
+            --gold-light: #8e7020;
+            --gold-glow: rgba(178, 144, 51, 0.15);
+            --text-light: #0d1f3c;
+            --text-muted: #62758f;
+            --text-body: #33445c;
+            --glass-bg: rgba(255, 255, 255, 0.7);
+            --glass-border: rgba(13, 31, 60, 0.08);
+            --glass-hover: rgba(13, 31, 60, 0.04);
+            --card-bg: rgba(255, 255, 255, 0.55);
+        }
+
+        .light-theme .hero-bg {
+            background: 
+                radial-gradient(ellipse at 30% 20%, rgba(58, 123, 213, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 70% 80%, rgba(178, 144, 51, 0.06) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 50%, rgba(208, 220, 235, 0.3) 0%, transparent 70%);
+        }
+
+        .light-theme .hero-grid {
+            background-image: 
+                linear-gradient(rgba(58, 123, 213, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(58, 123, 213, 0.04) 1px, transparent 1px);
+        }
+
+        .light-theme .nav.scrolled {
+            background: rgba(240, 244, 248, 0.9);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .light-theme .summary-card {
+            background: linear-gradient(135deg, var(--card-bg), rgba(58, 123, 213, 0.04));
+        }
+
+        .light-theme .sys-problem {
+            background: rgba(232, 168, 48, 0.06);
+            border-color: rgba(232, 168, 48, 0.15);
+            color: #79550b;
+        }
+
+        .light-theme .sys-problem strong {
+            color: #b27f12;
+        }
+
+        .light-theme .particle {
+            background: var(--accent);
+            opacity: 0.15;
+        }
+
+        /* ===== Theme Toggle Button ===== */
+        .theme-toggle-btn {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            color: var(--text-light);
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .theme-toggle-btn:hover {
+            background: var(--glass-hover);
+            border-color: var(--accent);
+            transform: scale(1.05);
+        }
+
+        /* ===== Reset & Base ===== */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: var(--primary-dark);
+            color: var(--text-body);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* ===== Scrollbar ===== */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--primary-dark); }
+        ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--accent-light); }
+
+        /* ===== Navigation ===== */
+        .nav {
+            position: fixed;
+            top: 0;
+            right: 0;
+            left: 0;
+            z-index: 1000;
+            padding: 16px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav.scrolled {
+            background: rgba(5, 13, 26, 0.92);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 10px 40px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .nav-logo {
+            font-size: 16pt;
+            font-weight: 800;
+            color: var(--text-light);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-logo .dot {
+            width: 10px;
+            height: 10px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: inline-block;
+            animation: pulse-dot 2s infinite;
+        }
+
+        @keyframes pulse-dot {
+            0%, 100% { box-shadow: 0 0 0 0 var(--gold-glow); }
+            50% { box-shadow: 0 0 0 8px transparent; }
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 10pt;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--text-light);
+            background: rgba(58, 123, 213, 0.15);
+        }
+
+        .nav-links a.active::after {
+            content: '';
+            position: absolute;
+            bottom: 2px;
+            right: 50%;
+            transform: translateX(50%);
+            width: 20px;
+            height: 2px;
+            background: var(--gold);
+            border-radius: 2px;
+        }
+
+        /* ===== Hero ===== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            padding: 120px 40px 80px;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background: 
+                radial-gradient(ellipse at 30% 20%, rgba(58, 123, 213, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 70% 80%, rgba(201, 168, 76, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 50%, rgba(22, 45, 80, 0.5) 0%, transparent 70%);
+            animation: hero-glow 8s ease-in-out infinite alternate;
+        }
+
+        @keyframes hero-glow {
+            0% { opacity: 0.8; }
+            100% { opacity: 1; }
+        }
+
+        .hero-grid {
+            position: absolute;
+            inset: 0;
+            background-image: 
+                linear-gradient(rgba(58, 123, 213, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(58, 123, 213, 0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+            animation: grid-move 20s linear infinite;
+        }
+
+        @keyframes grid-move {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(60px, 60px); }
+        }
+
+        .hero-content {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(201, 168, 76, 0.12);
+            border: 1px solid rgba(201, 168, 76, 0.25);
+            padding: 6px 20px;
+            border-radius: 30px;
+            font-size: 9pt;
+            color: var(--gold-light);
+            font-weight: 600;
+            margin-bottom: 24px;
+            animation: fade-in-up 0.8s ease 0.2s both;
+        }
+
+        .hero-badge i {
+            font-size: 10px;
+            animation: spin-slow 4s linear infinite;
+        }
+
+        @keyframes spin-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .hero-photo {
+            width: 115px;
+            height: 115px;
+            border-radius: 50%;
+            border: 3px solid var(--gold);
+            object-fit: cover;
+            object-position: top;
+            margin-bottom: 24px;
+            box-shadow: 0 0 40px var(--gold-glow), 0 0 80px rgba(201, 168, 76, 0.1);
+            animation: fade-in-up 0.8s ease 0.3s both;
+        }
+
+        .hero-name {
+            font-size: 38pt;
+            font-weight: 900;
+            color: var(--text-light);
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+            animation: fade-in-up 0.8s ease 0.4s both;
+            text-shadow: 0 4px 30px rgba(0,0,0,0.3);
+        }
+
+        .hero-title {
+            font-size: 16pt;
+            font-weight: 500;
+            color: var(--gold-light);
+            margin-bottom: 12px;
+            animation: fade-in-up 0.8s ease 0.5s both;
+        }
+
+        .hero-org {
+            font-size: 11pt;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            animation: fade-in-up 0.8s ease 0.6s both;
+            line-height: 2;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 40px;
+            animation: fade-in-up 0.8s ease 0.7s both;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 28pt;
+            font-weight: 900;
+            color: var(--accent-light);
+            line-height: 1;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 9pt;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .hero-cta {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            animation: fade-in-up 0.8s ease 0.8s both;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 28px;
+            border-radius: 12px;
+            font-family: 'Cairo', sans-serif;
+            font-size: 11pt;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            box-shadow: 0 4px 20px var(--accent-glow);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px var(--accent-glow);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--text-light);
+            border: 1.5px solid var(--glass-border);
+        }
+
+        .btn-outline:hover {
+            background: var(--glass-hover);
+            border-color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .hero-scroll {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+            color: var(--text-muted);
+            font-size: 20px;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-10px); }
+            60% { transform: translateX(-50%) translateY(-5px); }
+        }
+
+        @keyframes fade-in-up {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ===== Section Common ===== */
+        .section {
+            padding: 80px 40px;
+            max-width: 1100px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 9pt;
+            font-weight: 700;
+            color: var(--accent-light);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .section-label i {
+            font-size: 12px;
+        }
+
+        .section-heading {
+            font-size: 24pt;
+            font-weight: 800;
+            color: var(--text-light);
+            margin-bottom: 12px;
+        }
+
+        .section-line {
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent), var(--gold));
+            margin: 0 auto;
+            border-radius: 3px;
+        }
+
+        /* ===== Reveal Animation ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ===== About Section ===== */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .about-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 32px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .about-card h3 {
+            font-size: 13pt;
+            font-weight: 700;
+            color: var(--text-light);
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .about-card h3 i {
+            color: var(--accent);
+            font-size: 16px;
+        }
+
+        .about-card .sub {
+            font-size: 9.5pt;
+            color: var(--accent-light);
+            margin-bottom: 10px;
+        }
+
+        .about-card p, .about-card li {
+            font-size: 10.5pt;
+            color: var(--text-body);
+            line-height: 1.8;
+        }
+
+        .about-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .about-card ul li {
+            padding: 6px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .about-card ul li i {
+            color: var(--gold);
+            font-size: 8px;
+            flex-shrink: 0;
+        }
+
+        /* Summary special card */
+        .summary-card {
+            grid-column: 1 / -1;
+            background: linear-gradient(135deg, var(--card-bg), rgba(58, 123, 213, 0.08));
+            border-right: 3px solid var(--accent);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .summary-card::before {
+            content: '\f10d';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            font-size: 40pt;
+            color: rgba(58, 123, 213, 0.05);
+            pointer-events: none;
+        }
+
+        .summary-card p {
+            font-size: 11pt;
+            line-height: 2;
+            color: var(--text-body);
+        }
+
+        .summary-card strong {
+            color: var(--gold-light);
+        }
+
+        /* ===== Timeline ===== */
+        .timeline-container {
+            position: relative;
+            padding-right: 40px;
+        }
+
+        .timeline-line {
+            position: absolute;
+            right: 15px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, var(--accent), var(--gold), transparent);
+        }
+
+        .tl-item {
+            position: relative;
+            margin-bottom: 30px;
+            padding: 24px 28px;
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 14px;
+            transition: all 0.4s ease;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .tl-item:hover {
+            border-color: var(--accent);
+            transform: translateX(-5px);
+            box-shadow: 0 8px 30px rgba(58, 123, 213, 0.1);
+        }
+
+        .tl-item::before {
+            content: '';
+            position: absolute;
+            right: -33px;
+            top: 28px;
+            width: 14px;
+            height: 14px;
+            background: var(--primary-dark);
+            border: 3px solid var(--accent);
+            border-radius: 50%;
+            z-index: 2;
+        }
+
+        .tl-item:first-child::before {
+            border-color: var(--gold);
+            box-shadow: 0 0 12px var(--gold-glow);
+        }
+
+        .tl-date {
+            display: inline-block;
+            background: rgba(58, 123, 213, 0.12);
+            color: var(--accent-light);
+            padding: 3px 14px;
+            border-radius: 20px;
+            font-size: 9pt;
+            font-weight: 700;
+            margin-bottom: 8px;
+            direction: ltr;
+        }
+
+        .tl-title {
+            font-size: 12pt;
+            font-weight: 700;
+            color: var(--text-light);
+            margin-bottom: 4px;
+        }
+
+        .tl-org {
+            font-size: 10pt;
+            color: var(--text-muted);
+        }
+
+        /* ===== Achievement Banner ===== */
+        .achievement-banner {
+            background: linear-gradient(135deg, rgba(201, 168, 76, 0.1), rgba(201, 168, 76, 0.05));
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            border-radius: 16px;
+            padding: 28px 32px;
+            margin-top: 30px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .achievement-banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--gold), var(--gold-light));
+        }
+
+        .achievement-icon {
+            width: 52px;
+            height: 52px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-dark);
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+
+        .achievement-content h4 {
+            font-size: 12pt;
+            font-weight: 700;
+            color: var(--gold-light);
+            margin-bottom: 6px;
+        }
+
+        .achievement-content p {
+            font-size: 10pt;
+            color: var(--text-body);
+            line-height: 1.8;
+        }
+
+        .achievement-content .decree {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--primary-dark);
+            padding: 2px 12px;
+            border-radius: 12px;
+            font-size: 9pt;
+            font-weight: 700;
+            margin-left: 6px;
+        }
+
+        /* ===== Courses Grid ===== */
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 16px;
+        }
+
+        .course-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 20px 24px;
+            transition: all 0.4s ease;
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .course-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(58, 123, 213, 0.08);
+        }
+
+        .course-num {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 800;
+            font-size: 11pt;
+            flex-shrink: 0;
+        }
+
+        .course-info h4 {
+            font-size: 10.5pt;
+            font-weight: 700;
+            color: var(--text-light);
+            margin-bottom: 4px;
+        }
+
+        .course-meta {
+            font-size: 9pt;
+            color: var(--text-muted);
+            display: flex;
+            gap: 12px;
+        }
+
+        .course-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .course-meta i {
+            font-size: 10px;
+            color: var(--accent);
+        }
+
+        /* ===== Featured Training Program Card ===== */
+        .course-featured-card {
+            background: linear-gradient(135deg, rgba(22, 45, 80, 0.6) 0%, rgba(13, 31, 60, 0.7) 100%);
+            border: 1px solid rgba(58, 123, 213, 0.3);
+            border-radius: 16px;
+            padding: 30px 32px;
+            margin-bottom: 35px;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+        }
+
+        .course-featured-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--gold), var(--accent));
+            border-radius: 0 16px 16px 0;
+        }
+
+        .course-featured-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 16px 45px rgba(58, 123, 213, 0.15);
+        }
+
+        .featured-badge-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .featured-role-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(201, 168, 76, 0.15);
+            border: 1px solid rgba(201, 168, 76, 0.35);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 9pt;
+            color: var(--gold-light);
+            font-weight: 700;
+        }
+
+        .featured-meta-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(58, 123, 213, 0.15);
+            border: 1px solid rgba(58, 123, 213, 0.25);
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 8.5pt;
+            color: var(--accent-light);
+            font-weight: 600;
+        }
+
+        .featured-course-title {
+            font-size: 15pt;
+            font-weight: 800;
+            color: var(--text-light);
+            margin-bottom: 6px;
+            line-height: 1.5;
+        }
+
+        .featured-course-sub {
+            font-size: 10pt;
+            color: var(--gold-light);
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+
+        .featured-course-desc {
+            font-size: 10.5pt;
+            color: var(--text-body);
+            line-height: 1.9;
+            margin-bottom: 20px;
+        }
+
+        .featured-course-desc strong {
+            color: var(--text-light);
+        }
+
+        .featured-stages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .featured-stage-item {
+            background: rgba(13, 31, 60, 0.4);
+            border: 1px solid var(--glass-border);
+            border-radius: 10px;
+            padding: 12px 14px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .featured-stage-item:hover {
+            border-color: var(--accent-light);
+            background: rgba(58, 123, 213, 0.1);
+        }
+
+        .featured-stage-icon {
+            color: var(--gold);
+            font-size: 11pt;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+        .featured-stage-text {
+            font-size: 9pt;
+            color: var(--text-body);
+            line-height: 1.6;
+        }
+
+        .featured-stage-text strong {
+            color: var(--text-light);
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .featured-cta-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding-top: 18px;
+            border-top: 1px solid var(--glass-border);
+        }
+
+        .featured-cta-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, var(--accent), #2b6cb0);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 10pt;
+            box-shadow: 0 4px 15px var(--accent-glow);
+            transition: all 0.3s ease;
+        }
+
+        .featured-cta-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px var(--accent-glow);
+            color: white;
+        }
+
+        .featured-live-url {
+            direction: ltr;
+            font-family: monospace;
+            font-size: 9pt;
+            color: var(--accent-light);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Light theme overrides */
+        .light-theme .course-featured-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f4f8fc 100%);
+            border-color: rgba(58, 123, 213, 0.2);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+        }
+
+        .light-theme .featured-stage-item {
+            background: #ffffff;
+            border-color: rgba(13, 31, 60, 0.08);
+        }
+
+        .light-theme .featured-role-badge {
+            background: rgba(178, 144, 51, 0.12);
+            color: #8e7020;
+            border-color: rgba(178, 144, 51, 0.25);
+        }
+
+        /* ===== Systems Showcase ===== */
+        .systems-intro-text {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 40px;
+            font-size: 11pt;
+            color: var(--text-body);
+            line-height: 2;
+        }
+
+        .systems-intro-text strong {
+            color: var(--gold-light);
+        }
+
+        .system-showcase {
+            display: grid;
+            gap: 24px;
+        }
+
+        .sys-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 28px 32px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .sys-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--accent), var(--gold));
+            border-radius: 0 16px 16px 0;
+        }
+
+        .sys-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 40px rgba(58, 123, 213, 0.1);
+        }
+
+        .sys-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 14px;
+        }
+
+        .sys-logo {
+            width: 52px;
+            height: 52px;
+            object-fit: contain;
+            border-radius: 12px;
+            background: white;
+            padding: 4px;
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .sys-icon {
+            width: 52px;
+            height: 52px;
+            background: linear-gradient(135deg, var(--primary-mid), var(--accent));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+
+        .sys-name {
+            font-size: 13pt;
+            font-weight: 700;
+            color: var(--text-light);
+        }
+
+        .sys-name-en {
+            font-size: 9pt;
+            color: var(--accent-light);
+            font-weight: 400;
+            direction: ltr;
+            display: inline;
+        }
+
+        .sys-date {
+            font-size: 8.5pt;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        .sys-problem {
+            background: rgba(232, 168, 48, 0.08);
+            border: 1px solid rgba(232, 168, 48, 0.15);
+            border-radius: 10px;
+            padding: 12px 16px;
+            margin-bottom: 14px;
+            font-size: 10pt;
+            color: var(--text-body);
+            line-height: 1.8;
+        }
+
+        .sys-problem strong {
+            color: var(--gold-light);
+        }
+
+        .sys-features {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px;
+        }
+
+        .sys-features li {
+            font-size: 9.5pt;
+            color: var(--text-body);
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            line-height: 1.7;
+        }
+
+        .sys-features li::before {
+            content: '✦';
+            color: var(--accent-light);
+            font-size: 8px;
+            margin-top: 6px;
+            flex-shrink: 0;
+        }
+
+        /* ===== Skills ===== */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .skills-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 28px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .skills-card h3 {
+            font-size: 13pt;
+            font-weight: 700;
+            color: var(--text-light);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .skills-card h3 i {
+            color: var(--accent);
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skill-tag {
+            background: rgba(58, 123, 213, 0.1);
+            color: var(--accent-light);
+            border: 1px solid rgba(58, 123, 213, 0.2);
+            padding: 6px 14px;
+            border-radius: 25px;
+            font-size: 9.5pt;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .skill-tag:hover {
+            background: rgba(58, 123, 213, 0.2);
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .skill-tag.gold {
+            background: rgba(201, 168, 76, 0.1);
+            color: var(--gold-light);
+            border-color: rgba(201, 168, 76, 0.2);
+        }
+
+        .skill-tag.gold:hover {
+            background: rgba(201, 168, 76, 0.2);
+            border-color: var(--gold);
+        }
+
+        /* ===== Languages ===== */
+        .lang-row {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 14px;
+        }
+
+        .lang-label {
+            font-size: 10.5pt;
+            color: var(--text-light);
+            font-weight: 600;
+            min-width: 80px;
+        }
+
+        .lang-bar-outer {
+            flex: 1;
+            height: 8px;
+            background: rgba(255,255,255,0.06);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .lang-bar-fill {
+            height: 100%;
+            border-radius: 10px;
+            background: linear-gradient(90deg, var(--accent), var(--accent-light));
+            transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+            width: 0;
+        }
+
+        .lang-bar-fill.gold-fill {
+            background: linear-gradient(90deg, var(--gold), var(--gold-light));
+        }
+
+        .lang-level {
+            font-size: 9pt;
+            color: var(--text-muted);
+            min-width: 50px;
+            text-align: left;
+        }
+
+        /* ===== Vision ===== */
+        .vision-section {
+            padding: 80px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .vision-bg {
+            position: absolute;
+            inset: 0;
+            background: 
+                radial-gradient(ellipse at 50% 50%, rgba(58, 123, 213, 0.08) 0%, transparent 60%),
+                linear-gradient(180deg, var(--primary-dark), rgba(13, 31, 60, 0.5), var(--primary-dark));
+        }
+
+        .vision-content {
+            max-width: 750px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .vision-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, var(--accent), var(--gold));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 26px;
+            margin: 0 auto 24px;
+            box-shadow: 0 8px 30px var(--accent-glow);
+        }
+
+        .vision-title {
+            font-size: 22pt;
+            font-weight: 800;
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+
+        .vision-text {
+            font-size: 12pt;
+            line-height: 2.2;
+            color: var(--text-body);
+            font-weight: 500;
+        }
+
+        /* ===== Contact ===== */
+        .contact-grid {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .contact-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 14px;
+            padding: 20px 28px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            min-width: 250px;
+            transition: all 0.4s ease;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .contact-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(58, 123, 213, 0.1);
+        }
+
+        .contact-card i {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+
+        .contact-card .info-label {
+            font-size: 8.5pt;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .contact-card .info-value {
+            font-size: 10.5pt;
+            color: var(--text-light);
+            font-weight: 600;
+            direction: ltr;
+            unicode-bidi: embed;
+        }
+
+        /* ===== Footer ===== */
+        .footer {
+            text-align: center;
+            padding: 30px 40px;
+            border-top: 1px solid var(--glass-border);
+            font-size: 9pt;
+            color: var(--text-muted);
+        }
+
+        /* ===== Floating Particles ===== */
+        .particles {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: var(--accent-light);
+            border-radius: 50%;
+            opacity: 0.3;
+            animation: float-up linear infinite;
+        }
+
+        @keyframes float-up {
+            0% { transform: translateY(100vh) scale(0); opacity: 0; }
+            10% { opacity: 0.3; }
+            90% { opacity: 0.3; }
+            100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+        }
+
+        /* ===== Download CV Button ===== */
+        .download-fab {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, var(--accent), var(--gold));
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            text-decoration: none;
+            box-shadow: 0 8px 30px var(--accent-glow);
+            transition: all 0.4s ease;
+            z-index: 999;
+        }
+
+        .download-fab:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 12px 40px var(--accent-glow);
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 768px) {
+            .nav { padding: 12px 20px; }
+            .nav-links { display: none; }
+            .hero { padding: 100px 20px 60px; }
+            .hero-name { font-size: 24pt; }
+            .hero-title { font-size: 13pt; }
+            .hero-stats { gap: 24px; }
+            .stat-number { font-size: 22pt; }
+            .section { padding: 60px 20px; }
+            .about-grid { grid-template-columns: 1fr; }
+            .skills-grid { grid-template-columns: 1fr; }
+            .sys-features { grid-template-columns: 1fr; }
+            .courses-grid { grid-template-columns: 1fr; }
+            .contact-grid { flex-direction: column; align-items: center; }
+        }
+    </style>
+    <script>
+        if (localStorage.getItem('theme') === 'light') {
+            document.documentElement.classList.add('light-theme');
+        }
+    </script>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">
+        <span class="dot"></span>
+        م. إدريس فتح الله الهرى
+    </a>
+    <div style="display: flex; align-items: center; gap: 15px;">
+        <ul class="nav-links">
+            <li><a href="#about" class="active">نبذة</a></li>
+            <li><a href="#career">المسار الوظيفي</a></li>
+            <li><a href="#training">التدريب</a></li>
+            <li><a href="#systems">الإنجازات</a></li>
+            <li><a href="#skills">المهارات</a></li>
+            <li><a href="#contact">التواصل</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle-btn" title="تبديل المظهر">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="particles" id="particles"></div>
+    
+    <div class="hero-content">
+        <img src="صورة شخصية 2026.jpg" alt="م. إدريس فتح الله الهرى" class="hero-photo">
+        <h1 class="hero-name">م. إدريس فتح الله الهرى</h1>
+        <p class="hero-title">مهندس قياسات إشعاعية</p>
+        <div class="hero-org">
+            مركز القياسات الإشعاعية والتدريب<br>
+            مختبر التحاليل والقياسات الإشعاعية - بنغازي
+        </div>
+        
+        <div class="hero-stats">
+            <div class="stat-item">
+                <span class="stat-number" data-target="24">0</span>
+                <span class="stat-label">عاماً من الخبرة</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="7">0</span>
+                <span class="stat-label">منظومات رقمية</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="5">0</span>
+                <span class="stat-label">دورات دولية</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="2">0</span>
+                <span class="stat-label">دورات محلية</span>
+            </div>
+        </div>
+
+        <div class="hero-cta">
+            <a class='btn btn-primary' href='/edrees_cv_2026' target='_blank'>
+                <i class="fas fa-file-pdf"></i>
+                عرض السيرة الذاتية
+            </a>
+            <a href="#contact" class="btn btn-outline">
+                <i class="fas fa-envelope"></i>
+                تواصل معي
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-scroll">
+        <i class="fas fa-chevron-down"></i>
+    </div>
+</section>
+
+<!-- About -->
+<section class="section" id="about">
+    <div class="section-header reveal">
+        <div class="section-label"><i class="fas fa-user-tie"></i> نبذة تعريفية</div>
+        <h2 class="section-heading">الملخص المهني</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="about-grid">
+        <div class="summary-card about-card reveal">
+            <p>
+                مهندس قياسات إشعاعية بخبرة تمتد لأكثر من <strong>24 عاماً</strong> في مجال الرقابة والقياسات الإشعاعية بمؤسسة الطاقة الذرية الليبية. تدرّجت في المناصب القيادية من مهندس إلى مدير إدارة ثم مدير مركز ورئيس مختبر، مع تخصص دقيق في الكشف الإشعاعي وتحليل أطياف أشعة غاما وأجهزة المسح والقياس الإشعاعي. صمّمت ونفّذت <strong>خمس منظومات رقمية متكاملة</strong> لتحويل العمليات الورقية إلى أنظمة رقمية ذكية في المركز.
+            </p>
+        </div>
+
+        <div class="about-card reveal">
+            <h3><i class="fas fa-graduation-cap"></i> المؤهل العلمي</h3>
+            <div class="sub">كلية العلوم - جامعة بنغازي</div>
+            <p>بكالوريوس فيزياء — 2000</p>
+        </div>
+
+        <div class="about-card reveal">
+            <h3><i class="fas fa-microscope"></i> مجال الخبرة</h3>
+            <ul>
+                <li><i class="fas fa-circle"></i> Radiation Detection</li>
+                <li><i class="fas fa-circle"></i> Gamma-ray Spectroscopy</li>
+                <li><i class="fas fa-circle"></i> Radiation Survey Meters & Dosimeters</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Career -->
+<section class="section" id="career">
+    <div class="section-header reveal">
+        <div class="section-label"><i class="fas fa-chart-line"></i> المسار المهني</div>
+        <h2 class="section-heading">التسلسل الوظيفي</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="timeline-container">
+        <div class="timeline-line"></div>
+        
+        <div class="tl-item reveal">
+            <span class="tl-date">2025 - حتى الآن</span>
+            <div class="tl-title">رئيس مختبر التحاليل والقياسات الاشعاعية - بنغازى</div>
+            <div class="tl-org">مركز القياسات الاشعاعية والتدريب</div>
+        </div>
+
+        <div class="tl-item reveal">
+            <span class="tl-date">2023 - 2025</span>
+            <div class="tl-title">مدير مركز القياسات الإشعاعية</div>
+            <div class="tl-org">مؤسسة الطاقة الذرية - بنغازي</div>
+        </div>
+
+        <div class="tl-item reveal">
+            <span class="tl-date">2020 - 2023</span>
+            <div class="tl-title">مدير إدارة القياسات الإشعاعية</div>
+            <div class="tl-org">مؤسسة الطاقة الذرية - بنغازي</div>
+        </div>
+
+        <div class="tl-item reveal">
+            <span class="tl-date">2002 - 2020</span>
+            <div class="tl-title">مهندس قياسات إشعاعية</div>
+            <div class="tl-org">مكتب بنغازي للقياسات الإشعاعية</div>
+        </div>
+    </div>
+
+    <!-- Achievement -->
+    <div class="achievement-banner reveal">
+        <div class="achievement-icon">
+            <i class="fas fa-award"></i>
+        </div>
+        <div class="achievement-content">
+            <h4>إنجاز بارز</h4>
+            <p>
+                <span class="decree">قرار رقم 121-2024</span>
+                رئيس اللجنة الفرعية بمراقبة وقياسات الإشعاع، بموجب قرار رئيس مجلس الوزراء بالحكومة الليبية، الخاص بـ<strong>تشكيل لجنة فنية لدراسة أسباب ارتفاع معدلات الإصابة بأمراض الأورام السرطانية</strong>.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Training -->
+<section class="section" id="training">
+    <div class="section-header reveal">
+        <div class="section-label"><i class="fas fa-chalkboard-teacher"></i> التدريب والتأهيل</div>
+        <h2 class="section-heading">التدريب والبرامج التخصصية</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <!-- Featured Program Delivered -->
+    <div class="course-featured-card reveal">
+        <div class="featured-badge-row">
+            <span class="featured-role-badge">
+                <i class="fas fa-user-tie"></i>
+                المُعِد والمحاضر الرئيسي
+            </span>
+            <span class="featured-meta-badge">
+                <i class="fas fa-calendar-check"></i>
+                إصدار 2026 • بنغازي
+            </span>
+            <span class="featured-meta-badge">
+                <i class="fas fa-certificate"></i>
+                ISO/IEC 17025 &amp; م ق ل 1106:2024
+            </span>
+        </div>
+
+        <h3 class="featured-course-title">
+            الدورة المستندية لمختبر التحاليل الإشعاعية
+        </h3>
+        <div class="featured-course-sub">
+            (من استلام العينة إلى إصدار الشهادة الرسمية)
+        </div>
+
+        <p class="featured-course-desc">
+            برنامج تدريبي تطبيقي ومؤسسي متكامل، قمت بإعداده وتقديمه لتدريب وتأهيل الكوادر الفنية بمختبر التحاليل والقياسات الإشعاعية التابع لمركز القياسات الإشعاعية والتدريب. يغطي البرنامج المسار الإجرائي والمستندي الكامل للتحاليل الإشعاعية، مدعوماً بـ <strong>منصة ويب رقمية وتفاعلية متكاملة</strong> تتضمن المنهج التدريبي، محاكاة صوتية وبصرية، خرائط ذهنية، ونماذج السجلات المعتمدة.
+        </p>
+
+        <!-- 4 Core Stages -->
+        <div class="featured-stages-grid">
+            <div class="featured-stage-item">
+                <i class="fas fa-barcode featured-stage-icon"></i>
+                <div class="featured-stage-text">
+                    <strong>1. الاستلام والتكويد الموحد</strong>
+                    توثيق العينات وسجل الاستلام ونظام التكويد الموحد وفق ISO/IEC 17025.
+                </div>
+            </div>
+            <div class="featured-stage-item">
+                <i class="fas fa-flask-vial featured-stage-icon"></i>
+                <div class="featured-stage-text">
+                    <strong>2. المعالجة وتجهيز الحاويات</strong>
+                    عمليات التجفيف والطحن والتجنيس وتعبئة أوعية مارينيلي (Marinelli).
+                </div>
+            </div>
+            <div class="featured-stage-item">
+                <i class="fas fa-chart-line featured-stage-icon"></i>
+                <div class="featured-stage-text">
+                    <strong>3. القياس الطيفي والحسابات</strong>
+                    كواشف HPGe وحساب النشاط النوعي ومطابقته مع المواصفة القياسية الليبية م ق ل 1106:2024.
+                </div>
+            </div>
+            <div class="featured-stage-item">
+                <i class="fas fa-file-shield featured-stage-icon"></i>
+                <div class="featured-stage-text">
+                    <strong>4. التدقيق وإصدار الشهادات</strong>
+                    المراجعة الفنية، سلسلة التوقيع الثلاثي، وتوليد الشهادات الرسمية المشفرة بـ QR.
+                </div>
+            </div>
+        </div>
+
+        <div class="featured-cta-row">
+            <a href="https://radiological-lab-2026-v2.netlify.app/" target="_blank" class="featured-cta-link">
+                <i class="fas fa-desktop"></i>
+                استعراض منصة الدورة التدريبية التفاعلية
+                <i class="fas fa-arrow-left" style="font-size: 9pt;"></i>
+            </a>
+            <div class="featured-live-url">
+                <i class="fas fa-link"></i>
+                radiological-lab-2026-v2.netlify.app
+            </div>
+        </div>
+    </div>
+
+    <!-- Attended Courses Header -->
+    <h3 style="font-size: 13pt; margin: 40px 0 20px; color: var(--gold-light); display: flex; align-items: center; gap: 10px;" class="reveal">
+        <i class="fas fa-award"></i>
+        الدورات التدريبية والمشاركات الدولية والمحلية
+    </h3>
+
+    <div class="courses-grid">
+        <div class="course-card reveal">
+            <div class="course-num">1</div>
+            <div class="course-info">
+                <h4>الوقاية والقياسات الإشعاعية</h4>
+                <div class="course-meta">
+                    <span><i class="fas fa-calendar"></i> 2003</span>
+                    <span><i class="fas fa-map-marker-alt"></i> طرابلس</span>
+                </div>
+            </div>
+        </div>
+        <div class="course-card reveal">
+            <div class="course-num">2</div>
+            <div class="course-info">
+                <h4>طرق الرصد الإشعاعي البيئي</h4>
+                <div class="course-meta">
+                    <span><i class="fas fa-calendar"></i> 2007</span>
+                    <span><i class="fas fa-map-marker-alt"></i> القاهرة</span>
+                </div>
+            </div>
+        </div>
+        <div class="course-card reveal">
+            <div class="course-num">3</div>
+            <div class="course-info">
+                <h4>أيزو 22000</h4>
+                <div class="course-meta">
+                    <span><i class="fas fa-calendar"></i> 2007</span>
+                    <span><i class="fas fa-map-marker-alt"></i> بنغازي</span>
+                </div>
+            </div>
+        </div>
+        <div class="course-card reveal">
+            <div class="course-num">4</div>
+            <div class="course-info">
+                <h4>Nuclear Security Workshop</h4>
+                <div class="course-meta">
+                    <span><i class="fas fa-calendar"></i> 2014</span>
+                    <span><i class="fas fa-map-marker-alt"></i> إسطنبول</span>
+                </div>
+            </div>
+        </div>
+        <div class="course-card reveal">
+            <div class="course-num">5</div>
+            <div class="course-info">
+                <h4>Orphan Source Basic</h4>
+                <div class="course-meta">
+                    <span><i class="fas fa-calendar"></i> 2023</span>
+                    <span><i class="fas fa-map-marker-alt"></i> عمان</span>
+                </div>
+            </div>
+        </div>
+        <div class="course-card reveal">
+            <div class="course-num">6</div>
+            <div class="course-info">
+                <h4>Engagement and Transport Assessment</h4>
+                <div class="course-meta">
+                    <span><i class="fas fa-calendar"></i> 2024</span>
+                    <span><i class="fas fa-map-marker-alt"></i> قبرص</span>
+                </div>
+            </div>
+        </div>
+        <div class="course-card reveal">
+            <div class="course-num">7</div>
+            <div class="course-info">
+                <h4>Orphan Source Advanced</h4>
+                <div class="course-meta">
+                    <span><i class="fas fa-calendar"></i> 2024</span>
+                    <span><i class="fas fa-map-marker-alt"></i> قبرص</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Systems -->
+<section class="section" id="systems">
+    <div class="section-header reveal">
+        <div class="section-label"><i class="fas fa-rocket"></i> الإنجازات الرقمية</div>
+        <h2 class="section-heading">إنجازات خارج نطاق مجال الخبرة</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <p class="systems-intro-text reveal">
+        في إطار تتبع التقنيات الحديثة والاستفادة من أدوات الذكاء الاصطناعي، قمت بتصميم وتنفيذ <strong>سبع منظومات رقمية متكاملة</strong> لحل مشاكل العمل في المركز، معتمداً على التحليل الاستراتيجي للتحديات المؤسسية وإيجاد الحلول التقنية المناسبة.
+    </p>
+
+    <div class="system-showcase">
+        <!-- Itqan -->
+        <div class="sys-card reveal">
+            <div class="sys-header">
+                <img src="logo/itqan_logo.png" alt="Itqan" class="sys-logo">
+                <div>
+                    <div class="sys-name">منظومة إتقان <span class="sys-name-en">(Itqan)</span></div>
+                    <div class="sys-date">2026 | تطبيق سطح المكتب</div>
+                </div>
+            </div>
+            <div class="sys-problem">
+                <strong>المشكلة:</strong> الحاجة إلى نظام متخصص لإصدار الشهادات الإشعاعية الرسمية بدقة عالية وتنسيق موحد يتضمن آليات تحقق رقمي ضد التزوير.
+            </div>
+            <ul class="sys-features">
+                <li>نظام متكامل لإصدار وإدارة شهادات التحاليل الإشعاعية (بيئية واستهلاكية)</li>
+                <li>توليد شهادات PDF رسمية بمعايير A4 مع نظام توقيع ثلاثي</li>
+                <li>تشفير رقمي عبر باركود CODE_128 ورمز QR للتحقق من صحة الشهادات</li>
+                <li>نظام بحث متقدم وأرشفة رقمية شاملة مع إدارة صلاحيات المستخدمين</li>
+            </ul>
+        </div>
+
+        <!-- Enjaz -->
+        <div class="sys-card reveal">
+            <div class="sys-header">
+                <img src="logo/enjaz_logo.ico" alt="Enjaz" class="sys-logo">
+                <div>
+                    <div class="sys-name">منظومة إنجاز 2026 <span class="sys-name-en">(Enjaz 2026)</span></div>
+                    <div class="sys-date">2026 | تطبيق سطح المكتب</div>
+                </div>
+            </div>
+            <div class="sys-problem">
+                <strong>المشكلة:</strong> الاعتماد الكلي على العمليات الورقية في إدارة استلام العينات وتحليلها وإصدار الشهادات الإشعاعية.
+            </div>
+            <ul class="sys-features">
+                <li>منظومة رقمية شاملة للتحول الرقمي الكامل من استلام العينات إلى إصدار الشهادات</li>
+                <li>لوحة تحكم ذكية مع تقارير إحصائية ورسوم بيانية تفاعلية</li>
+                <li>نظام أمان متعدد الطبقات مع سجل تدقيق كامل وتشفير QR</li>
+                <li>إصدار شهادات بيئية واستهلاكية بتصميم رسمي مع باركود ورمز QR</li>
+            </ul>
+        </div>
+
+        <!-- MASAR -->
+        <div class="sys-card reveal">
+            <div class="sys-header">
+                <img src="logo/masar_logo.png" alt="MASAR" class="sys-logo">
+                <div>
+                    <div class="sys-name">منظومة مسار <span class="sys-name-en">(MASAR)</span></div>
+                    <div class="sys-date">2026 | تطبيق سطح المكتب</div>
+                </div>
+            </div>
+            <div class="sys-problem">
+                <strong>المشكلة:</strong> صعوبة تتبع المصادر المشعة ومواقعها وحالاتها يدوياً، مع غياب نظام تنبيهات للمعايرة.
+            </div>
+            <ul class="sys-features">
+                <li>نظام شامل لإدارة المصادر المشعة والنظائر وتتبع مواقعها وحالاتها</li>
+                <li>حساب النشاط الإشعاعي الحالي تلقائياً بناءً على معادلات الاضمحلال</li>
+                <li>نظام استعارة وإرجاع المصادر مع سلسلة موافقات إدارية</li>
+                <li>تنبيهات ذكية لمواعيد المعايرة والنشاط المنخفض مع لوحة تحكم شاملة</li>
+            </ul>
+        </div>
+
+        <!-- MyDose -->
+        <div class="sys-card reveal">
+            <div class="sys-header">
+                <img src="logo/my dose_logo.png" alt="MyDose" class="sys-logo">
+                <div>
+                    <div class="sys-name">منظومة مايدوز <span class="sys-name-en">(MyDose)</span></div>
+                    <div class="sys-date">2026 | تطبيق سطح المكتب</div>
+                </div>
+            </div>
+            <div class="sys-problem">
+                <strong>المشكلة:</strong> غياب نظام رقمي لإدارة قياسات الجرعات الإشعاعية للعاملين.
+            </div>
+            <ul class="sys-features">
+                <li>نظام متخصص في إدارة قياسات الجرعات الإشعاعية (Dosimetry)</li>
+                <li>التعامل مع أجهزة قراءة بطاقات OSL/TLD وحساب معاملات التصحيح (ECC)</li>
+                <li>إدارة قاعدة بيانات أجهزة القراءة ومتابعة تواريخ المعايرة</li>
+                <li>إصدار شهادات الجرعات الرسمية مع تحليل إحصائي بصري</li>
+            </ul>
+        </div>
+
+        <!-- Enjaz Web -->
+        <div class="sys-card reveal">
+            <div class="sys-header">
+                <img src="logo/enjaz web_logo.png" alt="ENJAZ WEB" class="sys-logo">
+                <div>
+                    <div class="sys-name">منظومة إنجاز ويب <span class="sys-name-en">(ENJAZ WEB v1.0)</span></div>
+                    <div class="sys-date">2026 | تطبيق ويب سحابي</div>
+                </div>
+            </div>
+            <div class="sys-problem">
+                <strong>المشكلة:</strong> الحاجة إلى نسخة سحابية من منظومة إنجاز تتيح الوصول من أي مكان عبر المتصفح.
+            </div>
+            <ul class="sys-features">
+                <li>نظام LIMS متكامل على الويب مع واجهة عربية كاملة (RTL)</li>
+                <li>إشعارات لحظية عبر WebSocket ونظام جدولة مهام خلفية</li>
+                <li>أمان مؤسسي متقدم: JWT + RBAC + Rate Limiting + سجل تدقيق شامل</li>
+                <li>لوحة تحكم تفاعلية مع تقارير وتصدير متعدد الصيغ</li>
+            </ul>
+        </div>
+
+        <!-- Sources -->
+        <div class="sys-card reveal">
+            <div class="sys-header">
+                <img src="logo/sources_logo.png" alt="Sources" class="sys-logo">
+                <div>
+                    <div class="sys-name">منظومة مصادر <span class="sys-name-en">(Sources)</span></div>
+                    <div class="sys-date">2026 | تطبيق سطح المكتب</div>
+                </div>
+            </div>
+            <div class="sys-problem">
+                <strong>المشكلة:</strong> الحاجة إلى نظام متقدم لحصر وتتبع المصادر والنظائر المشعة (جاما والنيوترونات) وضمان الامتثال الرقابي ومعايير السلامة الإشعاعية.
+            </div>
+            <ul class="sys-features">
+                <li>إدارة شاملة للمصادر والنظائر المشعة وتتبع مواقعها وسجل حيازتها بدقة</li>
+                <li>الحساب التلقائي للنشاط الإشعاعي اللحظي ومعدلات الجرعة وفق قوانين الاضمحلال المعتمدة</li>
+                <li>نظام صلاحيات وأمان متكامل مع تنبيهات ذكية لمواعيد المعايرة وانخفاض النشاط</li>
+                <li>استخراج تقارير التفتيش والرقابة الإشعاعية ولوحة تحكم تفاعلية للإحصائيات</li>
+            </ul>
+        </div>
+
+        <!-- CAL-QR -->
+        <div class="sys-card reveal">
+            <div class="sys-header">
+                <img src="logo/cal_qr_logo.jpeg" alt="CAL-QR" class="sys-logo">
+                <div>
+                    <div class="sys-name">منظومة CAL-QR <span class="sys-name-en">(CAL-QR)</span></div>
+                    <div class="sys-date">2026 | تطبيق سطح المكتب</div>
+                </div>
+            </div>
+            <div class="sys-problem">
+                <strong>المشكلة:</strong> الحاجة إلى منظومة متخصصة لإصدار شهادات معايرة الأجهزة الإشعاعية لمختبر المعايرة الثانوي (SSDL) مع توثيق رقمي يمنع التزوير.
+            </div>
+            <ul class="sys-features">
+                <li>إصدار شهادات المعايرة الرسمية بصيغة PDF وفق قوالب معتمدة ومعايير الجودة المخبرية</li>
+                <li>تشفير وتوثيق رقمي عبر رمز QR وتوقيع HMAC للتحقق الفوري من أصالة الشهادات</li>
+                <li>إدارة متكاملة للأجهزة والجهات المالكة مع خط زمني تاريخي للمعايرات والمرفقات</li>
+                <li>لوحة تحكم وتنبيهات تلقائية لمواعيد انتهاء المعايرة مع تقارير ونسخ احتياطي</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Skills -->
+<section class="section" id="skills">
+    <div class="section-header reveal">
+        <div class="section-label"><i class="fas fa-star"></i> القدرات</div>
+        <h2 class="section-heading">المهارات</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="skills-grid">
+        <div class="skills-card reveal">
+            <h3><i class="fas fa-user-shield"></i> المهارات الشخصية</h3>
+            <div class="skill-tags">
+                <span class="skill-tag">القيادة الاستراتيجية واتخاذ القرار</span>
+                <span class="skill-tag">إدارة التحول الرقمي والتغيير</span>
+                <span class="skill-tag">إدارة الفريق</span>
+                <span class="skill-tag">التوجيه والتدريب ونقل المعرفة</span>
+                <span class="skill-tag">التفكير النقدي وحل المشكلات المعقدة</span>
+                <span class="skill-tag">التحليل الاستراتيجي</span>
+                <span class="skill-tag">حل المشكلات</span>
+                <span class="skill-tag">التواصل المؤسسي الفعّال</span>
+                <span class="skill-tag">التواصل العلمي</span>
+                <span class="skill-tag">المرونة والتكيف المهني</span>
+                <span class="skill-tag">التعلم الذاتي</span>
+                <span class="skill-tag">إدارة الوقت</span>
+                <span class="skill-tag">البحث العلمي</span>
+            </div>
+        </div>
+
+        <div class="skills-card reveal">
+            <h3><i class="fas fa-laptop-code"></i> المهارات التقنية</h3>
+            <div class="skill-tags">
+                <span class="skill-tag gold">أدوات الذكاء الاصطناعي</span>
+                <span class="skill-tag gold">Microsoft Office</span>
+            </div>
+
+            <h3 style="margin-top: 28px;"><i class="fas fa-language"></i> اللغات</h3>
+            <div style="margin-top: 12px;">
+                <div class="lang-row">
+                    <span class="lang-label">العربية</span>
+                    <div class="lang-bar-outer">
+                        <div class="lang-bar-fill gold-fill" data-width="100"></div>
+                    </div>
+                    <span class="lang-level">لغة أم</span>
+                </div>
+                <div class="lang-row">
+                    <span class="lang-label">الإنجليزية</span>
+                    <div class="lang-bar-outer">
+                        <div class="lang-bar-fill" data-width="65"></div>
+                    </div>
+                    <span class="lang-level">جيد</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Vision -->
+<section class="vision-section" id="vision">
+    <div class="vision-bg"></div>
+    <div class="vision-content reveal">
+        <div class="vision-icon">
+            <i class="fas fa-eye"></i>
+        </div>
+        <h2 class="vision-title">الرؤية المهنية</h2>
+        <p class="vision-text">
+            أمتلك خبرة تمتد لأكثر من عقدين في مجال القياسات والرقابة الإشعاعية، مدعومة بشغف مستمر بالتطوير والابتكار. نجحت في توظيف أدوات الذكاء الاصطناعي وتقنيات التحول الرقمي لتصميم وتنفيذ منظومات رقمية متكاملة أسهمت في تعزيز كفاءة العمل المؤسسي. وأسعى دائمًا إلى تقديم قيمة مضافة تجمع بين الخبرة العلمية المتخصصة والقدرة على تطوير حلول تقنية مبتكرة تدعم الأداء المؤسسي وتحسن جودة العمل.
+        </p>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="section" id="contact">
+    <div class="section-header reveal">
+        <div class="section-label"><i class="fas fa-address-card"></i> تواصل</div>
+        <h2 class="section-heading">معلومات الاتصال</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="contact-grid">
+        <div class="contact-card reveal">
+            <i class="fas fa-phone"></i>
+            <div>
+                <div class="info-label">الهاتف</div>
+                <div class="info-value">+218-92-5126355</div>
+            </div>
+        </div>
+        <div class="contact-card reveal">
+            <i class="fas fa-phone"></i>
+            <div>
+                <div class="info-label">الهاتف</div>
+                <div class="info-value">+218-91-7730110</div>
+            </div>
+        </div>
+        <div class="contact-card reveal">
+            <i class="fas fa-envelope"></i>
+            <div>
+                <div class="info-label">البريد الإلكتروني</div>
+                <div class="info-value">edreeselhery@gmail.com</div>
+            </div>
+        </div>
+        <div class="contact-card reveal">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+                <div class="info-label">الموقع</div>
+                <div class="info-value">Benghazi - Libya</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>© 2026 م. إدريس فتح الله الهرى — جميع الحقوق محفوظة</p>
+</footer>
+
+<!-- Download FAB -->
+<a class='download-fab' href='/edrees_cv_2026' target='_blank' title='تحميل السيرة الذاتية'>
+    <i class="fas fa-file-download"></i>
+</a>
+
+<script>
+    // ===== Theme Switcher =====
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = themeToggleBtn.querySelector('i');
+    
+    // Check saved theme and update toggle icon state
+    if (document.documentElement.classList.contains('light-theme')) {
+        themeIcon.className = 'fas fa-sun';
+    } else {
+        themeIcon.className = 'fas fa-moon';
+    }
+
+    themeToggleBtn.addEventListener('click', () => {
+        const isLight = document.documentElement.classList.toggle('light-theme');
+        localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        themeIcon.className = isLight ? 'fas fa-sun' : 'fas fa-moon';
+    });
+
+    // ===== Navbar Scroll Effect =====
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+        nav.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // ===== Active Nav Link =====
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(sec => {
+            const top = sec.offsetTop - 120;
+            if (scrollY >= top) current = sec.getAttribute('id');
+        });
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+        });
+    });
+
+    // ===== Scroll Reveal =====
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+                setTimeout(() => {
+                    entry.target.classList.add('visible');
+                }, index * 80);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // ===== Counter Animation =====
+    const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const el = entry.target;
+                const target = parseInt(el.dataset.target);
+                let count = 0;
+                const step = Math.ceil(target / 40);
+                const timer = setInterval(() => {
+                    count += step;
+                    if (count >= target) {
+                        count = target;
+                        clearInterval(timer);
+                    }
+                    el.textContent = count + '+';
+                }, 40);
+                counterObserver.unobserve(el);
+            }
+        });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('.stat-number').forEach(el => counterObserver.observe(el));
+
+    // ===== Language Bars Animation =====
+    const barObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const bar = entry.target;
+                bar.style.width = bar.dataset.width + '%';
+                barObserver.unobserve(bar);
+            }
+        });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('.lang-bar-fill').forEach(el => barObserver.observe(el));
+
+    // ===== Particles =====
+    const particlesEl = document.getElementById('particles');
+    for (let i = 0; i < 25; i++) {
+        const p = document.createElement('div');
+        p.className = 'particle';
+        p.style.left = Math.random() * 100 + '%';
+        p.style.animationDuration = (8 + Math.random() * 12) + 's';
+        p.style.animationDelay = Math.random() * 10 + 's';
+        p.style.width = p.style.height = (2 + Math.random() * 3) + 'px';
+        particlesEl.appendChild(p);
+    }
+</script>
+
+</body>
+</html>

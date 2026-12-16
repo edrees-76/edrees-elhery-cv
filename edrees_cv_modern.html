@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السيرة الذاتية - التصميم الرقمي العصري | م. إدريس فتح الله الهرى</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* ===== Modern Tech Palette ===== */
+        :root {
+            --primary: #0f2744;
+            --primary-gradient: linear-gradient(135deg, #0b1e36 0%, #173860 100%);
+            --accent-cyan: #0284c7;
+            --accent-cyan-light: #38bdf8;
+            --accent-gold: #c29333;
+            --accent-gold-light: #e0b458;
+            --text-heading: #0a1b2d;
+            --text-body: #334155;
+            --text-muted: #64748b;
+            --bg-body: #edf2f9;
+            --bg-card: #ffffff;
+            --border-light: #e2e8f0;
+            --sidebar-width: 275px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: var(--bg-body);
+            color: var(--text-body);
+            line-height: 1.6;
+            font-size: 9.8pt;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ===== Toolbar (Screen Only) ===== */
+        .cv-toolbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #0b1e36;
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.18);
+        }
+
+        .toolbar-title {
+            font-weight: 700;
+            font-size: 11pt;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .toolbar-title span {
+            color: var(--accent-cyan-light);
+            font-size: 9.5pt;
+        }
+
+        .design-tabs {
+            display: flex;
+            gap: 8px;
+            background: rgba(255,255,255,0.08);
+            padding: 4px;
+            border-radius: 8px;
+        }
+
+        .design-tab {
+            color: #cbd5e1;
+            text-decoration: none;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 9pt;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .design-tab:hover {
+            color: white;
+            background: rgba(255,255,255,0.15);
+        }
+
+        .design-tab.active {
+            background: linear-gradient(135deg, var(--accent-cyan), #0369a1);
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .btn-print {
+            background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-light));
+            color: #0b1e36;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 6px;
+            font-family: 'Cairo', sans-serif;
+            font-weight: 800;
+            font-size: 10pt;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s ease;
+        }
+
+        .btn-print:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(194, 147, 51, 0.4);
+        }
+
+        /* ===== Document Container ===== */
+        .cv-container {
+            width: 210mm;
+            margin: 20px auto;
+            background: var(--bg-card);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+            position: relative;
+        }
+
+        /* Modern Hero Header */
+        .modern-hero {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 24px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            position: relative;
+            border-bottom: 3px solid var(--accent-cyan);
+        }
+
+        .hero-info {
+            flex: 1;
+        }
+
+        .hero-badge-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(2, 132, 199, 0.25);
+            border: 1px solid rgba(56, 189, 248, 0.4);
+            color: var(--accent-cyan-light);
+            font-size: 8pt;
+            font-weight: 700;
+            padding: 2px 10px;
+            border-radius: 20px;
+            margin-bottom: 8px;
+        }
+
+        .hero-name {
+            font-size: 21pt;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            margin-bottom: 4px;
+        }
+
+        .hero-tagline {
+            font-size: 11pt;
+            font-weight: 700;
+            color: var(--accent-gold-light);
+            margin-bottom: 8px;
+        }
+
+        .hero-org-list {
+            font-size: 8.6pt;
+            color: #cbd5e1;
+            line-height: 1.5;
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .hero-org-list span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .hero-org-list span::before {
+            content: '•';
+            color: var(--accent-cyan-light);
+        }
+
+        .hero-photo {
+            width: 130px;
+            height: 145px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 3px solid var(--accent-gold);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+            background: #111;
+            flex-shrink: 0;
+        }
+
+        .hero-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+        }
+
+        /* Contact Bar */
+        .contact-strip {
+            background: #071526;
+            color: #94a3b8;
+            padding: 8px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 8.3pt;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .contact-strip-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .contact-strip-item i {
+            color: var(--accent-gold);
+            font-size: 9pt;
+        }
+
+        .contact-strip-item span {
+            direction: ltr;
+            unicode-bidi: embed;
+            color: #e2e8f0;
+        }
+
+        /* ===== Main 2-Column Body ===== */
+        .cv-body-grid {
+            display: grid;
+            grid-template-columns: var(--sidebar-width) 1fr;
+            min-height: 100%;
+        }
+
+        /* Left Side (Sidebar on left, or right in RTL) */
+        .modern-sidebar {
+            background: #f8fafc;
+            border-left: 1px solid var(--border-light);
+            padding: 20px 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .modern-content {
+            padding: 20px 26px;
+            background: white;
+        }
+
+        /* Section Title Styling */
+        .block-title {
+            font-size: 10.5pt;
+            font-weight: 800;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+            padding-bottom: 4px;
+            border-bottom: 2px solid var(--border-light);
+            position: relative;
+        }
+
+        .block-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            right: 0;
+            width: 35px;
+            height: 2px;
+            background: var(--accent-cyan);
+        }
+
+        .block-title i {
+            color: var(--accent-cyan);
+            font-size: 10.5pt;
+        }
+
+        /* Sidebar Panels */
+        .side-card {
+            background: white;
+            border: 1px solid var(--border-light);
+            border-radius: 8px;
+            padding: 12px 14px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+        }
+
+        .side-card-title {
+            font-size: 8.8pt;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            border-bottom: 1px solid var(--border-light);
+            padding-bottom: 4px;
+        }
+
+        .side-card-title i {
+            color: var(--accent-gold);
+            font-size: 8.5pt;
+        }
+
+        .pill-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+
+        .tech-pill {
+            background: #f1f5f9;
+            color: var(--primary);
+            border: 1px solid #cbd5e1;
+            padding: 2px 7px;
+            border-radius: 4px;
+            font-size: 7.6pt;
+            font-weight: 600;
+        }
+
+        .soft-skill-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .soft-skill-list li {
+            font-size: 7.9pt;
+            color: var(--text-body);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .soft-skill-list li::before {
+            content: '▪';
+            color: var(--accent-cyan);
+        }
+
+        /* Summary Box */
+        .modern-summary {
+            background: linear-gradient(135deg, #f0f7ff 0%, #f7faff 100%);
+            border: 1px solid #bae6fd;
+            border-right: 4px solid var(--accent-cyan);
+            border-radius: 8px;
+            padding: 12px 16px;
+            font-size: 8.9pt;
+            line-height: 1.75;
+            color: var(--text-body);
+            text-align: justify;
+            margin-bottom: 16px;
+        }
+
+        .modern-summary strong {
+            color: var(--primary);
+        }
+
+        /* Career Progression */
+        .modern-timeline {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 16px;
+            padding-right: 14px;
+            position: relative;
+        }
+
+        .modern-timeline::before {
+            content: '';
+            position: absolute;
+            top: 4px;
+            bottom: 4px;
+            right: 4px;
+            width: 2px;
+            background: linear-gradient(180deg, var(--accent-cyan), var(--border-light));
+        }
+
+        .timeline-node {
+            position: relative;
+        }
+
+        .timeline-node::before {
+            content: '';
+            position: absolute;
+            right: -13px;
+            top: 5px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent-cyan);
+            border: 2px solid white;
+            box-shadow: 0 0 0 1px var(--accent-cyan);
+        }
+
+        .node-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .node-role {
+            font-size: 9.3pt;
+            font-weight: 800;
+            color: var(--text-heading);
+        }
+
+        .node-year {
+            font-size: 7.8pt;
+            font-weight: 700;
+            color: var(--accent-cyan);
+            background: #e0f2fe;
+            padding: 1px 6px;
+            border-radius: 4px;
+            direction: ltr;
+        }
+
+        .node-facility {
+            font-size: 8.2pt;
+            color: var(--text-muted);
+        }
+
+        /* National Decree Banner */
+        .decree-banner {
+            background: linear-gradient(135deg, #fef9e7 0%, #fffbf0 100%);
+            border: 1px solid #ebd28b;
+            border-right: 4px solid var(--accent-gold);
+            border-radius: 6px;
+            padding: 8px 12px;
+            font-size: 8.2pt;
+            margin-bottom: 16px;
+            color: #714e03;
+            line-height: 1.6;
+        }
+
+        .decree-banner strong {
+            color: #3b2801;
+        }
+
+        /* Instructed Course Box */
+        .training-delivered-box {
+            background: linear-gradient(135deg, #f0fdf4 0%, #f7fee7 100%);
+            border: 1px solid #bbf7d0;
+            border-right: 4px solid #16a34a;
+            border-radius: 6px;
+            padding: 10px 14px;
+            margin-bottom: 12px;
+        }
+
+        .training-delivered-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 4px;
+        }
+
+        .training-delivered-title {
+            font-size: 9.4pt;
+            font-weight: 800;
+            color: #14532d;
+        }
+
+        .training-delivered-badge {
+            background: #16a34a;
+            color: white;
+            font-size: 7.5pt;
+            font-weight: 700;
+            padding: 1px 8px;
+            border-radius: 4px;
+        }
+
+        .training-delivered-desc {
+            font-size: 8.2pt;
+            color: #166534;
+            line-height: 1.55;
+            margin-bottom: 4px;
+        }
+
+        .training-delivered-link {
+            font-size: 7.8pt;
+            color: #0284c7;
+            font-weight: 600;
+        }
+
+        .training-delivered-link a {
+            color: #0284c7;
+            direction: ltr;
+            text-decoration: underline;
+        }
+
+        /* Courses Table */
+        .modern-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 8.3pt;
+            margin-bottom: 16px;
+        }
+
+        .modern-table th {
+            background: #f1f5f9;
+            color: var(--primary);
+            padding: 6px 8px;
+            text-align: right;
+            border-bottom: 2px solid var(--border-light);
+            font-weight: 700;
+        }
+
+        .modern-table td {
+            padding: 5px 8px;
+            border-bottom: 1px solid var(--border-light);
+            color: var(--text-body);
+        }
+
+        .modern-table tr.active td {
+            background: #f0f9ff;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        /* Systems Section */
+        .systems-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .system-card-modern {
+            background: #ffffff;
+            border: 1px solid var(--border-light);
+            border-radius: 8px;
+            padding: 10px 14px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+            border-right: 3px solid var(--accent-cyan);
+            position: relative;
+        }
+
+        .system-card-top {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 6px;
+        }
+
+        .system-img-badge {
+            width: 42px;
+            height: 42px;
+            object-fit: contain;
+            border-radius: 6px;
+            background: white;
+            padding: 3px;
+            border: 1px solid var(--border-light);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            flex-shrink: 0;
+        }
+
+        .system-meta-block {
+            flex: 1;
+        }
+
+        .system-title-ar {
+            font-size: 9.6pt;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .system-title-en {
+            font-size: 7.9pt;
+            color: var(--accent-cyan);
+            font-weight: 600;
+            direction: ltr;
+            display: inline;
+        }
+
+        .system-type {
+            font-size: 7.6pt;
+            color: var(--text-muted);
+        }
+
+        .system-desc-highlight {
+            background: #fffbeb;
+            border-right: 2px solid #f59e0b;
+            padding: 4px 8px;
+            font-size: 7.9pt;
+            line-height: 1.45;
+            color: #92400e;
+            border-radius: 3px;
+            margin-bottom: 5px;
+        }
+
+        .system-features-grid {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3px 10px;
+        }
+
+        .system-features-grid li {
+            font-size: 7.8pt;
+            color: var(--text-body);
+            position: relative;
+            padding-right: 10px;
+            line-height: 1.45;
+        }
+
+        .system-features-grid li::before {
+            content: '▪';
+            position: absolute;
+            right: 0;
+            color: var(--accent-gold);
+        }
+
+        /* Vision */
+        .vision-modern-box {
+            background: linear-gradient(135deg, #f8fafc 0%, #edf2f9 100%);
+            border: 1px solid var(--border-light);
+            border-top: 2px solid var(--accent-cyan);
+            border-radius: 6px;
+            padding: 10px 14px;
+            font-size: 8.5pt;
+            line-height: 1.7;
+            text-align: justify;
+            color: var(--text-body);
+        }
+
+        /* Print Settings */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+
+            @page {
+                size: A4;
+                margin: 0;
+            }
+
+            body {
+                background: white !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .cv-container {
+                width: 210mm !important;
+                margin: 0 !important;
+                box-shadow: none !important;
+            }
+
+            .system-card-modern, .training-delivered-box, .decree-banner, .modern-table, .timeline-node, .vision-box-modern {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+
+            .block-title {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+
+            .system-card-modern {
+                padding: 8px 12px;
+                margin-bottom: 7px;
+            }
+
+            .system-card-top {
+                margin-bottom: 4px;
+            }
+
+            .system-img-badge {
+                width: 36px;
+                height: 36px;
+            }
+
+            .system-desc-highlight {
+                padding: 3px 7px;
+                font-size: 7.6pt;
+                margin-bottom: 4px;
+            }
+
+            .system-features-grid li {
+                font-size: 7.6pt;
+                line-height: 1.4;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Switcher Bar (Screen Only) -->
+<div class="cv-toolbar no-print">
+    <div class="toolbar-title">
+        <i class="fas fa-file-pdf" style="color: var(--accent-cyan-light);"></i>
+        معاينة السيرة الذاتية (A4 PDF)
+        <span>| التصميم 3: الرقمي العصري (Modern Tech &amp; Innovation)</span>
+    </div>
+
+    <div class="design-tabs">
+        <a href="edrees_cv_executive.html" class="design-tab">1. التنفيذي الفاخر</a>
+        <a href="edrees_cv_academic.html" class="design-tab">2. الأكاديمي النخبوي</a>
+        <a href="edrees_cv_modern.html" class="design-tab active">3. الرقمي الحديث</a>
+    </div>
+
+    <button class="btn-print" onclick="window.print()">
+        <i class="fas fa-print"></i>
+        طباعة / حفظ كـ PDF
+    </button>
+</div>
+
+<div class="cv-container">
+    <!-- Modern Hero -->
+    <header class="modern-hero">
+        <div class="hero-info">
+            <div class="hero-badge-pill">
+                <i class="fas fa-microchip"></i>
+                فيزياء القياسات الإشعاعية + هندسة المنظومات الرقمية
+            </div>
+            <h1 class="hero-name">م. إدريس فتح الله الهرى</h1>
+            <div class="hero-tagline">مهندس قياسات إشعاعية • خبير حوكمة وتحول رقمي للمختبرات</div>
+            <div class="hero-org-list">
+                <span>مؤسسة الطاقة الذرية الليبية</span>
+                <span>مركز القياسات الإشعاعية والتدريب</span>
+                <span>مختبر التحاليل والقياسات الإشعاعية - بنغازي</span>
+            </div>
+        </div>
+
+        <div class="hero-photo">
+            <img src="صورة شخصية 2026.jpg" alt="م. إدريس فتح الله الهرى">
+        </div>
+    </header>
+
+    <!-- Contact Strip -->
+    <div class="contact-strip">
+        <div class="contact-strip-item"><i class="fas fa-phone"></i> <span>+218-92-5126355</span></div>
+        <div class="contact-strip-item"><i class="fas fa-phone"></i> <span>+218-91-7730110</span></div>
+        <div class="contact-strip-item"><i class="fas fa-envelope"></i> <span>edreeselhery@gmail.com</span></div>
+        <div class="contact-strip-item"><i class="fas fa-globe"></i> <span>edrees-elhery-cv.netlify.app</span></div>
+        <div class="contact-strip-item"><i class="fas fa-map-marker-alt"></i> <span>بنغازي - ليبيا</span></div>
+    </div>
+
+    <!-- 2-Column Body Grid -->
+    <div class="cv-body-grid">
+        <!-- Sidebar Panel (Right side in RTL) -->
+        <aside class="modern-sidebar">
+            <!-- Education Card -->
+            <div class="side-card">
+                <div class="side-card-title">
+                    <i class="fas fa-graduation-cap"></i>
+                    المؤهل العلمي
+                </div>
+                <div style="font-weight: 800; font-size: 9.3pt; color: var(--primary);">بكالوريوس فيزياء</div>
+                <div style="font-size: 8.2pt; color: var(--text-muted);">جامعة بنغازي - كلية العلوم</div>
+                <div style="font-size: 8pt; color: var(--accent-cyan); font-weight: 700; margin-top: 2px;">سنة التخرج: 2000</div>
+            </div>
+
+            <!-- Expertise Tags -->
+            <div class="side-card">
+                <div class="side-card-title">
+                    <i class="fas fa-atom"></i>
+                    التخصص الدقيق
+                </div>
+                <div class="pill-cloud">
+                    <span class="tech-pill">Radiation Detection</span>
+                    <span class="tech-pill">Gamma Spectroscopy</span>
+                    <span class="tech-pill">HPGe Detectors</span>
+                    <span class="tech-pill">ISO/IEC 17025</span>
+                    <span class="tech-pill">Dosimetry OSL/TLD</span>
+                    <span class="tech-pill">Survey Meters</span>
+                    <span class="tech-pill">م ق ل 1106:2024</span>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="side-card">
+                <div class="side-card-title">
+                    <i class="fas fa-user-shield"></i>
+                    المهارات القيادية
+                </div>
+                <ul class="soft-skill-list">
+                    <li>القيادة الاستراتيجية واتخاذ القرار</li>
+                    <li>إدارة التحول الرقمي والتغيير</li>
+                    <li>إدارة فرق العمل المخبرية</li>
+                    <li>التوجيه ونقل المعرفة المؤسسية</li>
+                    <li>التفكير النقدي وحل المشكلات</li>
+                    <li>إدارة الجودة والاعتماد المؤسسي</li>
+                </ul>
+            </div>
+
+            <!-- Technical & Dev Skills -->
+            <div class="side-card">
+                <div class="side-card-title">
+                    <i class="fas fa-laptop-code"></i>
+                    القدرات التقنية والبرمجية
+                </div>
+                <div class="pill-cloud">
+                    <span class="tech-pill">أدوات الذكاء الاصطناعي</span>
+                    <span class="tech-pill">C# &amp; WPF Architecture</span>
+                    <span class="tech-pill">SQL Server &amp; SQLite</span>
+                    <span class="tech-pill">LIMS Development</span>
+                    <span class="tech-pill">Full RTL Web Systems</span>
+                    <span class="tech-pill">Microsoft Office Suite</span>
+                </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="side-card">
+                <div class="side-card-title">
+                    <i class="fas fa-language"></i>
+                    اللغات
+                </div>
+                <div style="font-size: 8.2pt; margin-bottom: 4px;">
+                    <strong>العربية:</strong> اللغة الأم (ممتاز)
+                </div>
+                <div style="font-size: 8.2pt;">
+                    <strong>الإنجليزية:</strong> مستوى متقدم (جيد جداً)
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Column -->
+        <main class="modern-content">
+            <!-- Professional Summary -->
+            <div class="modern-summary">
+                مهندس قياسات إشعاعية بخبرة تتجاوز <strong>24 عاماً</strong> في مؤسسة الطاقة الذرية الليبية. تدرجت في مناصب المسؤولية من مهندس إلى مدير إدارة ثم مدير مركز ورئيس مختبر. أتميز بالقدرة النادرة على دمج <strong>الخبرة الفيزيائية المعمقة</strong> في التحاليل الإشعاعية وأطياف غاما (HPGe) مع <strong>الحلول البرمجية المتطورة</strong> التي ابتكرتها وأسست من خلالها خمس منظومات رقمية أعادت تشكيل وحوكمة العمل المخبري بالكامل.
+            </div>
+
+            <!-- Career Timeline -->
+            <div class="block-title">
+                <i class="fas fa-briefcase"></i>
+                التسلسل الوظيفي والقيادي
+            </div>
+            <div class="modern-timeline">
+                <div class="timeline-node">
+                    <div class="node-row">
+                        <span class="node-role">رئيس مختبر التحاليل والقياسات الإشعاعية - بنغازي</span>
+                        <span class="node-year">2025 - حتى الآن</span>
+                    </div>
+                    <div class="node-facility">مركز القياسات الإشعاعية والتدريب</div>
+                </div>
+
+                <div class="timeline-node">
+                    <div class="node-row">
+                        <span class="node-role">مدير مركز القياسات الإشعاعية</span>
+                        <span class="node-year">2023 - 2025</span>
+                    </div>
+                    <div class="node-facility">مؤسسة الطاقة الذرية - بنغازي</div>
+                </div>
+
+                <div class="timeline-node">
+                    <div class="node-row">
+                        <span class="node-role">مدير إدارة القياسات الإشعاعية</span>
+                        <span class="node-year">2020 - 2023</span>
+                    </div>
+                    <div class="node-facility">مؤسسة الطاقة الذرية - بنغازي</div>
+                </div>
+
+                <div class="timeline-node">
+                    <div class="node-row">
+                        <span class="node-role">مهندس قياسات إشعاعية</span>
+                        <span class="node-year">2002 - 2020</span>
+                    </div>
+                    <div class="node-facility">مكتب بنغازي للقياسات الإشعاعية</div>
+                </div>
+            </div>
+
+            <!-- National Decree Banner -->
+            <div class="decree-banner">
+                <strong>تكليف رسمي بارز (قرار رقم 121-2024):</strong> رئيس اللجنة الفرعية بمراقبة وقياسات الإشعاع، بموجب قرار رئيس مجلس الوزراء بالحكومة الليبية، الخاص بـ <strong>تشكيل لجنة فنية عليا لدراسة أسباب ارتفاع معدلات الإصابة بأمراض الأورام السرطانية</strong>.
+            </div>
+
+            <!-- Training & Instructed Course -->
+            <div class="block-title">
+                <i class="fas fa-chalkboard-teacher"></i>
+                البرامج التدريبية والتأهيل المتخصص
+            </div>
+
+            <!-- Featured Course Delivered -->
+            <div class="training-delivered-box">
+                <div class="training-delivered-header">
+                    <span class="training-delivered-title">الدورة المستندية لمختبر التحاليل الإشعاعية (من استلام العينة إلى إصدار الشهادة)</span>
+                    <span class="training-delivered-badge">المُعد والمحاضر الرئيسي • 2026</span>
+                </div>
+                <div class="training-delivered-desc">
+                    تدريب تطبيقي للكوادر الفنية على ضبط المسار الإجرائي والمستندي وفق متطلبات <strong>ISO/IEC 17025</strong> والمواصفة القياسية <strong>م ق ل 1106:2024</strong>، مدعوماً بمنصة ويب تفاعلية ذكية.
+                </div>
+                <div class="training-delivered-link">
+                    المنصة الرقمية التفاعلية: <a href="https://radiological-lab-2026-v2.netlify.app/" target="_blank">radiological-lab-2026-v2.netlify.app</a>
+                </div>
+            </div>
+
+            <!-- Attended Courses Table -->
+            <table class="modern-table">
+                <thead>
+                    <tr>
+                        <th style="width: 5%;">#</th>
+                        <th style="width: 55%;">الدورة التدريبية</th>
+                        <th style="width: 15%;">السنة</th>
+                        <th style="width: 25%;">مكان الانعقاد</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>الوقاية والقياسات الإشعاعية</td><td>2003</td><td>طرابلس</td></tr>
+                    <tr><td>2</td><td>طرق الرصد الإشعاعي البيئي</td><td>2007</td><td>القاهرة</td></tr>
+                    <tr><td>3</td><td>أيزو 22000 (سلامة الغذاء)</td><td>2007</td><td>بنغازي</td></tr>
+                    <tr><td>4</td><td>Nuclear Security Workshop</td><td>2014</td><td>إسطنبول</td></tr>
+                    <tr><td>5</td><td>Orphan Source Basic</td><td>2023</td><td>عمان</td></tr>
+                    <tr><td>6</td><td>Engagement and Transport Assessment</td><td>2024</td><td>قبرص</td></tr>
+                    <tr><td>7</td><td>Orphan Source Advanced</td><td>2024</td><td>قبرص</td></tr>
+                    <tr class="active"><td>8</td><td>الدورة المستندية لمختبر التحاليل الإشعاعية (المُعد والمحاضر)</td><td>2026</td><td>بنغازي</td></tr>
+                </tbody>
+            </table>
+
+            <!-- Digital Systems -->
+            <div class="block-title">
+                <i class="fas fa-rocket"></i>
+                المنظومات البرمجية والتحول الرقمي
+            </div>
+            <div class="systems-stack">
+                <!-- Itqan -->
+                <div class="system-card-modern">
+                    <div class="system-card-top">
+                        <img src="logo/itqan_logo.png" alt="Itqan Logo" class="system-img-badge">
+                        <div class="system-meta-block">
+                            <div class="system-title-ar">منظومة إتقان <span class="system-title-en">(Itqan)</span></div>
+                            <div class="system-type">2026 • إصدار شهادات التحاليل الإشعاعية والتحقق الرقمي من التزوير</div>
+                        </div>
+                    </div>
+                    <div class="system-desc-highlight">
+                        <strong>المشكلة المحلولة:</strong> حماية الشهادات الإشعاعية الرسمية من التزوير وضمان دقة وسرعة إصدارها وفق نموذج موحد.
+                    </div>
+                    <ul class="system-features-grid">
+                        <li>شهادات رسمية بمعايير A4 وتوقيع ثلاثي</li>
+                        <li>تشفير رقمي بالباركود CODE_128 ورمز QR</li>
+                        <li>أرشفة رقمية وسجلات تدقيق كاملة</li>
+                        <li>صلاحيات مستخدمين متعددة المستويات</li>
+                    </ul>
+                </div>
+
+                <!-- Enjaz -->
+                <div class="system-card-modern">
+                    <div class="system-card-top">
+                        <img src="logo/enjaz_logo.ico" alt="Enjaz Logo" class="system-img-badge">
+                        <div class="system-meta-block">
+                            <div class="system-title-ar">منظومة إنجاز 2026 <span class="system-title-en">(Enjaz 2026)</span></div>
+                            <div class="system-type">2026 • نظام LIMS شامل لإدارة واستلام وتتبع العينات المخبرية</div>
+                        </div>
+                    </div>
+                    <div class="system-desc-highlight">
+                        <strong>المشكلة المحلولة:</strong> استبدال السجلات الورقية اليدوية بالتحول الرقمي الكامل ومنع ضياع أو تأخر العينات.
+                    </div>
+                    <ul class="system-features-grid">
+                        <li>حوكمة دورة حياة العينة من الاستلام للتقرير</li>
+                        <li>لوحات مراقبة إحصائية تفاعلية ذكية</li>
+                        <li>سجل تدقيق كامل لكل إجراء مخبري</li>
+                        <li>شهادات بيئية واستهلاكية مشفرة بـ QR</li>
+                    </ul>
+                </div>
+
+                <!-- MASAR -->
+                <div class="system-card-modern">
+                    <div class="system-card-top">
+                        <img src="logo/masar_logo.png" alt="MASAR Logo" class="system-img-badge">
+                        <div class="system-meta-block">
+                            <div class="system-title-ar">منظومة مسار <span class="system-title-en">(MASAR)</span></div>
+                            <div class="system-type">2026 • تتبع المصادر المشعة والنظائر وحسابات النشاط التلقائي</div>
+                        </div>
+                    </div>
+                    <div class="system-desc-highlight">
+                        <strong>المشكلة المحلولة:</strong> صعوبة الحصر اليدوي ومعرفة النشاط الإشعاعي اللحظي ومتابعة استعارة وإرجاع المصادر المشعة.
+                    </div>
+                    <ul class="system-features-grid">
+                        <li>قاعدة بيانات النظائر وأماكن التخزين</li>
+                        <li>حساب النشاط اللحظي بناءً على معادلات الاضمحلال</li>
+                        <li>سلسلة موافقات لإعارة واسترجاع المصادر</li>
+                        <li>تنبيهات تلقائية لمواعيد المعايرة والنشاط المنخفض</li>
+                    </ul>
+                </div>
+
+                <!-- MyDose -->
+                <div class="system-card-modern">
+                    <div class="system-card-top">
+                        <img src="logo/my dose_logo.png" alt="MyDose Logo" class="system-img-badge">
+                        <div class="system-meta-block">
+                            <div class="system-title-ar">منظومة مايدوز <span class="system-title-en">(MyDose)</span></div>
+                            <div class="system-type">2026 • إدارة قياسات الجرعات الإشعاعية للأفراد (Personal Dosimetry)</div>
+                        </div>
+                    </div>
+                    <div class="system-desc-highlight">
+                        <strong>المشكلة المحلولة:</strong> حساب معاملات التصحيح (ECC) لبطاقات OSL/TLD يدوياً وتأخر تقارير الرقابة الدورية.
+                    </div>
+                    <ul class="system-features-grid">
+                        <li>ربط مباشر مع قارئات بطاقات OSL/TLD</li>
+                        <li>حساب معاملات المعايرة والتصحيح التلقائي</li>
+                        <li>السجل الإشعاعي التراكمي الدائم لكل عامل</li>
+                        <li>إصدار تقارير الجرعات الدورية المعتمدة</li>
+                    </ul>
+                </div>
+
+                <!-- Enjaz Web -->
+                <div class="system-card-modern">
+                    <div class="system-card-top">
+                        <img src="logo/enjaz web_logo.png" alt="Enjaz Web Logo" class="system-img-badge">
+                        <div class="system-meta-block">
+                            <div class="system-title-ar">منظومة إنجاز ويب <span class="system-title-en">(ENJAZ WEB v1.0)</span></div>
+                            <div class="system-type">2026 • البوابة السحابية المركزية لتمكين الوصول عن بعد وإدارة الفروع</div>
+                        </div>
+                    </div>
+                    <div class="system-desc-highlight">
+                        <strong>المشكلة المحلولة:</strong> حاجة المراكز الخارجية والفروع للاستعلام الفوري ومتابعة نتائج العينات لحظياً.
+                    </div>
+                    <ul class="system-features-grid">
+                        <li>واجهة ويب حديثة متكاملة تدعم RTL</li>
+                        <li>إشعارات فورية عبر WebSocket وجدولة مهام</li>
+                        <li>أمان سيبراني متقدم بتشفير JWT و RBAC</li>
+                        <li>تقارير إحصائية وتصدير متعدد الصيغ</li>
+                    </ul>
+                </div>
+
+                <!-- Sources -->
+                <div class="system-card-modern">
+                    <div class="system-card-top">
+                        <img src="logo/sources_logo.png" alt="Sources Logo" class="system-img-badge">
+                        <div class="system-meta-block">
+                            <div class="system-title-ar">منظومة مصادر <span class="system-title-en">(Sources)</span></div>
+                            <div class="system-type">2026 • تطبيق سطح المكتب لحصر وتتبع المصادر المشعة</div>
+                        </div>
+                    </div>
+                    <div class="system-desc-highlight">
+                        <strong>المشكلة المحلولة:</strong> الحاجة إلى نظام متقدم لحصر وتتبع المصادر والنظائر المشعة (جاما والنيوترونات) وضمان الامتثال الرقابي ومعايير السلامة الإشعاعية.
+                    </div>
+                    <ul class="system-features-grid">
+                        <li>إدارة شاملة للمصادر والنظائر المشعة وسجل حيازتها</li>
+                        <li>الحساب التلقائي للنشاط الإشعاعي ومعدلات الجرعة</li>
+                        <li>نظام صلاحيات وأمان متكامل مع تنبيهات ذكية</li>
+                        <li>تقارير التفتيش والرقابة ولوحة تحكم تفاعلية</li>
+                    </ul>
+                </div>
+
+                <!-- CAL-QR -->
+                <div class="system-card-modern">
+                    <div class="system-card-top">
+                        <img src="logo/cal_qr_logo.jpeg" alt="CAL-QR Logo" class="system-img-badge">
+                        <div class="system-meta-block">
+                            <div class="system-title-ar">منظومة CAL-QR <span class="system-title-en">(CAL-QR)</span></div>
+                            <div class="system-type">2026 • تطبيق سطح المكتب لإصدار شهادات المعايرة</div>
+                        </div>
+                    </div>
+                    <div class="system-desc-highlight">
+                        <strong>المشكلة المحلولة:</strong> الحاجة إلى منظومة متخصصة لإصدار شهادات معايرة الأجهزة الإشعاعية لمختبر المعايرة الثانوي (SSDL) مع توثيق رقمي يمنع التزوير.
+                    </div>
+                    <ul class="system-features-grid">
+                        <li>إصدار شهادات المعايرة الرسمية بصيغة PDF</li>
+                        <li>توثيق رقمي عبر رمز QR وتوقيع HMAC</li>
+                        <li>إدارة الأجهزة والجهات المالكة والخط الزمني</li>
+                        <li>تنبيهات انتهاء المعايرة وتقارير ونسخ احتياطي</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Professional Vision -->
+            <div class="block-title">
+                <i class="fas fa-eye"></i>
+                الرؤية المهنية
+            </div>
+            <div class="vision-modern-box">
+                أمتلك خبرة تمتد لأكثر من عقدين في مجال القياسات والرقابة الإشعاعية، مدعومة بشغف مستمر بالتطوير والابتكار. نجحت في توظيف أدوات الذكاء الاصطناعي وتقنيات التحول الرقمي لتصميم وتنفيذ منظومات رقمية متكاملة أسهمت في تعزيز كفاءة العمل المؤسسي. وأسعى دائماً إلى تقديم قيمة مضافة تجمع بين الخبرة العلمية المتخصصة والقدرة على تطوير حلول تقنية مبتكرة تدعم الأداء المؤسسي وتحسن جودة العمل.
+            </div>
+        </main>
+    </div>
+</div>
+
+</body>
+</html>
