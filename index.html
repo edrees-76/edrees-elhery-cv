@@ -2104,7 +2104,6 @@
                 </div>
                 <div class="sys-actions">
                     <button class="sys-btn sys-btn-details" onclick="openSystemModal('itqan')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                    <a class="sys-btn sys-btn-gh" href="https://github.com/edrees-76/Itqan-Certificate-System-2026" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
                 </div>
             </div>
         </div>
@@ -2136,7 +2135,6 @@
                 </div>
                 <div class="sys-actions">
                     <button class="sys-btn sys-btn-details" onclick="openSystemModal('enjaz')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                    <span class="sys-btn sys-btn-private"><i class="fas fa-lock"></i> <span data-i18n="private_repo">مستودع خاص</span></span>
                 </div>
             </div>
         </div>
@@ -2168,7 +2166,6 @@
                 </div>
                 <div class="sys-actions">
                     <button class="sys-btn sys-btn-details" onclick="openSystemModal('masar')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                    <a class="sys-btn sys-btn-gh" href="https://github.com/edrees-76/MASAR-System" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
                 </div>
             </div>
         </div>
@@ -2200,7 +2197,6 @@
                 </div>
                 <div class="sys-actions">
                     <button class="sys-btn sys-btn-details" onclick="openSystemModal('mydose')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                    <a class="sys-btn sys-btn-gh" href="https://github.com/edrees-76/My-Dose-System" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
                 </div>
             </div>
         </div>
@@ -2232,7 +2228,6 @@
                 </div>
                 <div class="sys-actions">
                     <button class="sys-btn sys-btn-details" onclick="openSystemModal('enjazweb')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                    <span class="sys-btn sys-btn-private"><i class="fas fa-lock"></i> <span data-i18n="private_repo">مستودع خاص</span></span>
                 </div>
             </div>
         </div>
@@ -2264,7 +2259,6 @@
                 </div>
                 <div class="sys-actions">
                     <button class="sys-btn sys-btn-details" onclick="openSystemModal('sources')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                    <span class="sys-btn sys-btn-private"><i class="fas fa-lock"></i> <span data-i18n="private_repo">مستودع خاص</span></span>
                 </div>
             </div>
         </div>
@@ -2296,7 +2290,6 @@
                 </div>
                 <div class="sys-actions">
                     <button class="sys-btn sys-btn-details" onclick="openSystemModal('calqr')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
-                    <a class="sys-btn sys-btn-gh" href="https://github.com/edrees-76/cal-qr" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
                 </div>
             </div>
         </div>
@@ -2409,13 +2402,6 @@
                 <div class="info-value">edreeselhery@gmail.com</div>
             </div>
         </div>
-        <a class="contact-card reveal clickable" href="https://github.com/edrees-76" target="_blank" rel="noopener">
-            <i class="fab fa-github"></i>
-            <div>
-                <div class="info-label">GitHub</div>
-                <div class="info-value">github.com/edrees-76</div>
-            </div>
-        </a>
         <div class="contact-card reveal">
             <i class="fas fa-map-marker-alt"></i>
             <div>
@@ -2685,9 +2671,7 @@
         document.getElementById('m-problem').textContent = isEn ? d.probEn : d.probAr;
         document.getElementById('m-features').innerHTML = (isEn ? d.featEn : d.featAr).map(f => `<li>${f}</li>`).join('');
         document.getElementById('m-tech').innerHTML = d.tech.map(t => `<span class="tech-pill">${t}</span>`).join('');
-        document.getElementById('m-gh-wrap').innerHTML = d.gh
-            ? `<a class="btn btn-primary" href="${d.gh}" target="_blank" rel="noopener"><i class="fab fa-github"></i> ${isEn ? 'View Repository on GitHub' : 'عرض المستودع على GitHub'}</a>`
-            : `<span class="sys-btn sys-btn-private"><i class="fas fa-lock"></i> ${isEn ? 'Private Institutional Repository' : 'مستودع مؤسسي خاص'}</span>`;
+        document.getElementById('m-gh-wrap').innerHTML = '';
         document.getElementById('system-modal').classList.add('open');
     }
 
