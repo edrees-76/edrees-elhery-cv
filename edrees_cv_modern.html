@@ -641,6 +641,12 @@
             color: var(--text-body);
         }
 
+        html[dir="ltr"] .modern-table th { text-align: left; }
+        html[dir="ltr"] .decree-banner,
+        html[dir="ltr"] .training-delivered-box,
+        html[dir="ltr"] .system-card-modern,
+        html[dir="ltr"] .system-desc-highlight { border-right: 1px solid #e2e8f0; border-left: 4px solid var(--accent-cyan); }
+
         /* Print Settings */
         @media print {
             .no-print {
@@ -717,10 +723,15 @@
         <a href="edrees_cv_modern.html" class="design-tab active">3. الرقمي الحديث</a>
     </div>
 
-    <button class="btn-print" onclick="window.print()">
-        <i class="fas fa-print"></i>
-        طباعة / حفظ كـ PDF
-    </button>
+    <div style="display: flex; align-items: center; gap: 10px;">
+        <button class="design-tab" id="cv-lang-toggle" style="cursor: pointer; border: 1px solid rgba(255,255,255,0.2);">
+            <i class="fas fa-globe"></i> <span id="cv-lang-lbl">EN</span>
+        </button>
+        <button class="btn-print" onclick="window.print()">
+            <i class="fas fa-print"></i>
+            <span id="cv-print-lbl">طباعة / حفظ كـ PDF</span>
+        </button>
+    </div>
 </div>
 
 <div class="cv-container">
@@ -837,7 +848,7 @@
         <main class="modern-content">
             <!-- Professional Summary -->
             <div class="modern-summary">
-                مهندس قياسات إشعاعية بخبرة تتجاوز <strong>24 عاماً</strong> في مؤسسة الطاقة الذرية الليبية. تدرجت في مناصب المسؤولية من مهندس إلى مدير إدارة ثم مدير مركز ورئيس مختبر. أتميز بالقدرة النادرة على دمج <strong>الخبرة الفيزيائية المعمقة</strong> في التحاليل الإشعاعية وأطياف غاما (HPGe) مع <strong>الحلول البرمجية المتطورة</strong> التي ابتكرتها وأسست من خلالها خمس منظومات رقمية أعادت تشكيل وحوكمة العمل المخبري بالكامل.
+                مهندس قياسات إشعاعية بخبرة تتجاوز <strong>24 عاماً</strong> في مؤسسة الطاقة الذرية الليبية. تدرجت في مناصب المسؤولية من مهندس إلى مدير إدارة ثم مدير مركز ورئيس مختبر. أتميز بالقدرة النادرة على دمج <strong>الخبرة الفيزيائية المعمقة</strong> في التحاليل الإشعاعية وأطياف غاما (HPGe) مع <strong>الحلول البرمجية المتطورة</strong> التي ابتكرتها وأسست من خلالها سبع منظومات رقمية أعادت تشكيل وحوكمة العمل المخبري بالكامل.
             </div>
 
             <!-- Career Timeline -->
@@ -1085,5 +1096,144 @@
     </div>
 </div>
 
+<script>
+const modEn = {
+    toolbar: ['CV Preview (A4 PDF)', '| Design 3: Modern Tech &amp; Innovation'],
+    tabs: ['1. Executive', '2. Academic', '3. Modern Tech'],
+    printBtn: 'Print / Save as PDF',
+    badge: 'Radiation Measurements Physics + Digital Systems Engineering',
+    name: 'Eng. Edrees F. Elhery',
+    tagline: 'Radiation Measurements Engineer • Lab Governance &amp; Digital Transformation Expert',
+    orgs: ['Libyan Atomic Energy Establishment', 'Radiation Measurements &amp; Training Center', 'Radiological Analysis &amp; Measurements Lab - Benghazi'],
+    loc: 'Benghazi - Libya',
+    sideTitles: ['Education', 'Specialization', 'Leadership Skills', 'Technical &amp; Dev Skills', 'Languages'],
+    edu: ['B.Sc. in Physics', 'University of Benghazi - Faculty of Science', 'Graduation Year: 2000'],
+    leadSkills: ['Strategic Leadership &amp; Decision Making', 'Digital Transformation Management', 'Lab Team Management', 'Coaching &amp; Knowledge Transfer', 'Critical Thinking &amp; Problem Solving', 'Quality &amp; Accreditation Management'],
+    techSkills: ['AI Tools &amp; Workflows', 'C# &amp; WPF Architecture', 'SQL Server &amp; SQLite', 'LIMS Development', 'Full RTL/LTR Web Systems', 'Microsoft Office Suite'],
+    langs: ['<strong>Arabic:</strong> Native (Fluent)', '<strong>English:</strong> Advanced (Very Good)'],
+    summary: 'Radiation Measurements Engineer with over <strong>24 years</strong> of experience at the Libyan Atomic Energy Establishment. Progressed from Engineer to Department Director, Center Director, and Lab Head. Distinguished by combining <strong>deep physics expertise</strong> in radiological analysis and HPGe gamma spectroscopy with <strong>advanced software engineering</strong>, building seven digital systems that transformed and governed lab operations.',
+    blockTitles: ['Career &amp; Leadership Timeline', 'Training Programs &amp; Specialized Qualification', 'Software Systems &amp; Digital Transformation', 'Professional Vision'],
+    roles: [
+        ['Head of Radiological Analysis &amp; Measurements Lab - Benghazi', '2025 - Present', 'Radiation Measurements &amp; Training Center'],
+        ['Director of Radiation Measurements Center', '2023 - 2025', 'Libyan Atomic Energy Establishment - Benghazi'],
+        ['Director of Radiation Measurements Department', '2020 - 2023', 'Libyan Atomic Energy Establishment - Benghazi'],
+        ['Radiation Measurements Engineer', '2002 - 2020', 'Benghazi Office for Radiation Measurements']
+    ],
+    decree: '<strong>Key Official Assignment (Decree No. 121-2024):</strong> Chairman of the Subcommittee on Radiation Monitoring and Measurements, by decree of the Prime Minister of the Libyan Government, for the <strong>Higher Technical Committee Investigating Rising Cancer Incidence Rates</strong>.',
+    tdTitle: 'Documentary Workflow Course for Radiological Analysis Lab (From Sample Intake to Certificate)',
+    tdBadge: 'Author &amp; Lead Instructor • 2026',
+    tdDesc: 'Applied training for technical staff on procedural &amp; documentary workflows per <strong>ISO/IEC 17025</strong> and <strong>LNS 1106:2024</strong>, supported by a smart interactive web platform.',
+    tdLink: 'Interactive Digital Platform: <a href="https://radiological-lab-2026-v2.netlify.app/" target="_blank">radiological-lab-2026-v2.netlify.app</a>',
+    th: ['#', 'Training Course', 'Year', 'Location'],
+    rows: [
+        ['1', 'Radiation Protection &amp; Measurements', '2003', 'Tripoli'],
+        ['2', 'Environmental Radiation Monitoring Methods', '2007', 'Cairo'],
+        ['3', 'ISO 22000 (Food Safety)', '2007', 'Benghazi'],
+        ['4', 'Nuclear Security Workshop', '2014', 'Istanbul'],
+        ['5', 'Orphan Source Basic', '2023', 'Amman'],
+        ['6', 'Engagement and Transport Assessment', '2024', 'Cyprus'],
+        ['7', 'Orphan Source Advanced', '2024', 'Cyprus'],
+        ['8', 'Documentary Workflow Course for Radiological Analysis Lab (Author &amp; Instructor)', '2026', 'Benghazi']
+    ],
+    systems: [
+        ['Itqan System <span class="system-title-en">(Itqan)</span>', '2026 • Desktop App for Issuing Radiological Certificates', 'Need for a specialized system to issue official radiological certificates with standardized A4 layout and anti-forgery verification.', ['Environmental &amp; consumer certificates', 'Official A4 PDF with 3-tier signatures', 'CODE_128 barcode &amp; QR verification', 'Advanced search &amp; digital archiving']],
+        ['Enjaz 2026 <span class="system-title-en">(Enjaz 2026)</span>', '2026 • Comprehensive LIMS for Lab Automation', 'Full reliance on paper workflows for sample intake, lab analysis, and certificate issuance.', ['End-to-end digital lab workflow', 'Smart dashboard &amp; interactive charts', 'Multi-layer security &amp; audit log', 'Official environmental &amp; consumer PDFs']],
+        ['MASAR System <span class="system-title-en">(MASAR)</span>', '2026 • Desktop App for Radioactive Sources Tracking', 'Difficulty manually tracking radioactive sources, locations, and calibration alerts.', ['Complete source &amp; isotope inventory', 'Automated decay activity calculations', 'Loan &amp; return approval workflow', 'Smart calibration &amp; low-activity alerts']],
+        ['MyDose System <span class="system-title-en">(MyDose)</span>', '2026 • Desktop App for Occupational Dosimetry', 'Lack of a digital system to manage occupational radiation dosimetry records.', ['Radiation dosimetry management', 'OSL/TLD reader &amp; ECC calculations', 'Reader calibration tracking database', 'Official dose certificates &amp; analytics']],
+        ['Enjaz Web <span class="system-title-en">(ENJAZ WEB v1.0)</span>', '2026 • Cloud Web LIMS for Remote Branch Access', 'Need for remote branches to query and track sample results in real time.', ['Modern web LIMS with RTL support', 'Real-time WebSocket notifications', 'Enterprise JWT &amp; RBAC security', 'Statistical reports &amp; multi-format export']],
+        ['Sources System <span class="system-title-en">(Sources)</span>', '2026 • Desktop App for Gamma &amp; Neutron Sources', 'Need for an advanced regulatory system to inventory and track gamma &amp; neutron sources with radiological safety compliance.', ['Complete source &amp; custody management', 'Automated activity &amp; dose-rate calc', 'Role-based security &amp; smart alerts', 'Inspection reports &amp; interactive dashboard']],
+        ['CAL-QR System <span class="system-title-en">(CAL-QR)</span>', '2026 • Desktop App for Calibration Certificates', 'Need for a dedicated SSDL calibration certificate system with anti-forgery digital verification.', ['Official PDF calibration certificates', 'Digital verification via QR &amp; HMAC', 'Device, owner &amp; timeline management', 'Expiry alerts, reports &amp; backups']]
+    ],
+    vision: 'I bring over two decades of experience in radiation measurements and regulatory oversight, driven by a passion for innovation. By harnessing AI tools and digital transformation, I have designed and delivered integrated software systems that elevate institutional efficiency—combining deep scientific expertise with practical technology solutions.'
+};
+
+const modAr = {};
+function saveModAr() {
+    if (modAr.saved) return;
+    modAr.saved = true;
+    modAr.container = document.querySelector('.cv-container').innerHTML;
+    modAr.toolbar = document.querySelector('.toolbar-title').innerHTML;
+    modAr.tabs = Array.from(document.querySelectorAll('.design-tabs .design-tab')).map(a => a.textContent);
+}
+
+function applyModLang(lang) {
+    saveModAr();
+    const isEn = lang === 'en';
+    document.documentElement.lang = isEn ? 'en' : 'ar';
+    document.documentElement.dir = isEn ? 'ltr' : 'rtl';
+    document.getElementById('cv-lang-lbl').textContent = isEn ? 'عربي' : 'EN';
+    document.getElementById('cv-print-lbl').textContent = isEn ? modEn.printBtn : 'طباعة / حفظ كـ PDF';
+    if (!isEn) {
+        document.querySelector('.cv-container').innerHTML = modAr.container;
+        document.querySelector('.toolbar-title').innerHTML = modAr.toolbar;
+        document.querySelectorAll('.design-tabs .design-tab').forEach((a, i) => a.textContent = modAr.tabs[i]);
+        localStorage.setItem('site_lang', 'ar');
+        return;
+    }
+    document.querySelector('.toolbar-title').innerHTML = `<i class="fas fa-file-pdf" style="color: var(--accent-cyan-light);"></i> ${modEn.toolbar[0]} <span>${modEn.toolbar[1]}</span>`;
+    document.querySelectorAll('.design-tabs .design-tab').forEach((a, i) => a.textContent = modEn.tabs[i]);
+    const badge = document.querySelector('.hero-badge-pill');
+    if (badge) badge.innerHTML = `<i class="fas fa-microchip"></i> ${modEn.badge}`;
+    document.querySelector('.hero-name').textContent = modEn.name;
+    document.querySelector('.hero-tagline').innerHTML = modEn.tagline;
+    document.querySelector('.hero-org-list').innerHTML = modEn.orgs.map(o => `<span>${o}</span>`).join('');
+    const locEl = document.querySelector('.contact-strip-item:last-child span');
+    if (locEl) locEl.textContent = modEn.loc;
+    document.querySelectorAll('.side-card-title').forEach((el, i) => {
+        el.innerHTML = `${el.querySelector('i').outerHTML} ${modEn.sideTitles[i]}`;
+    });
+    const sideCards = document.querySelectorAll('.side-card');
+    if (sideCards[0]) {
+        const divs = sideCards[0].querySelectorAll('div');
+        if (divs[1]) divs[1].textContent = modEn.edu[0];
+        if (divs[2]) divs[2].textContent = modEn.edu[1];
+        if (divs[3]) divs[3].textContent = modEn.edu[2];
+    }
+    if (sideCards[2]) sideCards[2].querySelector('.soft-skill-list').innerHTML = modEn.leadSkills.map(s => `<li>${s}</li>`).join('');
+    if (sideCards[3]) sideCards[3].querySelector('.pill-cloud').innerHTML = modEn.techSkills.map(s => `<span class="tech-pill">${s}</span>`).join('');
+    if (sideCards[4]) {
+        const divs = sideCards[4].querySelectorAll('div');
+        if (divs[1]) divs[1].innerHTML = modEn.langs[0];
+        if (divs[2]) divs[2].innerHTML = modEn.langs[1];
+    }
+    document.querySelector('.modern-summary').innerHTML = modEn.summary;
+    document.querySelectorAll('.block-title').forEach((el, i) => {
+        el.innerHTML = `${el.querySelector('i').outerHTML} ${modEn.blockTitles[i]}`;
+    });
+    document.querySelectorAll('.timeline-node').forEach((el, i) => {
+        const r = modEn.roles[i];
+        if (!r) return;
+        el.querySelector('.node-role').innerHTML = r[0];
+        el.querySelector('.node-year').textContent = r[1];
+        el.querySelector('.node-facility').textContent = r[2];
+    });
+    document.querySelector('.decree-banner').innerHTML = modEn.decree;
+    document.querySelector('.training-delivered-title').textContent = modEn.tdTitle;
+    document.querySelector('.training-delivered-badge').innerHTML = modEn.tdBadge;
+    document.querySelector('.training-delivered-desc').innerHTML = modEn.tdDesc;
+    document.querySelector('.training-delivered-link').innerHTML = modEn.tdLink;
+    document.querySelectorAll('.modern-table th').forEach((th, i) => th.textContent = modEn.th[i]);
+    document.querySelectorAll('.modern-table tbody tr').forEach((tr, i) => {
+        tr.querySelectorAll('td').forEach((td, j) => td.innerHTML = modEn.rows[i][j]);
+    });
+    document.querySelectorAll('.system-card-modern').forEach((card, i) => {
+        const s = modEn.systems[i];
+        if (!s) return;
+        card.querySelector('.system-title-ar').innerHTML = s[0];
+        card.querySelector('.system-type').textContent = s[1];
+        card.querySelector('.system-desc-highlight').innerHTML = `<strong>Problem Solved:</strong> ${s[2]}`;
+        card.querySelector('.system-features-grid').innerHTML = s[3].map(f => `<li>${f}</li>`).join('');
+    });
+    const visBox = document.querySelector('.vision-box-modern') || document.querySelector('.modern-content > div:last-child');
+    if (visBox) visBox.textContent = modEn.vision;
+    localStorage.setItem('site_lang', 'en');
+}
+
+document.getElementById('cv-lang-toggle').addEventListener('click', () => {
+    applyModLang(document.documentElement.lang === 'en' ? 'ar' : 'en');
+});
+const modInitLang = new URLSearchParams(window.location.search).get('lang') || localStorage.getItem('site_lang') || 'ar';
+if (modInitLang === 'en') applyModLang('en');
+</script>
 </body>
 </html>

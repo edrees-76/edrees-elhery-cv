@@ -543,6 +543,11 @@
             font-weight: 600;
         }
 
+        html[dir="ltr"] .academic-table th { text-align: left; }
+        html[dir="ltr"] .academic-callout,
+        html[dir="ltr"] .course-teaching-box,
+        html[dir="ltr"] .system-academic-row { border-right: 1px solid #e2e8f0; border-left: 4px solid var(--primary); }
+
         /* Footer & Page Breaks */
         @media print {
             .no-print {
@@ -603,10 +608,15 @@
         <a href="edrees_cv_modern.html" class="design-tab">3. الرقمي الحديث</a>
     </div>
 
-    <button class="btn-print" onclick="window.print()">
-        <i class="fas fa-print"></i>
-        طباعة / حفظ كـ PDF
-    </button>
+    <div style="display: flex; align-items: center; gap: 10px;">
+        <button class="design-tab" id="cv-lang-toggle" style="cursor: pointer; border: 1px solid rgba(255,255,255,0.2);">
+            <i class="fas fa-globe"></i> <span id="cv-lang-lbl">EN</span>
+        </button>
+        <button class="btn-print" onclick="window.print()">
+            <i class="fas fa-print"></i>
+            <span id="cv-print-lbl">طباعة / حفظ كـ PDF</span>
+        </button>
+    </div>
 </div>
 
 <div class="cv-page">
@@ -931,5 +941,137 @@
     </div>
 </div>
 
+<script>
+const acadEn = {
+    toolbar: ['CV Preview (A4 PDF)', '| Design 2: Academic / Minimalist'],
+    tabs: ['1. Executive', '2. Academic', '3. Modern Tech'],
+    printBtn: 'Print / Save as PDF',
+    name: 'Eng. Edrees F. Elhery',
+    title: 'Radiation Measurements Engineer • Lab Digitalization &amp; Quality Systems Consultant',
+    affil: 'Libyan Atomic Energy Establishment | Radiation Measurements &amp; Training Center | Radiological Analysis &amp; Measurements Lab - Benghazi',
+    secHeaders: ['Professional &amp; Scientific Abstract', 'Career &amp; Leadership Progression', 'Training Programs &amp; Specialized Qualification', 'Institutional Software Systems (Digital Transformation)', 'Professional Vision'],
+    abstract: 'Radiation Measurements Engineer with over <strong>24 years</strong> of experience at the Libyan Atomic Energy Establishment, including leading specialized departments, centers, and laboratories. My work integrates <strong>applied radiation physics</strong> (HPGe detectors, gamma-ray spectroscopy, environmental monitoring, TLD/OSL dosimetry) with <strong>software engineering</strong> to build digital systems that elevated lab efficiency and governance per <strong>ISO/IEC 17025</strong>.',
+    roles: [
+        ['Head of Radiological Analysis &amp; Measurements Lab - Benghazi', '2025 - Present', 'Radiation Measurements &amp; Training Center'],
+        ['Director of Radiation Measurements Center', '2023 - 2025', 'Libyan Atomic Energy Establishment - Benghazi'],
+        ['Director of Radiation Measurements Department', '2020 - 2023', 'Libyan Atomic Energy Establishment - Benghazi'],
+        ['Radiation Measurements Engineer', '2002 - 2020', 'Benghazi Office for Radiation Measurements']
+    ],
+    callout: '<strong>Official National Achievement (Decree No. 121-2024):</strong> Chairman of the Subcommittee on Radiation Monitoring and Measurements, by decree of the Prime Minister of the Libyan Government, for the Technical Committee Investigating Rising Cancer Incidence Rates.',
+    tcTitle: 'Documentary Workflow Course for Radiological Analysis Lab (From Sample Intake to Certificate Issuance)',
+    tcBadge: 'Author &amp; Lead Instructor • 2026',
+    tcDesc: 'An integrated training program for lab staff on gamma spectroscopy procedures and sample coding per <strong>ISO 17025</strong> and Libyan Standard <strong>LNS 1106:2024</strong>, supported by an interactive web training platform.',
+    tcLink: 'Interactive Digital Platform: <a href="https://radiological-lab-2026-v2.netlify.app/" target="_blank">radiological-lab-2026-v2.netlify.app</a>',
+    th: ['#', 'Training Course', 'Year', 'Location'],
+    rows: [
+        ['1', 'Radiation Protection &amp; Measurements', '2003', 'Tripoli'],
+        ['2', 'Environmental Radiation Monitoring Methods', '2007', 'Cairo'],
+        ['3', 'ISO 22000 (Food Safety)', '2007', 'Benghazi'],
+        ['4', 'Nuclear Security Workshop', '2014', 'Istanbul'],
+        ['5', 'Orphan Source Basic', '2023', 'Amman'],
+        ['6', 'Engagement and Transport Assessment', '2024', 'Cyprus'],
+        ['7', 'Orphan Source Advanced', '2024', 'Cyprus'],
+        ['8', 'Documentary Workflow Course for Radiological Analysis Lab (Author &amp; Instructor)', '2026', 'Benghazi']
+    ],
+    systems: [
+        ['Itqan System <span>(Itqan - 2026)</span>', 'System for issuing and managing radiological analysis certificates with barcode/QR anti-forgery verification and 3-tier signatures.', ['Official A4 Certificates', 'CODE_128 &amp; QR', 'Archiving &amp; Audit Log']],
+        ['Enjaz 2026 <span>(Enjaz 2026)</span>', 'Comprehensive LIMS automating sample lifecycle from intake to analysis and statistical reporting.', ['Sample Lifecycle Governance', 'Smart KPI Dashboards', 'Full Historical Tracking']],
+        ['MASAR System <span>(MASAR - 2026)</span>', 'Radioactive sources tracking and management system with automated decay activity calculations.', ['Real-Time Activity Calc', 'Loan &amp; Return Log', 'Calibration Alerts']],
+        ['MyDose System <span>(MyDose - 2026)</span>', 'Occupational radiation dosimetry management system with ECC correction factor calculation.', ['OSL/TLD Reader Sync', 'Cumulative Dose Record', 'Periodic Safety Reports']],
+        ['Enjaz Web <span>(ENJAZ WEB v1.0)</span>', 'Central cloud portal enabling remote branches to query and track sample results in real time.', ['Cloud Web RTL UI', 'WebSocket Alerts', 'JWT &amp; RBAC Security']],
+        ['Sources System <span>(Sources)</span>', 'Advanced regulatory system to inventory and track gamma &amp; neutron sources with radiological safety compliance.', ['Activity &amp; Decay Calc', 'Custody &amp; Location Tracking', 'Inspection Reports']],
+        ['CAL-QR System <span>(CAL-QR)</span>', 'Dedicated SSDL calibration certificate system with anti-forgery QR/HMAC digital verification.', ['Certified PDF Certificates', 'HMAC &amp; QR Verification', 'Calibration Timeline']]
+    ],
+    vision: 'I bring over two decades of experience in radiation measurements and regulatory oversight, driven by a passion for innovation. By harnessing AI tools and digital transformation, I have designed and delivered integrated software systems that elevate institutional efficiency—combining deep scientific expertise with practical technology solutions.',
+    panelTitles: ['Education', 'Areas of Expertise', 'Leadership Skills', 'Technical Skills', 'Languages'],
+    edu: ['B.Sc. in Physics', 'Faculty of Science - University of Benghazi', 'Graduation Year: 2000'],
+    leadSkills: ['Strategic Leadership', 'Digital Transformation Management', 'Lab Team Management', 'Coaching &amp; Knowledge Transfer', 'Complex Critical Thinking', 'Scientific &amp; Institutional Communication', 'Quality Assurance', 'Research &amp; Development'],
+    techSkills: ['AI Tools &amp; Workflows', 'C# &amp; .NET Core', 'WPF Desktop Architecture', 'SQL Server &amp; SQLite', 'LIMS Development', 'Microsoft Office'],
+    langs: ['<strong>Arabic:</strong> Native (Fluent)', '<strong>English:</strong> Advanced (Very Good)']
+};
+
+const acadAr = {};
+function saveAcadAr() {
+    if (acadAr.saved) return;
+    acadAr.saved = true;
+    acadAr.page = document.querySelector('.cv-page').innerHTML;
+    acadAr.toolbar = document.querySelector('.toolbar-title').innerHTML;
+    acadAr.tabs = Array.from(document.querySelectorAll('.design-tabs .design-tab')).map(a => a.textContent);
+}
+
+function applyAcadLang(lang) {
+    saveAcadAr();
+    const isEn = lang === 'en';
+    document.documentElement.lang = isEn ? 'en' : 'ar';
+    document.documentElement.dir = isEn ? 'ltr' : 'rtl';
+    document.getElementById('cv-lang-lbl').textContent = isEn ? 'عربي' : 'EN';
+    document.getElementById('cv-print-lbl').textContent = isEn ? acadEn.printBtn : 'طباعة / حفظ كـ PDF';
+    if (!isEn) {
+        document.querySelector('.cv-page').innerHTML = acadAr.page;
+        document.querySelector('.toolbar-title').innerHTML = acadAr.toolbar;
+        document.querySelectorAll('.design-tabs .design-tab').forEach((a, i) => a.textContent = acadAr.tabs[i]);
+        localStorage.setItem('site_lang', 'ar');
+        return;
+    }
+    document.querySelector('.toolbar-title').innerHTML = `<i class="fas fa-file-pdf" style="color: #93c5fd;"></i> ${acadEn.toolbar[0]} <span>${acadEn.toolbar[1]}</span>`;
+    document.querySelectorAll('.design-tabs .design-tab').forEach((a, i) => a.textContent = acadEn.tabs[i]);
+    document.querySelector('.candidate-name').textContent = acadEn.name;
+    document.querySelector('.candidate-title').innerHTML = acadEn.title;
+    document.querySelector('.affiliation-list').innerHTML = acadEn.affil;
+    document.querySelectorAll('.section-header').forEach((el, i) => {
+        el.innerHTML = `${el.querySelector('i').outerHTML} ${acadEn.secHeaders[i]}`;
+    });
+    const abstracts = document.querySelectorAll('.abstract-text');
+    if (abstracts[0]) abstracts[0].innerHTML = acadEn.abstract;
+    if (abstracts[1]) abstracts[1].innerHTML = acadEn.vision;
+    document.querySelectorAll('.career-entry').forEach((el, i) => {
+        const r = acadEn.roles[i];
+        if (!r) return;
+        el.querySelector('.career-entry-role').innerHTML = r[0];
+        el.querySelector('.career-entry-period').textContent = r[1];
+        el.querySelector('.career-entry-inst').textContent = r[2];
+    });
+    document.querySelector('.academic-callout').innerHTML = acadEn.callout;
+    document.querySelector('.course-teaching-title').textContent = acadEn.tcTitle;
+    document.querySelector('.teaching-badge').innerHTML = acadEn.tcBadge;
+    document.querySelector('.course-teaching-desc').innerHTML = acadEn.tcDesc;
+    document.querySelector('.course-teaching-link').innerHTML = acadEn.tcLink;
+    document.querySelectorAll('.academic-table th').forEach((th, i) => th.textContent = acadEn.th[i]);
+    document.querySelectorAll('.academic-table tbody tr').forEach((tr, i) => {
+        tr.querySelectorAll('td').forEach((td, j) => td.innerHTML = acadEn.rows[i][j]);
+    });
+    document.querySelectorAll('.system-academic-row').forEach((row, i) => {
+        const s = acadEn.systems[i];
+        if (!s) return;
+        row.querySelector('.system-academic-title').innerHTML = s[0];
+        row.querySelector('.system-academic-desc').textContent = s[1];
+        row.querySelector('.system-academic-features').innerHTML = s[2].map(f => `<span>${f}</span>`).join('');
+    });
+    document.querySelectorAll('.panel-title').forEach((el, i) => {
+        el.innerHTML = `${el.querySelector('i').outerHTML} ${acadEn.panelTitles[i]}`;
+    });
+    const panels = document.querySelectorAll('.sidebar-panel');
+    if (panels[0]) {
+        const divs = panels[0].querySelectorAll('div');
+        if (divs[1]) divs[1].textContent = acadEn.edu[0];
+        if (divs[2]) divs[2].textContent = acadEn.edu[1];
+        if (divs[3]) divs[3].textContent = acadEn.edu[2];
+    }
+    if (panels[2]) panels[2].querySelector('.academic-skill-list').innerHTML = acadEn.leadSkills.map(s => `<li>${s}</li>`).join('');
+    if (panels[3]) panels[3].querySelector('.academic-skill-list').innerHTML = acadEn.techSkills.map(s => `<li>${s}</li>`).join('');
+    if (panels[4]) {
+        const divs = panels[4].querySelectorAll('div');
+        if (divs[1]) divs[1].innerHTML = acadEn.langs[0];
+        if (divs[2]) divs[2].innerHTML = acadEn.langs[1];
+    }
+    localStorage.setItem('site_lang', 'en');
+}
+
+document.getElementById('cv-lang-toggle').addEventListener('click', () => {
+    applyAcadLang(document.documentElement.lang === 'en' ? 'ar' : 'en');
+});
+const acadInitLang = new URLSearchParams(window.location.search).get('lang') || localStorage.getItem('site_lang') || 'ar';
+if (acadInitLang === 'en') applyAcadLang('en');
+</script>
 </body>
 </html>
