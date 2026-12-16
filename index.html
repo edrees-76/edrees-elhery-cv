@@ -1377,8 +1377,310 @@
             box-shadow: 0 12px 40px var(--accent-glow);
         }
 
+        /* ===== Language Toggle & AI Workflow & Filters & Modal ===== */
+        .lang-toggle-btn {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid var(--glass-border);
+            color: var(--text-light);
+            height: 36px;
+            padding: 0 12px;
+            border-radius: 18px;
+            cursor: pointer;
+            font-family: 'Cairo', 'Inter', sans-serif;
+            font-size: 8.5pt;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.25s ease;
+        }
+        .lang-toggle-btn:hover {
+            border-color: var(--gold);
+            color: var(--gold-light);
+            transform: translateY(-1px);
+        }
+
+        .hero-ai-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(212, 168, 67, 0.12);
+            border: 1px solid rgba(212, 168, 67, 0.35);
+            color: var(--gold-light);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 9pt;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .ai-workflow-strip {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+            margin-bottom: 32px;
+        }
+        .ai-step {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 14px;
+            padding: 16px 18px;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .ai-step:hover {
+            border-color: var(--gold);
+            transform: translateY(-2px);
+        }
+        .ai-step-num {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            color: #0b1628;
+            font-weight: 800;
+            font-size: 9pt;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 8px;
+        }
+        .ai-step-title {
+            font-size: 9.5pt;
+            font-weight: 700;
+            color: var(--text-light);
+            margin-bottom: 4px;
+        }
+        .ai-step-desc {
+            font-size: 8.2pt;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        .sys-filters {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+        .sys-filter-btn {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            color: var(--text-body);
+            padding: 8px 18px;
+            border-radius: 24px;
+            font-family: inherit;
+            font-size: 9pt;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+        .sys-filter-btn:hover {
+            border-color: var(--accent);
+            color: var(--text-light);
+        }
+        .sys-filter-btn.active {
+            background: linear-gradient(135deg, var(--accent), var(--primary-mid));
+            border-color: var(--accent);
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(58, 123, 213, 0.25);
+        }
+
+        .sys-card.hidden-card {
+            display: none !important;
+        }
+
+        .sys-footer {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 16px;
+            padding-top: 14px;
+            border-top: 1px solid var(--glass-border);
+        }
+        .sys-tech-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .tech-pill {
+            font-size: 7.8pt;
+            padding: 3px 10px;
+            border-radius: 12px;
+            background: rgba(58, 123, 213, 0.12);
+            border: 1px solid rgba(58, 123, 213, 0.28);
+            color: var(--accent-light);
+            font-weight: 600;
+            direction: ltr;
+        }
+        .sys-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sys-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 8.3pt;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            border: 1px solid var(--glass-border);
+        }
+        .sys-btn-details {
+            background: rgba(212, 168, 67, 0.14);
+            border-color: rgba(212, 168, 67, 0.4);
+            color: var(--gold-light);
+        }
+        .sys-btn-details:hover {
+            background: var(--gold);
+            color: #0b1628;
+        }
+        .sys-btn-gh {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-light);
+        }
+        .sys-btn-gh:hover {
+            border-color: var(--accent-light);
+            color: var(--accent-light);
+        }
+        .sys-btn-private {
+            background: transparent;
+            color: var(--text-muted);
+            cursor: default;
+            font-weight: 600;
+        }
+
+        /* Case Study Modal */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(5, 10, 20, 0.78);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            padding: 20px;
+        }
+        .modal-overlay.open {
+            display: flex;
+        }
+        .modal-box {
+            background: var(--bg-mid, #0f1d33);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            max-width: 680px;
+            width: 100%;
+            max-height: 88vh;
+            overflow-y: auto;
+            padding: 28px 32px;
+            position: relative;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+            color: var(--text-body);
+        }
+        html.light-theme .modal-box {
+            background: #ffffff;
+        }
+        .modal-close {
+            position: absolute;
+            top: 18px;
+            left: 18px;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            border: 1px solid var(--glass-border);
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-light);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+        html[dir="ltr"] .modal-close {
+            left: auto;
+            right: 18px;
+        }
+        .modal-close:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+        }
+        .modal-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 18px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .modal-logo {
+            width: 58px;
+            height: 58px;
+            object-fit: contain;
+            background: #fff;
+            border-radius: 12px;
+            padding: 5px;
+        }
+        .modal-title {
+            font-size: 14pt;
+            font-weight: 800;
+            color: var(--text-light);
+        }
+        .modal-subtitle {
+            font-size: 9pt;
+            color: var(--text-muted);
+        }
+        .modal-section-title {
+            font-size: 9.5pt;
+            font-weight: 700;
+            color: var(--gold-light);
+            margin: 14px 0 6px;
+        }
+        .modal-list {
+            padding-inline-start: 20px;
+            line-height: 1.85;
+            font-size: 9.5pt;
+        }
+        .copy-toast {
+            position: fixed;
+            bottom: 28px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: var(--gold);
+            color: #0b1628;
+            padding: 10px 22px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 9pt;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s ease;
+            z-index: 3000;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+        .copy-toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+        .contact-card.clickable {
+            cursor: pointer;
+            text-decoration: none;
+        }
+
         /* ===== Responsive ===== */
         @media (max-width: 768px) {
+            .ai-workflow-strip { grid-template-columns: 1fr 1fr; }
             .nav { padding: 12px 20px; }
             .nav-links { display: none; }
             .hero { padding: 100px 20px 60px; }
@@ -1417,6 +1719,10 @@
             <li><a href="#skills">المهارات</a></li>
             <li><a href="#contact">التواصل</a></li>
         </ul>
+        <button id="lang-toggle" class="lang-toggle-btn" title="Switch Language">
+            <i class="fas fa-globe"></i>
+            <span id="lang-label">EN</span>
+        </button>
         <button id="theme-toggle" class="theme-toggle-btn" title="تبديل المظهر">
             <i class="fas fa-moon"></i>
         </button>
@@ -1431,9 +1737,13 @@
     
     <div class="hero-content">
         <img src="صورة شخصية 2026.jpg" alt="م. إدريس فتح الله الهرى" class="hero-photo">
-        <h1 class="hero-name">م. إدريس فتح الله الهرى</h1>
-        <p class="hero-title">مهندس قياسات إشعاعية</p>
-        <div class="hero-org">
+        <div class="hero-ai-badge">
+            <i class="fas fa-microchip"></i>
+            <span data-i18n="hero_badge">24+ عاماً في القياسات الإشعاعية • بناء 7 منظومات رقمية بالذكاء الاصطناعي</span>
+        </div>
+        <h1 class="hero-name" data-i18n="hero_name">م. إدريس فتح الله الهرى</h1>
+        <p class="hero-title" data-i18n="hero_title">مهندس قياسات إشعاعية ومصمم منظومات رقمية</p>
+        <div class="hero-org" data-i18n="hero_org">
             مركز القياسات الإشعاعية والتدريب<br>
             مختبر التحاليل والقياسات الإشعاعية - بنغازي
         </div>
@@ -1458,13 +1768,17 @@
         </div>
 
         <div class="hero-cta">
-            <a class='btn btn-primary' href='/edrees_cv_2026' target='_blank'>
+            <a href="#systems" class="btn btn-primary">
+                <i class="fas fa-rocket"></i>
+                <span data-i18n="cta_systems">استعراض المنظومات الرقمية</span>
+            </a>
+            <a class='btn btn-outline' href='/edrees_cv_2026' target='_blank'>
                 <i class="fas fa-file-pdf"></i>
-                عرض السيرة الذاتية
+                <span data-i18n="cta_cv">عرض السيرة الذاتية</span>
             </a>
             <a href="#contact" class="btn btn-outline">
                 <i class="fas fa-envelope"></i>
-                تواصل معي
+                <span data-i18n="cta_contact">تواصل معي</span>
             </a>
         </div>
     </div>
@@ -1726,13 +2040,45 @@
         <div class="section-line"></div>
     </div>
 
-    <p class="systems-intro-text reveal">
+    <p class="systems-intro-text reveal" data-i18n="systems_intro">
         في إطار تتبع التقنيات الحديثة والاستفادة من أدوات الذكاء الاصطناعي، قمت بتصميم وتنفيذ <strong>سبع منظومات رقمية متكاملة</strong> لحل مشاكل العمل في المركز، معتمداً على التحليل الاستراتيجي للتحديات المؤسسية وإيجاد الحلول التقنية المناسبة.
     </p>
 
+    <!-- AI-Native Workflow Strip -->
+    <div class="ai-workflow-strip reveal">
+        <div class="ai-step">
+            <div class="ai-step-num">1</div>
+            <div class="ai-step-title" data-i18n="wf1_t">تحليل التحدي الميداني</div>
+            <div class="ai-step-desc" data-i18n="wf1_d">حصر الثغرات الورقية والرقابية في المختبرات</div>
+        </div>
+        <div class="ai-step">
+            <div class="ai-step-num">2</div>
+            <div class="ai-step-title" data-i18n="wf2_t">التصميم المعماري</div>
+            <div class="ai-step-desc" data-i18n="wf2_d">بناء قواعد البيانات والواجهات والهوية البصرية</div>
+        </div>
+        <div class="ai-step">
+            <div class="ai-step-num">3</div>
+            <div class="ai-step-title" data-i18n="wf3_t">الهندسة بالذكاء الاصطناعي</div>
+            <div class="ai-step-desc" data-i18n="wf3_d">تطوير متسارع وعالي الجودة عبر أدوات AI</div>
+        </div>
+        <div class="ai-step">
+            <div class="ai-step-num">4</div>
+            <div class="ai-step-title" data-i18n="wf4_t">التحقق والنشر</div>
+            <div class="ai-step-desc" data-i18n="wf4_d">اختبارات آلية، تشفير رقمي، ونشر موثوق</div>
+        </div>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="sys-filters reveal">
+        <button class="sys-filter-btn active" data-filter="all" data-i18n="f_all">الكل (7)</button>
+        <button class="sys-filter-btn" data-filter="lims" data-i18n="f_lims">أنظمة المختبرات LIMS (3)</button>
+        <button class="sys-filter-btn" data-filter="sources" data-i18n="f_sources">المصادر والرقابة (2)</button>
+        <button class="sys-filter-btn" data-filter="dosimetry" data-i18n="f_dosimetry">الجرعات والمعايرة (2)</button>
+    </div>
+
     <div class="system-showcase">
         <!-- Itqan -->
-        <div class="sys-card reveal">
+        <div class="sys-card reveal" data-category="lims" data-system="itqan">
             <div class="sys-header">
                 <img src="logo/itqan_logo.png" alt="Itqan" class="sys-logo">
                 <div>
@@ -1749,10 +2095,22 @@
                 <li>تشفير رقمي عبر باركود CODE_128 ورمز QR للتحقق من صحة الشهادات</li>
                 <li>نظام بحث متقدم وأرشفة رقمية شاملة مع إدارة صلاحيات المستخدمين</li>
             </ul>
+            <div class="sys-footer">
+                <div class="sys-tech-pills">
+                    <span class="tech-pill">C#</span>
+                    <span class="tech-pill">WPF / .NET</span>
+                    <span class="tech-pill">PDF A4</span>
+                    <span class="tech-pill">QR &amp; CODE_128</span>
+                </div>
+                <div class="sys-actions">
+                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('itqan')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
+                    <a class="sys-btn sys-btn-gh" href="https://github.com/edrees-76/Itqan-Certificate-System-2026" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
         </div>
 
         <!-- Enjaz -->
-        <div class="sys-card reveal">
+        <div class="sys-card reveal" data-category="lims" data-system="enjaz">
             <div class="sys-header">
                 <img src="logo/enjaz_logo.ico" alt="Enjaz" class="sys-logo">
                 <div>
@@ -1769,10 +2127,22 @@
                 <li>نظام أمان متعدد الطبقات مع سجل تدقيق كامل وتشفير QR</li>
                 <li>إصدار شهادات بيئية واستهلاكية بتصميم رسمي مع باركود ورمز QR</li>
             </ul>
+            <div class="sys-footer">
+                <div class="sys-tech-pills">
+                    <span class="tech-pill">C#</span>
+                    <span class="tech-pill">WPF</span>
+                    <span class="tech-pill">SQLite</span>
+                    <span class="tech-pill">Audit Log</span>
+                </div>
+                <div class="sys-actions">
+                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('enjaz')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
+                    <span class="sys-btn sys-btn-private"><i class="fas fa-lock"></i> <span data-i18n="private_repo">مستودع خاص</span></span>
+                </div>
+            </div>
         </div>
 
         <!-- MASAR -->
-        <div class="sys-card reveal">
+        <div class="sys-card reveal" data-category="sources" data-system="masar">
             <div class="sys-header">
                 <img src="logo/masar_logo.png" alt="MASAR" class="sys-logo">
                 <div>
@@ -1789,10 +2159,22 @@
                 <li>نظام استعارة وإرجاع المصادر مع سلسلة موافقات إدارية</li>
                 <li>تنبيهات ذكية لمواعيد المعايرة والنشاط المنخفض مع لوحة تحكم شاملة</li>
             </ul>
+            <div class="sys-footer">
+                <div class="sys-tech-pills">
+                    <span class="tech-pill">C#</span>
+                    <span class="tech-pill">WPF</span>
+                    <span class="tech-pill">Decay Engine</span>
+                    <span class="tech-pill">SQLite</span>
+                </div>
+                <div class="sys-actions">
+                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('masar')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
+                    <a class="sys-btn sys-btn-gh" href="https://github.com/edrees-76/MASAR-System" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
         </div>
 
         <!-- MyDose -->
-        <div class="sys-card reveal">
+        <div class="sys-card reveal" data-category="dosimetry" data-system="mydose">
             <div class="sys-header">
                 <img src="logo/my dose_logo.png" alt="MyDose" class="sys-logo">
                 <div>
@@ -1809,10 +2191,22 @@
                 <li>إدارة قاعدة بيانات أجهزة القراءة ومتابعة تواريخ المعايرة</li>
                 <li>إصدار شهادات الجرعات الرسمية مع تحليل إحصائي بصري</li>
             </ul>
+            <div class="sys-footer">
+                <div class="sys-tech-pills">
+                    <span class="tech-pill">C#</span>
+                    <span class="tech-pill">WPF</span>
+                    <span class="tech-pill">OSL / TLD</span>
+                    <span class="tech-pill">ECC Calc</span>
+                </div>
+                <div class="sys-actions">
+                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('mydose')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
+                    <a class="sys-btn sys-btn-gh" href="https://github.com/edrees-76/My-Dose-System" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
         </div>
 
         <!-- Enjaz Web -->
-        <div class="sys-card reveal">
+        <div class="sys-card reveal" data-category="lims" data-system="enjazweb">
             <div class="sys-header">
                 <img src="logo/enjaz web_logo.png" alt="ENJAZ WEB" class="sys-logo">
                 <div>
@@ -1829,10 +2223,22 @@
                 <li>أمان مؤسسي متقدم: JWT + RBAC + Rate Limiting + سجل تدقيق شامل</li>
                 <li>لوحة تحكم تفاعلية مع تقارير وتصدير متعدد الصيغ</li>
             </ul>
+            <div class="sys-footer">
+                <div class="sys-tech-pills">
+                    <span class="tech-pill">TypeScript</span>
+                    <span class="tech-pill">WebSocket</span>
+                    <span class="tech-pill">JWT / RBAC</span>
+                    <span class="tech-pill">Cloud LIMS</span>
+                </div>
+                <div class="sys-actions">
+                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('enjazweb')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
+                    <span class="sys-btn sys-btn-private"><i class="fas fa-lock"></i> <span data-i18n="private_repo">مستودع خاص</span></span>
+                </div>
+            </div>
         </div>
 
         <!-- Sources -->
-        <div class="sys-card reveal">
+        <div class="sys-card reveal" data-category="sources" data-system="sources">
             <div class="sys-header">
                 <img src="logo/sources_logo.png" alt="Sources" class="sys-logo">
                 <div>
@@ -1849,10 +2255,22 @@
                 <li>نظام صلاحيات وأمان متكامل مع تنبيهات ذكية لمواعيد المعايرة وانخفاض النشاط</li>
                 <li>استخراج تقارير التفتيش والرقابة الإشعاعية ولوحة تحكم تفاعلية للإحصائيات</li>
             </ul>
+            <div class="sys-footer">
+                <div class="sys-tech-pills">
+                    <span class="tech-pill">C# / .NET 8</span>
+                    <span class="tech-pill">WPF</span>
+                    <span class="tech-pill">EF Core + SQLite</span>
+                    <span class="tech-pill">ORNL/ICRP</span>
+                </div>
+                <div class="sys-actions">
+                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('sources')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
+                    <span class="sys-btn sys-btn-private"><i class="fas fa-lock"></i> <span data-i18n="private_repo">مستودع خاص</span></span>
+                </div>
+            </div>
         </div>
 
         <!-- CAL-QR -->
-        <div class="sys-card reveal">
+        <div class="sys-card reveal" data-category="dosimetry" data-system="calqr">
             <div class="sys-header">
                 <img src="logo/cal_qr_logo.jpeg" alt="CAL-QR" class="sys-logo">
                 <div>
@@ -1869,6 +2287,18 @@
                 <li>إدارة متكاملة للأجهزة والجهات المالكة مع خط زمني تاريخي للمعايرات والمرفقات</li>
                 <li>لوحة تحكم وتنبيهات تلقائية لمواعيد انتهاء المعايرة مع تقارير ونسخ احتياطي</li>
             </ul>
+            <div class="sys-footer">
+                <div class="sys-tech-pills">
+                    <span class="tech-pill">C# / .NET 8</span>
+                    <span class="tech-pill">QuestPDF</span>
+                    <span class="tech-pill">QRCoder + HMAC</span>
+                    <span class="tech-pill">SQLite</span>
+                </div>
+                <div class="sys-actions">
+                    <button class="sys-btn sys-btn-details" onclick="openSystemModal('calqr')"><i class="fas fa-info-circle"></i> <span data-i18n="btn_details">عرض التفاصيل</span></button>
+                    <a class="sys-btn sys-btn-gh" href="https://github.com/edrees-76/cal-qr" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
         </div>
     </div>
 </section>
@@ -1902,10 +2332,16 @@
         </div>
 
         <div class="skills-card reveal">
-            <h3><i class="fas fa-laptop-code"></i> المهارات التقنية</h3>
+            <h3><i class="fas fa-laptop-code"></i> <span data-i18n="tech_skills_title">المهارات التقنية والبرمجية</span></h3>
             <div class="skill-tags">
-                <span class="skill-tag gold">أدوات الذكاء الاصطناعي</span>
-                <span class="skill-tag gold">Microsoft Office</span>
+                <span class="skill-tag gold">أدوات الذكاء الاصطناعي (AI Workflows)</span>
+                <span class="skill-tag gold">C# / .NET 8</span>
+                <span class="skill-tag gold">WPF Desktop Architecture</span>
+                <span class="skill-tag">SQLite &amp; EF Core</span>
+                <span class="skill-tag">TypeScript / Web (HTML/CSS/JS)</span>
+                <span class="skill-tag">PDF &amp; QR / HMAC Security</span>
+                <span class="skill-tag">Git &amp; GitHub</span>
+                <span class="skill-tag">Microsoft Office</span>
             </div>
 
             <h3 style="margin-top: 28px;"><i class="fas fa-language"></i> اللغات</h3>
@@ -1952,36 +2388,66 @@
     </div>
 
     <div class="contact-grid">
-        <div class="contact-card reveal">
+        <div class="contact-card reveal clickable" onclick="copyContact('+218-92-5126355')" title="نسخ الرقم">
             <i class="fas fa-phone"></i>
             <div>
-                <div class="info-label">الهاتف</div>
+                <div class="info-label" data-i18n="c_phone">الهاتف</div>
                 <div class="info-value">+218-92-5126355</div>
             </div>
         </div>
-        <div class="contact-card reveal">
+        <div class="contact-card reveal clickable" onclick="copyContact('+218-91-7730110')" title="نسخ الرقم">
             <i class="fas fa-phone"></i>
             <div>
-                <div class="info-label">الهاتف</div>
+                <div class="info-label" data-i18n="c_phone">الهاتف</div>
                 <div class="info-value">+218-91-7730110</div>
             </div>
         </div>
-        <div class="contact-card reveal">
+        <div class="contact-card reveal clickable" onclick="copyContact('edreeselhery@gmail.com')" title="نسخ البريد">
             <i class="fas fa-envelope"></i>
             <div>
-                <div class="info-label">البريد الإلكتروني</div>
+                <div class="info-label" data-i18n="c_email">البريد الإلكتروني</div>
                 <div class="info-value">edreeselhery@gmail.com</div>
             </div>
         </div>
+        <a class="contact-card reveal clickable" href="https://github.com/edrees-76" target="_blank" rel="noopener">
+            <i class="fab fa-github"></i>
+            <div>
+                <div class="info-label">GitHub</div>
+                <div class="info-value">github.com/edrees-76</div>
+            </div>
+        </a>
         <div class="contact-card reveal">
             <i class="fas fa-map-marker-alt"></i>
             <div>
-                <div class="info-label">الموقع</div>
+                <div class="info-label" data-i18n="c_loc">الموقع</div>
                 <div class="info-value">Benghazi - Libya</div>
             </div>
         </div>
     </div>
 </section>
+
+<!-- Case Study Modal -->
+<div class="modal-overlay" id="system-modal" onclick="if(event.target===this) closeSystemModal()">
+    <div class="modal-box">
+        <button class="modal-close" onclick="closeSystemModal()" aria-label="Close"><i class="fas fa-times"></i></button>
+        <div class="modal-header">
+            <img id="m-logo" src="" alt="" class="modal-logo">
+            <div>
+                <div id="m-title" class="modal-title"></div>
+                <div id="m-subtitle" class="modal-subtitle"></div>
+            </div>
+        </div>
+        <div class="modal-section-title" id="m-prob-label">المشكلة المستهدفة</div>
+        <p id="m-problem" style="font-size: 9.5pt; line-height: 1.7;"></p>
+        <div class="modal-section-title" id="m-feat-label">أبرز المميزات والقدرات</div>
+        <ul id="m-features" class="modal-list"></ul>
+        <div class="modal-section-title" id="m-tech-label">التقنيات المستخدمة</div>
+        <div id="m-tech" class="sys-tech-pills" style="margin-bottom: 16px;"></div>
+        <div id="m-gh-wrap"></div>
+    </div>
+</div>
+
+<div class="copy-toast" id="copy-toast">تم النسخ إلى الحافظة!</div>
 
 <!-- Footer -->
 <footer class="footer">
@@ -2094,6 +2560,238 @@
         p.style.width = p.style.height = (2 + Math.random() * 3) + 'px';
         particlesEl.appendChild(p);
     }
+
+    // ===== Systems Category Filter =====
+    document.querySelectorAll('.sys-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            document.querySelectorAll('.sys-filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            const filter = btn.dataset.filter;
+            document.querySelectorAll('.sys-card').forEach(card => {
+                if (filter === 'all' || card.dataset.category === filter) {
+                    card.classList.remove('hidden-card');
+                } else {
+                    card.classList.add('hidden-card');
+                }
+            });
+        });
+    });
+
+    // ===== Case Study Modal =====
+    const systemsData = {
+        itqan: {
+            logo: 'logo/itqan_logo.png',
+            titleAr: 'منظومة إتقان (Itqan)',
+            titleEn: 'Itqan Certificate System',
+            subAr: '2026 | تطبيق سطح المكتب (C# / WPF)',
+            subEn: '2026 | Desktop Application (C# / WPF)',
+            probAr: 'الحاجة إلى نظام متخصص لإصدار الشهادات الإشعاعية الرسمية بدقة عالية وتنسيق موحد يتضمن آليات تحقق رقمي ضد التزوير.',
+            probEn: 'Need for a specialized system to issue official radiological analysis certificates with standardized A4 layout and anti-forgery digital verification.',
+            featAr: ['إصدار وإدارة شهادات التحاليل الإشعاعية (بيئية واستهلاكية)', 'توليد شهادات PDF رسمية بمعايير A4 مع نظام توقيع ثلاثي', 'تشفير رقمي عبر باركود CODE_128 ورمز QR للتحقق الفوري', 'بحث متقدم وأرشفة رقمية شاملة مع إدارة صلاحيات المستخدمين'],
+            featEn: ['Issue and manage environmental & consumer radiological certificates', 'Official A4 PDF generation with 3-tier digital signature workflow', 'Anti-forgery verification via CODE_128 barcode and QR code', 'Advanced search, digital archiving, and role-based user access'],
+            tech: ['C#', 'WPF / .NET', 'PDF A4', 'QR & CODE_128'],
+            gh: 'https://github.com/edrees-76/Itqan-Certificate-System-2026'
+        },
+        enjaz: {
+            logo: 'logo/enjaz_logo.ico',
+            titleAr: 'منظومة إنجاز 2026 (Enjaz 2026)',
+            titleEn: 'Enjaz 2026 LIMS',
+            subAr: '2026 | تطبيق سطح المكتب (C# / WPF)',
+            subEn: '2026 | Desktop LIMS Application (C# / WPF)',
+            probAr: 'الاعتماد الكلي على العمليات الورقية في إدارة استلام العينات وتحليلها وإصدار الشهادات الإشعاعية.',
+            probEn: 'Replacing manual paper-based workflows for sample intake, lab analysis tracking, and certificate issuance.',
+            featAr: ['تحول رقمي كامل من استلام العينات إلى إصدار الشهادات', 'لوحة تحكم ذكية مع تقارير إحصائية ورسوم بيانية تفاعلية', 'نظام أمان متعدد الطبقات مع سجل تدقيق كامل وتشفير QR', 'إصدار شهادات بيئية واستهلاكية بتصميم رسمي معتمد'],
+            featEn: ['End-to-end digital workflow from sample intake to final certificate', 'Smart dashboard with statistical reports and interactive charts', 'Multi-layer security, full audit log, and QR encryption', 'Official environmental and consumer certificate templates'],
+            tech: ['C#', 'WPF', 'SQLite', 'Audit Log'],
+            gh: null
+        },
+        masar: {
+            logo: 'logo/masar_logo.png',
+            titleAr: 'منظومة مسار (MASAR)',
+            titleEn: 'MASAR Radioactive Sources System',
+            subAr: '2026 | تطبيق سطح المكتب (C# / WPF)',
+            subEn: '2026 | Desktop Application (C# / WPF)',
+            probAr: 'صعوبة تتبع المصادر المشعة ومواقعها وحالاتها يدوياً، مع غياب نظام تنبيهات للمعايرة.',
+            probEn: 'Difficulty manually tracking radioactive sources, locations, and calibration alerts.',
+            featAr: ['إدارة شاملة للمصادر المشعة والنظائر وتتبع مواقعها وحالاتها', 'حساب النشاط الإشعاعي الحالي تلقائياً بناءً على معادلات الاضمحلال', 'نظام استعارة وإرجاع المصادر مع سلسلة موافقات إدارية', 'تنبيهات ذكية لمواعيد المعايرة والنشاط المنخفض'],
+            featEn: ['Comprehensive tracking of radioactive sources, isotopes, and locations', 'Automatic real-time activity calculation using decay equations', 'Source loan & return workflow with administrative approvals', 'Smart alerts for calibration due dates and low activity'],
+            tech: ['C#', 'WPF', 'Decay Engine', 'SQLite'],
+            gh: 'https://github.com/edrees-76/MASAR-System'
+        },
+        mydose: {
+            logo: 'logo/my dose_logo.png',
+            titleAr: 'منظومة مايدوز (MyDose)',
+            titleEn: 'MyDose Radiation Dosimetry',
+            subAr: '2026 | تطبيق سطح المكتب (C# / WPF)',
+            subEn: '2026 | Desktop Application (C# / WPF)',
+            probAr: 'غياب نظام رقمي لإدارة قياسات الجرعات الإشعاعية للعاملين.',
+            probEn: 'Lack of a digital system to manage occupational radiation dosimetry records for workers.',
+            featAr: ['إدارة متخصصة لقياسات الجرعات الإشعاعية (Dosimetry)', 'التعامل مع أجهزة قراءة بطاقات OSL/TLD وحساب معاملات التصحيح (ECC)', 'إدارة قاعدة بيانات أجهزة القراءة ومتابعة تواريخ المعايرة', 'إصدار شهادات الجرعات الرسمية مع تحليل إحصائي بصري'],
+            featEn: ['Specialized occupational radiation dosimetry management', 'OSL/TLD reader integration and ECC calibration factor calculation', 'Reader equipment database and calibration schedule tracking', 'Official dose certificate generation with visual analytics'],
+            tech: ['C#', 'WPF', 'OSL / TLD', 'ECC Calc'],
+            gh: 'https://github.com/edrees-76/My-Dose-System'
+        },
+        enjazweb: {
+            logo: 'logo/enjaz web_logo.png',
+            titleAr: 'منظومة إنجاز ويب (ENJAZ WEB v1.0)',
+            titleEn: 'ENJAZ WEB v1.0 Cloud LIMS',
+            subAr: '2026 | تطبيق ويب سحابي (TypeScript)',
+            subEn: '2026 | Cloud Web Application (TypeScript)',
+            probAr: 'الحاجة إلى نسخة سحابية من منظومة إنجاز تتيح الوصول من أي مكان عبر المتصفح.',
+            probEn: 'Need for a browser-accessible cloud version of Enjaz enabling remote branch access and real-time tracking.',
+            featAr: ['نظام LIMS متكامل على الويب مع واجهة عربية كاملة (RTL)', 'إشعارات لحظية عبر WebSocket ونظام جدولة مهام خلفية', 'أمان مؤسسي متقدم: JWT + RBAC + Rate Limiting + سجل تدقيق', 'لوحة تحكم تفاعلية مع تقارير وتصدير متعدد الصيغ'],
+            featEn: ['Full-featured web LIMS with native RTL Arabic interface', 'Real-time WebSocket notifications and background job scheduling', 'Enterprise security: JWT, RBAC, Rate Limiting, and audit trail', 'Interactive analytics dashboard with multi-format export'],
+            tech: ['TypeScript', 'WebSocket', 'JWT / RBAC', 'Cloud LIMS'],
+            gh: null
+        },
+        sources: {
+            logo: 'logo/sources_logo.png',
+            titleAr: 'منظومة مصادر (Sources)',
+            titleEn: 'Sources Regulatory Inventory System',
+            subAr: '2026 | تطبيق سطح المكتب (.NET 8 / WPF)',
+            subEn: '2026 | Desktop Application (.NET 8 / WPF)',
+            probAr: 'الحاجة إلى نظام متقدم لحصر وتتبع المصادر والنظائر المشعة (جاما والنيوترونات) وضمان الامتثال الرقابي ومعايير السلامة الإشعاعية.',
+            probEn: 'Need for an advanced regulatory system to inventory and track gamma & neutron sources with strict radiological safety compliance.',
+            featAr: ['إدارة شاملة للمصادر والنظائر المشعة وتتبع مواقعها وسجل حيازتها', 'الحساب التلقائي للنشاط الإشعاعي ومعدلات الجرعة (ORNL/ICRP)', 'نظام صلاحيات وأمان متكامل مع تنبيهات ذكية للمعايرة', 'استخراج تقارير التفتيش والرقابة الإشعاعية ولوحة تحكم تفاعلية'],
+            featEn: ['Complete inventory & custody tracking for gamma and neutron sources', 'Automated activity decay and dose-rate calculations (ORNL/ICRP)', 'Role-based authorization with smart calibration & activity alerts', 'Regulatory inspection reports and interactive statistics dashboard'],
+            tech: ['C# / .NET 8', 'WPF', 'EF Core + SQLite', 'ORNL/ICRP'],
+            gh: null
+        },
+        calqr: {
+            logo: 'logo/cal_qr_logo.jpeg',
+            titleAr: 'منظومة CAL-QR (CAL-QR)',
+            titleEn: 'CAL-QR Calibration & Verification',
+            subAr: '2026 | تطبيق سطح المكتب (.NET 8 / WPF)',
+            subEn: '2026 | Desktop Application (.NET 8 / WPF)',
+            probAr: 'الحاجة إلى منظومة متخصصة لإصدار شهادات معايرة الأجهزة الإشعاعية لمختبر المعايرة الثانوي (SSDL) مع توثيق رقمي يمنع التزوير.',
+            probEn: 'Need for a dedicated SSDL calibration certificate system with cryptographic QR/HMAC verification to prevent forgery.',
+            featAr: ['إصدار شهادات المعايرة الرسمية بصيغة PDF وفق قوالب معتمدة', 'تشفير وتوثيق رقمي عبر رمز QR وتوقيع HMAC للتحقق الفوري', 'إدارة الأجهزة والجهات المالكة مع خط زمني تاريخي للمعايرات', 'لوحة تحكم وتنبيهات تلقائية لمواعيد انتهاء المعايرة ونسخ احتياطي'],
+            featEn: ['Official SSDL calibration PDF certificates using QuestPDF templates', 'Embedded QR code and HMAC digital signature verification', 'Device & owner management with visual calibration history timeline', 'Dashboard, expiry alerts, reporting, and automated backups'],
+            tech: ['C# / .NET 8', 'QuestPDF', 'QRCoder + HMAC', 'SQLite'],
+            gh: 'https://github.com/edrees-76/cal-qr'
+        }
+    };
+
+    function openSystemModal(key) {
+        const d = systemsData[key];
+        if (!d) return;
+        const isEn = document.documentElement.lang === 'en';
+        document.getElementById('m-logo').src = d.logo;
+        document.getElementById('m-title').textContent = isEn ? d.titleEn : d.titleAr;
+        document.getElementById('m-subtitle').textContent = isEn ? d.subEn : d.subAr;
+        document.getElementById('m-prob-label').textContent = isEn ? 'Target Problem' : 'المشكلة المستهدفة';
+        document.getElementById('m-feat-label').textContent = isEn ? 'Key Capabilities' : 'أبرز المميزات والقدرات';
+        document.getElementById('m-tech-label').textContent = isEn ? 'Technology Stack' : 'التقنيات المستخدمة';
+        document.getElementById('m-problem').textContent = isEn ? d.probEn : d.probAr;
+        document.getElementById('m-features').innerHTML = (isEn ? d.featEn : d.featAr).map(f => `<li>${f}</li>`).join('');
+        document.getElementById('m-tech').innerHTML = d.tech.map(t => `<span class="tech-pill">${t}</span>`).join('');
+        document.getElementById('m-gh-wrap').innerHTML = d.gh
+            ? `<a class="btn btn-primary" href="${d.gh}" target="_blank" rel="noopener"><i class="fab fa-github"></i> ${isEn ? 'View Repository on GitHub' : 'عرض المستودع على GitHub'}</a>`
+            : `<span class="sys-btn sys-btn-private"><i class="fas fa-lock"></i> ${isEn ? 'Private Institutional Repository' : 'مستودع مؤسسي خاص'}</span>`;
+        document.getElementById('system-modal').classList.add('open');
+    }
+
+    function closeSystemModal() {
+        document.getElementById('system-modal').classList.remove('open');
+    }
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeSystemModal();
+    });
+
+    // ===== Click-to-Copy Contact =====
+    function copyContact(text) {
+        if (!navigator.clipboard) return;
+        navigator.clipboard.writeText(text).then(() => {
+            const toast = document.getElementById('copy-toast');
+            toast.textContent = document.documentElement.lang === 'en' ? `Copied: ${text}` : `تم النسخ: ${text}`;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 2200);
+        });
+    }
+
+    // ===== Bilingual AR / EN Switcher =====
+    const i18nStrings = {
+        ar: {
+            hero_badge: '24+ عاماً في القياسات الإشعاعية • بناء 7 منظومات رقمية بالذكاء الاصطناعي',
+            hero_name: 'م. إدريس فتح الله الهرى',
+            hero_title: 'مهندس قياسات إشعاعية ومصمم منظومات رقمية',
+            hero_org: 'مركز القياسات الإشعاعية والتدريب<br>مختبر التحاليل والقياسات الإشعاعية - بنغازي',
+            cta_systems: 'استعراض المنظومات الرقمية',
+            cta_cv: 'عرض السيرة الذاتية',
+            cta_contact: 'تواصل معي',
+            systems_intro: 'في إطار تتبع التقنيات الحديثة والاستفادة من أدوات الذكاء الاصطناعي، قمت بتصميم وتنفيذ <strong>سبع منظومات رقمية متكاملة</strong> لحل مشاكل العمل في المركز، معتمداً على التحليل الاستراتيجي للتحديات المؤسسية وإيجاد الحلول التقنية المناسبة.',
+            wf1_t: 'تحليل التحدي الميداني',
+            wf1_d: 'حصر الثغرات الورقية والرقابية في المختبرات',
+            wf2_t: 'التصميم المعماري',
+            wf2_d: 'بناء قواعد البيانات والواجهات والهوية البصرية',
+            wf3_t: 'الهندسة بالذكاء الاصطناعي',
+            wf3_d: 'تطوير متسارع وعالي الجودة عبر أدوات AI',
+            wf4_t: 'التحقق والنشر',
+            wf4_d: 'اختبارات آلية، تشفير رقمي، ونشر موثوق',
+            f_all: 'الكل (7)',
+            f_lims: 'أنظمة المختبرات LIMS (3)',
+            f_sources: 'المصادر والرقابة (2)',
+            f_dosimetry: 'الجرعات والمعايرة (2)',
+            btn_details: 'عرض التفاصيل',
+            private_repo: 'مستودع خاص',
+            tech_skills_title: 'المهارات التقنية والبرمجية',
+            c_phone: 'الهاتف',
+            c_email: 'البريد الإلكتروني',
+            c_loc: 'الموقع'
+        },
+        en: {
+            hero_badge: '24+ Years in Radiation Measurements • 7 AI-Powered Digital Systems',
+            hero_name: 'Eng. Edrees F. Elhery',
+            hero_title: 'Radiation Measurements Engineer & Digital Systems Architect',
+            hero_org: 'Radiation Measurements & Training Center<br>Radiological Analysis & Measurements Lab - Benghazi',
+            cta_systems: 'Explore Digital Systems',
+            cta_cv: 'View Full CV (PDF)',
+            cta_contact: 'Contact Me',
+            systems_intro: 'Leveraging modern software engineering and AI-native workflows, I designed and built <strong>seven integrated digital systems</strong> to solve real-world operational, regulatory, and laboratory challenges.',
+            wf1_t: 'Field Challenge Analysis',
+            wf1_d: 'Identifying paper & regulatory bottlenecks in labs',
+            wf2_t: 'System Architecture',
+            wf2_d: 'Designing databases, clean UI, and brand identity',
+            wf3_t: 'AI-Native Engineering',
+            wf3_d: 'Rapid, high-precision development using AI tools',
+            wf4_t: 'Verification & Release',
+            wf4_d: 'Automated testing, HMAC/QR security, & deployment',
+            f_all: 'All (7)',
+            f_lims: 'Lab Systems LIMS (3)',
+            f_sources: 'Sources & Regulatory (2)',
+            f_dosimetry: 'Dosimetry & Calibration (2)',
+            btn_details: 'Case Study',
+            private_repo: 'Private Repo',
+            tech_skills_title: 'Technical & Engineering Skills',
+            c_phone: 'Phone',
+            c_email: 'Email',
+            c_loc: 'Location'
+        }
+    };
+
+    const langToggleBtn = document.getElementById('lang-toggle');
+    const langLabel = document.getElementById('lang-label');
+
+    function applyLanguage(lang) {
+        const dict = i18nStrings[lang] || i18nStrings.ar;
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'en' ? 'ltr' : 'rtl';
+        langLabel.textContent = lang === 'en' ? 'عربي' : 'EN';
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const k = el.getAttribute('data-i18n');
+            if (dict[k] !== undefined) el.innerHTML = dict[k];
+        });
+        localStorage.setItem('site_lang', lang);
+    }
+
+    langToggleBtn.addEventListener('click', () => {
+        const next = document.documentElement.lang === 'en' ? 'ar' : 'en';
+        applyLanguage(next);
+    });
+
+    const savedLang = localStorage.getItem('site_lang');
+    if (savedLang === 'en') applyLanguage('en');
 </script>
 
 </body>
