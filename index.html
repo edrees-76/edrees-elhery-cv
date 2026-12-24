@@ -273,7 +273,7 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
 .win-shot { grid-area: shot; margin: 0; }
 .win-shot button { display: block; width: 100%; padding: 0; border: 1px solid var(--line); background: var(--line); cursor: zoom-in; }
 .win-shot button:hover { border-color: var(--accent); }
-.win-shot img { display: block; width: 100%; height: clamp(110px, 100dvh - 535px, 250px); object-fit: cover; object-position: top; }
+.win-shot img { display: block; width: 100%; height: clamp(110px, 100dvh - 475px, 250px); object-fit: cover; object-position: top; }
 .win-shot figcaption { margin-top: 6px; font-size: 16px; line-height: 1.6; }
 .win-shot small { font-size: 15px; color: var(--sub); }
 .win-shot small::before { content: '· '; }
@@ -283,12 +283,10 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
 .shot-view { overflow: auto; max-height: calc(100dvh - 110px); }
 .shot-view img { display: block; width: auto; max-width: 100%; height: auto; max-height: calc(100dvh - 110px); margin: 0 auto; }
 .win-body h3 { margin-bottom: 4px; font-size: 17px; font-weight: 600; color: var(--accent); }
-#win-platform { display: inline-block; }
 .win-problem { font-size: 17px; line-height: 1.75; }
 .win-body li { padding: 9px 0; border-top: 1px solid var(--line); line-height: 1.6; }
-.win-tech { color: var(--sub); }
-.win-actions:has(> [hidden]) { display: none; }
-.win-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.win-more:has([hidden]) { display: none; }
+.win-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .win-actions .btn { min-height: 48px; padding: 0 22px; font-size: 16px; }
 [hidden] { display: none !important; }
 .detector-body { display: grid; grid-template-columns: minmax(0, 1fr) 320px; }
@@ -377,7 +375,6 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
     .win-body h3 { margin-bottom: 2px; font-size: 16px; }
     .win-problem { font-size: 16px; line-height: 1.65; }
     .win-body li { padding: 6px 0; line-height: 1.55; }
-    .win-actions { margin-top: 12px; }
     .win-actions .btn { flex: 1 1 auto; min-height: 44px; padding: 0 14px; }
     .detector-body { display: block; }
     .detector-stage { height: max(260px, calc(100dvh - 366px)); }
@@ -753,7 +750,7 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
 <dialog id="system-window" aria-labelledby="win-name">
     <div class="win-head">
         <img class="icon" id="win-icon" alt="" width="88" height="88">
-        <div><h2 id="win-name"></h2><p><span id="win-kind"></span> <bdi dir="ltr" id="win-platform"></bdi></p></div>
+        <div><h2 id="win-name"></h2><p id="win-kind"></p></div>
         <button type="button" class="win-close" data-close aria-label="إغلاق النافذة" data-i18n-aria-label="close"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18"><path d="M3 3L15 15M15 3L3 15" stroke="currentColor" stroke-width="2"/></svg></button>
     </div>
     <div class="win-body">
@@ -770,8 +767,6 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
             <ul id="win-features"></ul>
         </div>
         <div class="win-more">
-            <h3 data-i18n="win_tech">التقنيات</h3>
-            <p class="win-tech"><bdi dir="ltr" id="win-tech"></bdi></p>
             <div class="win-actions">
                 <a class="btn" id="win-site" target="_blank" rel="noopener" hidden data-i18n="win_site">زيارة الموقع</a>
             </div>
@@ -1003,7 +998,6 @@ const EN = {
     "close": "Close window",
     "win_problem": "The problem",
     "win_features": "What it offers",
-    "win_tech": "Technologies",
     "shot_note": "Real screen, demo data",
     "shot_open": "Enlarge the picture",
     "shot_close": "Close picture",
@@ -1071,7 +1065,6 @@ const CAREER = [
             "org": "مؤسسة الطاقة الذرية، بنغازي",
             "years": "2023 – 2025",
             "events": [
-                [2023, "دورة Orphan Source Basic، عمان"],
                 [2024, "رئاسة اللجنة الفرعية لمراقبة وقياسات الإشعاع، بالقرار \u2066121-2024\u2069"],
                 [2024, "دورة Orphan Source Advanced، قبرص"],
                 [2024, "دورة Engagement and Transport Assessment، قبرص"]
@@ -1082,7 +1075,6 @@ const CAREER = [
             "org": "Atomic Energy Establishment, Benghazi",
             "years": "2023 – 2025",
             "events": [
-                [2023, "Orphan Source Basic course, Amman"],
                 [2024, "Chair of the Subcommittee on Radiation Monitoring and Measurements, Decree 121-2024"],
                 [2024, "Orphan Source Advanced course, Cyprus"],
                 [2024, "Engagement and Transport Assessment course, Cyprus"]
@@ -1135,14 +1127,7 @@ const SYSTEMS = {
                 "Anti-forgery verification via CODE_128 barcode and QR code",
                 "Advanced search, digital archiving, and role-based user access"
             ]
-        },
-        "platform": "C# / WPF",
-        "tech": [
-            "C#",
-            "WPF / .NET",
-            "PDF A4",
-            "QR & CODE_128"
-        ]
+        }
     },
     "enjaz": {
         "icon": "assets/icons/enjaz.webp",
@@ -1168,14 +1153,7 @@ const SYSTEMS = {
                 "Multi-layer security, full audit log, and QR encryption",
                 "Official environmental and consumer certificate templates"
             ]
-        },
-        "platform": "C# / WPF",
-        "tech": [
-            "C#",
-            "WPF",
-            "SQLite",
-            "Audit Log"
-        ]
+        }
     },
     "masar": {
         "icon": "assets/icons/masar-dark.webp",
@@ -1201,14 +1179,7 @@ const SYSTEMS = {
                 "Source loan & return workflow with administrative approvals",
                 "Smart alerts for calibration due dates and low activity"
             ]
-        },
-        "platform": "C# / WPF",
-        "tech": [
-            "C#",
-            "WPF",
-            "Decay Engine",
-            "SQLite"
-        ]
+        }
     },
     "mydose": {
         "icon": "assets/icons/mydose-dark.webp",
@@ -1234,14 +1205,7 @@ const SYSTEMS = {
                 "Reader equipment database and calibration schedule tracking",
                 "Official dose certificate generation with visual analytics"
             ]
-        },
-        "platform": "C# / WPF",
-        "tech": [
-            "C#",
-            "WPF",
-            "OSL / TLD",
-            "ECC Calc"
-        ]
+        }
     },
     "enjazweb": {
         "icon": "assets/icons/enjazweb.webp",
@@ -1252,8 +1216,8 @@ const SYSTEMS = {
             "problem": "الحاجة إلى نسخة سحابية من منظومة إنجاز تتيح الوصول من أي مكان عبر المتصفح.",
             "features": [
                 "نظام LIMS متكامل على الويب مع واجهة عربية كاملة (RTL)",
-                "إشعارات لحظية عبر WebSocket ونظام جدولة مهام خلفية",
-                "أمان مؤسسي متقدم: JWT + RBAC + Rate Limiting + سجل تدقيق",
+                "إشعارات لحظية ومهام مجدولة تعمل تلقائيًا",
+                "دخول آمن وصلاحيات لكل مستخدم وسجل تدقيق",
                 "لوحة تحكم تفاعلية مع تقارير وتصدير متعدد الصيغ"
             ]
         },
@@ -1263,18 +1227,11 @@ const SYSTEMS = {
             "problem": "A cloud version of Enjaz was needed that could be reached from anywhere through the browser.",
             "features": [
                 "Full-featured web LIMS with native RTL Arabic interface",
-                "Real-time WebSocket notifications and background job scheduling",
-                "Enterprise security: JWT, RBAC, Rate Limiting, and audit trail",
+                "Live notifications and scheduled tasks that run automatically",
+                "Secure sign-in, permissions for each user, and an audit log",
                 "Interactive analytics dashboard with multi-format export"
             ]
-        },
-        "platform": "TypeScript",
-        "tech": [
-            "TypeScript",
-            "WebSocket",
-            "JWT / RBAC",
-            "Cloud LIMS"
-        ]
+        }
     },
     "sources": {
         "icon": "assets/icons/sources.webp",
@@ -1300,14 +1257,7 @@ const SYSTEMS = {
                 "Role-based authorization with smart calibration & activity alerts",
                 "Regulatory inspection reports and interactive statistics dashboard"
             ]
-        },
-        "platform": ".NET 8 / WPF",
-        "tech": [
-            "C# / .NET 8",
-            "WPF",
-            "EF Core + SQLite",
-            "ORNL/ICRP"
-        ]
+        }
     },
     "calqr": {
         "icon": "assets/icons/calqr-dark.webp",
@@ -1328,19 +1278,12 @@ const SYSTEMS = {
             "kind": "Desktop application",
             "problem": "A dedicated system was needed to issue calibration certificates for a secondary standards dosimetry laboratory (SSDL), with digital verification that prevents forgery.",
             "features": [
-                "Official SSDL calibration PDF certificates using QuestPDF templates",
+                "Official SSDL calibration PDF certificates using approved templates",
                 "Embedded QR code and HMAC digital signature verification",
                 "Device & owner management with visual calibration history timeline",
                 "Dashboard, expiry alerts, reporting, and automated backups"
             ]
-        },
-        "platform": ".NET 8 / WPF",
-        "tech": [
-            "C# / .NET 8",
-            "QuestPDF",
-            "QRCoder + HMAC",
-            "SQLite"
-        ]
+        }
     },
     "sourcecourse": {
         "icon": "assets/icons/course-dark.svg",
@@ -1367,12 +1310,6 @@ const SYSTEMS = {
                 "Final quiz drawn from a 50-question bank; works offline after the first visit"
             ]
         },
-        "platform": "",
-        "tech": [
-            "HTML / CSS / JavaScript",
-            "Three.js",
-            "PWA"
-        ],
         "site": "https://edrees-76.github.io/radioactive-source-search-course/"
     }
 };
@@ -1429,10 +1366,8 @@ function fillSystem(key) {
     $('win-icon').src = s.icon;
     $('win-name').textContent = t.name;
     $('win-kind').textContent = t.kind;
-    $('win-platform').textContent = s.platform;
     $('win-problem').textContent = t.problem;
     $('win-features').replaceChildren(...t.features.map((f) => Object.assign(document.createElement('li'), { textContent: f })));
-    $('win-tech').textContent = s.tech.join(' · ');
     $('win-site').hidden = !s.site;
     if (s.site) $('win-site').href = s.site;
     // The screen of the system: its file is loaded only when the window opens
