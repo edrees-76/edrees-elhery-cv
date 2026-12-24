@@ -194,7 +194,7 @@ main:focus { outline: none; }
 .training-intro { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 56px; margin-bottom: 56px; }
 .training-intro p { flex: 1 1 520px; max-width: 720px; }
 .training h3 { margin-bottom: 8px; font-family: var(--display); font-size: 24px; font-weight: 600; line-height: 1.5; }
-.detector-intro { display: flex; align-items: center; gap: 24px 48px; margin-bottom: 56px; padding: 8px 0; border-block: 1px solid var(--line); }
+.detector-intro { display: flex; align-items: center; gap: 24px 48px; padding: 8px 0; border-block: 1px solid var(--line); }
 .detector-intro img { flex: none; width: 210px; height: auto; }
 .detector-intro p { max-width: 620px; margin-bottom: 20px; font-size: 18px; line-height: 1.8; color: var(--sub); }
 .courses { width: 100%; border-collapse: collapse; line-height: 1.6; }
@@ -218,6 +218,28 @@ main:focus { outline: none; }
 .skills section { flex: 1 1 260px; min-width: 0; }
 .skills h3 { margin-bottom: 10px; font-family: var(--display); font-size: 20px; font-weight: 600; }
 .skills li { padding: 8px 0; border-top: 1px solid var(--line); color: var(--sub); }
+
+/* ===== Two detectors, one sample ===== */
+.compare { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: 24px 48px; margin-bottom: 56px; padding: 32px 0; border-bottom: 1px solid var(--line); }
+.compare p { font-size: 18px; line-height: 1.8; color: var(--sub); }
+.compare-pick { display: flex; width: fit-content; margin: 18px 0 14px; border: 1px solid var(--ink); }
+[dir="rtl"] .compare-pick { margin-inline-start: auto; }
+.compare-pick button { min-width: 120px; min-height: 48px; padding: 0 18px; border: 0; background: transparent; color: var(--ink); font-weight: 600; }
+.compare-pick button[aria-pressed="true"] { background: var(--ember); color: #24272B; }
+.compare-text { display: grid; }
+.compare-text > p { grid-area: 1 / 1; transition: opacity .3s; }
+.compare-text > .off { visibility: hidden; opacity: 0; }
+.compare-text bdi { white-space: nowrap; }
+.compare-text b { display: block; margin-top: 8px; font-weight: 600; color: var(--ink); }
+.compare figure { margin: 0; }
+.compare svg { display: block; width: 100%; height: 280px; direction: ltr; overflow: visible; }
+.compare svg text { font: 600 15px var(--body); fill: var(--ink); text-anchor: middle; }
+.compare svg .kev { font-size: 14px; font-weight: 400; fill: var(--sub); }
+.compare svg .broad { fill: var(--sub); fill-opacity: .2; stroke: var(--sub); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.compare svg .seen { fill: var(--ember); stroke: var(--ember); stroke-width: 1.2; stroke-linejoin: round; }
+.compare svg .guide { fill: none; stroke: var(--sub); stroke-width: 1; opacity: .55; }
+.compare svg .axis { fill: none; stroke: var(--sub); stroke-width: 1.5; }
+.compare figcaption { margin-top: 10px; font-size: 15px; line-height: 1.6; color: var(--sub); }
 
 /* ===== Contact ===== */
 .contact { padding-bottom: 40px; }
@@ -331,6 +353,14 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
     .reading small { width: 100%; margin-inline-start: 0; }
 }
 @media (max-width: 860px) {
+    .compare { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-bottom: 32px; padding: 20px 0; }
+    .compare > div { display: contents; }              /* the drawing comes right under its buttons */
+    .compare h3, .compare p { margin: 0; }
+    .compare p { font-size: 16px; line-height: 1.7; }
+    .compare-pick { width: 100%; margin: 0; }
+    .compare-text { order: 1; }
+    .compare-pick button { flex: 1; min-width: 0; }
+    .compare svg { height: 220px; }
     .periods { display: grid; grid-template-columns: 1fr 1fr; }
     .period { padding: 12px 14px; font-size: 17px; }
     .period span { font-size: 15px; }
@@ -403,7 +433,7 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
     .courses:not(.all) tbody tr:nth-child(n+4) { display: none; }
     .courses-more { display: inline-flex; margin-top: 12px; }
     .training-intro { margin-bottom: 28px; }
-    .detector-intro { gap: 14px; margin-bottom: 32px; padding: 12px 0; }
+    .detector-intro { gap: 14px; padding: 12px 0; }
     .detector-intro img { width: 104px; }
     .detector-intro h3 { font-size: 20px; }
     .detector-intro p { margin-bottom: 12px; font-size: 16px; line-height: 1.65; }
@@ -612,6 +642,23 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
                 <p data-i18n="det_intro">كاشف الجرمانيوم عالي النقاوة هو الجهاز الذي تُقاس به أطياف أشعة غاما. أدره بيدك، ثم اكشف داخله لترى البلورة وطريقة تبريدها.</p>
                 <button type="button" class="btn btn-line" id="detector-btn" aria-haspopup="dialog" data-i18n="det_open">افتح الكاشف المجسّم</button>
             </div>
+        </div>
+        <div class="compare" id="compare">
+            <div>
+                <h3 data-i18n="cmp_title">ماذا يرى كل كاشف؟</h3>
+                <p data-i18n="cmp_intro">العينة نفسها في كاشفين. اضغط اسم الكاشف لترى الفرق حول خط السيزيوم-137.</p>
+                <div class="compare-pick" dir="ltr" role="group" aria-label="اختيار الكاشف" data-i18n-aria-label="cmp_pick">
+                    <button type="button" data-sees="nai" aria-pressed="true">NaI(Tl)</button><button type="button" data-sees="hpge" aria-pressed="false">HPGe</button>
+                </div>
+                <div class="compare-text">
+                    <p data-seen="nai"><span data-i18n="cmp_nai">تندمج الخطوط المتقاربة في كتلة عريضة، فيظهر السيزيوم-137 كتفًا على جانبها ويصعب إثباته وحده. ومع ذلك يناسب هذا الكاشف المسح السريع، لأنه عالي الكفاءة ولا يحتاج إلى تبريد.</span> <b><span data-i18n="cmp_width">عرض القمة (FWHM) عند 661.7:</span> <bdi dir="ltr">≈ 49 keV</bdi></b></p>
+                    <p data-seen="hpge" class="off"><span data-i18n="cmp_hpge">ينفصل كل خط عن جاره، فيُعرف السيزيوم-137 بوضوح بين خطوط النظائر الطبيعية. لذلك يُعتمد على هذا الكاشف في تحليل العينات.</span> <b><span data-i18n="cmp_width">عرض القمة (FWHM) عند 661.7:</span> <bdi dir="ltr">≈ 1.4 keV</bdi></b></p>
+                </div>
+            </div>
+            <figure>
+                <svg role="img" aria-label="أربعة خطوط لأشعة غاما بين 555 و755 keV: مندمجة في كاشف NaI(Tl)، ومنفصلة في كاشف HPGe" data-i18n-aria-label="cmp_alt"></svg>
+                <figcaption data-i18n="cmp_note">رسم توضيحي محسوب لأربعة خطوط في عينة بيئية، وليس قياسًا. عرض القمم بمقياسه الحقيقي، ولكل كاشف مقياس رأسي خاص به.</figcaption>
+            </figure>
         </div>
         <h3 data-i18n="courses_title">دورات ومشاركات تلقّيتها</h3>
         <table class="courses">
@@ -899,6 +946,14 @@ const EN = {
     "det_title": "Inside an HPGe detector",
     "det_intro": "A high-purity germanium detector is the instrument that measures gamma-ray spectra. Turn it by hand, then open it up to see the crystal and how it is cooled.",
     "det_open": "Open the 3D detector",
+    "cmp_title": "What does each detector see?",
+    "cmp_intro": "One sample, two detectors. Press a detector to see the difference around the caesium-137 line.",
+    "cmp_pick": "Choose the detector",
+    "cmp_nai": "Neighbouring lines merge into one broad hump. Caesium-137 is only a shoulder on its side, hard to prove on its own. Still, this detector suits quick surveys: it is efficient and needs no cooling.",
+    "cmp_hpge": "Each line stands apart from its neighbour, so caesium-137 is clearly identified among the natural radionuclides. That is why samples are analysed with this detector.",
+    "cmp_width": "Peak width (FWHM) at 661.7:",
+    "cmp_alt": "Four gamma-ray lines between 555 and 755 keV: merged in an NaI(Tl) detector, separate in an HPGe detector",
+    "cmp_note": "A calculated illustration of four lines in an environmental sample, not a measurement. Peak widths are to scale; each detector has its own vertical scale.",
     "det_name": "High-purity germanium (HPGe) detector",
     "det_label": "3D model of a vertical HPGe detector above its nitrogen dewar. Use the arrow keys to turn it.",
     "det_inside": "Show the inside",
@@ -1584,6 +1639,82 @@ if (matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').mat
 
 // iPhones apply the pressed style only when the page listens for touches
 addEventListener('touchstart', () => {}, { passive: true });
+
+// ===== Two detectors, one sample =====
+// Widths are true to scale: 49 keV (7.4 %) for NaI(Tl) and 1.4 keV (0.2 %) for HPGe at 661.7 keV, growing with the
+// square root of the energy. The areas follow the emission of each line in a soil-like sample.
+{
+    const LINES = [['Tl-208', 583.2, 9.2], ['Bi-214', 609.3, 13.6], ['Cs-137', 661.7, 8.5], ['Bi-212', 727.3, 2]];
+    const WIDTH = { nai: 49, hpge: 1.4 }, FROM = 555, TO = 755, TOP = 58, FOOT = 14;
+    const svg = document.querySelector('#compare svg'), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let sees = 'nai', keV = WIDTH.nai, frame = 0, waiting = 0, touched = false;
+
+    const curve = (fwhm) => {                              // the outline, 1 at its highest point
+        const lines = (e) => LINES.reduce((sum, [, at, area]) => {
+            const w = fwhm * Math.sqrt(at / 661.7);
+            return sum + area / w * Math.exp(-4 * Math.LN2 * ((e - at) / w) ** 2);
+        }, 0);
+        const energies = [];
+        for (let e = FROM; e <= TO; e += .25) energies.push(e);
+        LINES.forEach((l) => energies.push(l[1]));
+        energies.sort((a, b) => a - b);
+        const high = Math.max(...energies.map(lines));
+        const share = Math.log(fwhm / WIDTH.hpge) / Math.log(WIDTH.nai / WIDTH.hpge);   // 0 HPGe, 1 NaI(Tl)
+        const flat = (e) => (.03 + .17 * share) * (1 - .4 * (e - FROM) / (TO - FROM));  // the continuum under the peaks
+        return { energies, height: (e) => flat(e) + (1 - flat(e)) * lines(e) / high };
+    };
+    const node = (name, attributes, text) => {
+        const n = document.createElementNS('http://www.w3.org/2000/svg', name);
+        Object.entries(attributes).forEach(([k, v]) => n.setAttribute(k, v));
+        if (text) n.textContent = text;
+        return n;
+    };
+    const guide = node('path', { class: 'guide' }), broad = node('path', { class: 'broad' }), seen = node('path', { class: 'seen' }), axis = node('path', { class: 'axis' });
+    const names = LINES.map(([name, at]) => {
+        const g = node('g', {});
+        g.append(node('text', { y: 14 }, name), node('text', { y: 32, class: 'kev' }, at));
+        return g;
+    });
+    svg.append(guide, broad, seen, axis, ...names);
+
+    const draw = () => {
+        const wide = svg.clientWidth, base = svg.clientHeight - FOOT;
+        if (!wide) return;
+        const x = (e) => (e - FROM) / (TO - FROM) * wide, y = (v) => base - v * (base - TOP);
+        const outline = (c) => 'M0 ' + base + c.energies.map((e) => 'L' + x(e).toFixed(1) + ' ' + y(c.height(e)).toFixed(1)).join('') + 'L' + wide + ' ' + base + 'Z';
+        broad.setAttribute('d', outline(curve(WIDTH.nai)));
+        seen.setAttribute('d', outline(curve(keV)));
+        let ticks = 'M0 ' + base + 'H' + wide;
+        for (let e = 560; e < TO; e += 20) ticks += 'M' + x(e).toFixed(1) + ' ' + base + 'v' + (e % 100 ? 6 : 11);
+        axis.setAttribute('d', ticks);
+        // The names stand in one row above the drawing; on a narrow screen the first two move apart
+        const apart = Math.max(0, 56 - x(LINES[1][1]) + x(LINES[0][1])) / 2;
+        names.forEach((g, i) => g.setAttribute('transform', `translate(${(x(LINES[i][1]) + [-apart, apart, 0, 0][i]).toFixed(1)} 0)`));
+        guide.setAttribute('d', LINES.map((l) => 'M' + x(l[1]).toFixed(1) + ' 40V' + base).join(''));
+    };
+    const show = (which) => {
+        sees = which;
+        all('[data-sees]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sees === which)));
+        all('[data-seen]').forEach((p) => p.classList.toggle('off', p.dataset.seen !== which));
+        cancelAnimationFrame(frame);
+        const from = keV, to = WIDTH[which], began = performance.now();
+        const step = (time) => {
+            const v = still ? 1 : Math.min(1, Math.max(0, (time - began) / 1300)), eased = v * v * (3 - 2 * v);
+            keV = from * (to / from) ** eased;
+            draw();
+            if (v < 1) frame = requestAnimationFrame(step);
+        };
+        step(began);
+    };
+    all('[data-sees]').forEach((b) => b.addEventListener('click', () => { touched = true; clearTimeout(waiting); show(b.dataset.sees); }));
+    new ResizeObserver(draw).observe(svg);
+    // The first time it is in view, the hump separates by itself
+    const first = new IntersectionObserver((views) => {
+        if (!views.at(-1).isIntersecting) { clearTimeout(waiting); return; }
+        waiting = setTimeout(() => { first.disconnect(); if (!touched) show('hpge'); }, still ? 0 : 1100);
+    }, { threshold: .7 });
+    first.observe(svg);
+}
 
 // ===== Spectrum in depth =====
 // The front face stays exactly where the flat image was, so names, buttons and axis keep matching.
