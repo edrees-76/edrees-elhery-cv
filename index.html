@@ -1516,6 +1516,7 @@
             font-family: var(--font-sans);
             font-size: 0.88rem;
             font-weight: 600;
+            text-decoration: none;
             cursor: pointer;
             display: inline-flex;
             align-items: center;
@@ -2344,7 +2345,7 @@
     <div class="about-bento">
         <div class="card-3d about-summary reveal" data-tilt data-tilt-max="3">
             <p data-i18n="about_p">
-                مهندس قياسات إشعاعية بخبرة تمتد لأكثر من <strong>24 عاماً</strong> في مجال الرقابة والقياسات الإشعاعية بمؤسسة الطاقة الذرية الليبية. تدرّجت في المناصب القيادية من مهندس إلى مدير إدارة ثم مدير مركز ورئيس مختبر، مع تخصص دقيق في الكشف الإشعاعي وتحليل أطياف أشعة غاما وأجهزة المسح والقياس الإشعاعي. صمّمت ونفّذت <strong>سبع منظومات رقمية متكاملة</strong> لتحويل العمليات الورقية إلى أنظمة رقمية ذكية في المركز.
+                مهندس قياسات إشعاعية بخبرة تمتد لأكثر من <strong>24 عاماً</strong> في مجال الرقابة والقياسات الإشعاعية بمؤسسة الطاقة الذرية الليبية. تدرّجت في المناصب القيادية من مهندس إلى مدير إدارة ثم مدير مركز ورئيس مختبر، مع تخصص دقيق في الكشف الإشعاعي وتحليل أطياف أشعة غاما وأجهزة المسح والقياس الإشعاعي. صمّمت ونفّذت <strong>سبع منظومات رقمية متكاملة وموقعاً تعليمياً تفاعلياً</strong> لتحويل العمليات الورقية إلى أنظمة رقمية ذكية في المركز.
             </p>
         </div>
 
@@ -2583,12 +2584,12 @@
 <section class="section" id="systems">
     <div class="section-header reveal">
         <div class="section-label"><i class="fas fa-microchip"></i> <span data-i18n="sys_lbl">الإنجازات الرقمية</span></div>
-        <h2 class="section-heading" data-i18n="sys_hd">إنجازات خارج نطاق مجال الخبرة</h2>
+        <h2 class="section-heading" data-i18n="sys_hd">إنجازات رقمية من قلب الخبرة الإشعاعية</h2>
         <div class="section-accent-bar"></div>
     </div>
 
     <p class="systems-intro-text reveal" data-i18n="systems_intro">
-        في إطار تتبع التقنيات الحديثة والاستفادة من أدوات الذكاء الاصطناعي، قمت بتصميم وتنفيذ <strong>سبع منظومات رقمية متكاملة</strong> لحل مشاكل العمل في المركز، معتمداً على التحليل الاستراتيجي للتحديات المؤسسية وإيجاد الحلول التقنية المناسبة.
+        في إطار تتبع التقنيات الحديثة والاستفادة من أدوات الذكاء الاصطناعي، قمت بتصميم وتنفيذ <strong>سبع منظومات رقمية متكاملة وموقع تعليمي تفاعلي</strong> لحل مشاكل العمل في المركز، معتمداً على التحليل الاستراتيجي للتحديات المؤسسية وإيجاد الحلول التقنية المناسبة.
     </p>
 
     <!-- AI-Native Workflow Strip -->
@@ -2617,10 +2618,11 @@
 
     <!-- Category Filters -->
     <div class="sys-filters reveal">
-        <button class="sys-filter-btn active" type="button" data-filter="all" data-i18n="f_all">الكل (7)</button>
+        <button class="sys-filter-btn active" type="button" data-filter="all" data-i18n="f_all">الكل (8)</button>
         <button class="sys-filter-btn" type="button" data-filter="lims" data-i18n="f_lims">أنظمة المختبرات LIMS (3)</button>
         <button class="sys-filter-btn" type="button" data-filter="sources" data-i18n="f_sources">المصادر والرقابة (2)</button>
         <button class="sys-filter-btn" type="button" data-filter="dosimetry" data-i18n="f_dosimetry">الجرعات والمعايرة (2)</button>
+        <button class="sys-filter-btn" type="button" data-filter="education" data-i18n="f_education">مواقع تعليمية (1)</button>
     </div>
 
     <div class="system-showcase">
@@ -2838,6 +2840,36 @@
                 <button class="sys-btn-details" type="button" data-open-system="calqr">
                     <i class="fas fa-expand-alt"></i> <span data-i18n="btn_details">عرض التفاصيل</span>
                 </button>
+            </div>
+        </div>
+
+        <!-- Source Search Course Website -->
+        <div class="card-3d sys-card reveal" data-category="education" data-system="sourcecourse" data-tilt data-tilt-max="6">
+            <div class="sys-header">
+                <div class="sys-logo-frame"><img src="logo/source_search_logo.svg" alt="" class="sys-logo"></div>
+                <div>
+                    <div class="sys-name">موقع البحث وتأمين المصادر المشعة</div>
+                    <div class="sys-date">2026 | موقع تعليمي تفاعلي</div>
+                </div>
+            </div>
+            <div class="sys-problem">
+                <strong>المشكلة:</strong> حاجة المتدربين إلى مادة عربية يتدربون فيها على البحث عن المصادر المشعة وتأمينها دون التعامل مع مصدر حقيقي.
+            </div>
+            <ul class="sys-features">
+                <li>خمسة دروس وتمرين محاكاة «بلاغ من ساحة خردة»</li>
+                <li>تسعة أجهزة كشف ومجسات بنماذج ثلاثية الأبعاد</li>
+                <li>محاكي بحث بالعدّاد، وحاسبات للمسافة والزمن والحجب والاضمحلال</li>
+                <li>اختبار ختامي من بنك فيه 50 سؤالاً، ويعمل دون إنترنت بعد أول زيارة</li>
+            </ul>
+            <div class="sys-footer">
+                <div class="sys-tech-pills">
+                    <span class="tech-pill">HTML / CSS / JavaScript</span>
+                    <span class="tech-pill">Three.js</span>
+                    <span class="tech-pill">PWA</span>
+                </div>
+                <a class="sys-btn-details" href="https://edrees-76.github.io/radioactive-source-search-course/" target="_blank" rel="noopener">
+                    <i class="fas fa-arrow-up-right-from-square"></i> <span data-i18n="btn_visit">زيارة الموقع</span>
+                </a>
             </div>
         </div>
     </div>
@@ -3356,6 +3388,18 @@
             featAr: ['إصدار شهادات المعايرة الرسمية بصيغة PDF وفق قوالب معتمدة', 'تشفير وتوثيق رقمي عبر رمز QR وتوقيع HMAC للتحقق الفوري', 'إدارة الأجهزة والجهات المالكة مع خط زمني تاريخي للمعايرات', 'لوحة تحكم وتنبيهات تلقائية لمواعيد انتهاء المعايرة ونسخ احتياطي'],
             featEn: ['Official SSDL calibration PDF certificates using QuestPDF templates', 'Embedded QR code and HMAC digital signature verification', 'Device & owner management with visual calibration history timeline', 'Dashboard, expiry alerts, reporting, and automated backups'],
             tech: ['C# / .NET 8', 'QuestPDF', 'QRCoder + HMAC', 'SQLite']
+        },
+        sourcecourse: {
+            logo: 'logo/source_search_logo.svg',
+            titleAr: 'موقع البحث وتأمين المصادر المشعة',
+            titleEn: 'Radioactive Source Search &amp; Security Course',
+            subAr: '2026 | موقع تعليمي تفاعلي',
+            subEn: '2026 | Interactive Training Website',
+            probAr: 'حاجة المتدربين إلى مادة عربية يتدربون فيها على البحث عن المصادر المشعة وتأمينها دون التعامل مع مصدر حقيقي.',
+            probEn: 'Trainees needed Arabic material to practise searching for and securing radioactive sources without handling a real source.',
+            featAr: ['خمسة دروس وتمرين محاكاة «بلاغ من ساحة خردة»', 'تسعة أجهزة كشف ومجسات بنماذج ثلاثية الأبعاد', 'محاكي بحث بالعدّاد، وحاسبات للمسافة والزمن والحجب والاضمحلال', 'اختبار ختامي من بنك فيه 50 سؤالاً، ويعمل دون إنترنت بعد أول زيارة'],
+            featEn: ['Five lessons and a scrap-yard report simulation', 'Nine detectors and probes as interactive 3D models', 'Counter search simulator, plus distance, time, shielding and decay calculators', 'Final quiz drawn from a 50-question bank; works offline after the first visit'],
+            tech: ['HTML / CSS / JavaScript', 'Three.js', 'PWA']
         }
     };
 
@@ -3451,7 +3495,7 @@
             cta_contact: 'تواصل معي',
             about_lbl: 'نبذة تعريفية',
             about_hd: 'الملخص المهني',
-            about_p: 'مهندس قياسات إشعاعية بخبرة تمتد لأكثر من <strong>24 عاماً</strong> في مجال الرقابة والقياسات الإشعاعية بمؤسسة الطاقة الذرية الليبية. تدرّجت في المناصب القيادية من مهندس إلى مدير إدارة ثم مدير مركز ورئيس مختبر، مع تخصص دقيق في الكشف الإشعاعي وتحليل أطياف أشعة غاما وأجهزة المسح والقياس الإشعاعي. صمّمت ونفّذت <strong>سبع منظومات رقمية متكاملة</strong> لتحويل العمليات الورقية إلى أنظمة رقمية ذكية في المركز.',
+            about_p: 'مهندس قياسات إشعاعية بخبرة تمتد لأكثر من <strong>24 عاماً</strong> في مجال الرقابة والقياسات الإشعاعية بمؤسسة الطاقة الذرية الليبية. تدرّجت في المناصب القيادية من مهندس إلى مدير إدارة ثم مدير مركز ورئيس مختبر، مع تخصص دقيق في الكشف الإشعاعي وتحليل أطياف أشعة غاما وأجهزة المسح والقياس الإشعاعي. صمّمت ونفّذت <strong>سبع منظومات رقمية متكاملة وموقعاً تعليمياً تفاعلياً</strong> لتحويل العمليات الورقية إلى أنظمة رقمية ذكية في المركز.',
             edu_hd: 'المؤهل العلمي',
             edu_sub: 'كلية العلوم - جامعة بنغازي',
             edu_p: 'بكالوريوس فيزياء — 2000',
@@ -3488,8 +3532,8 @@
             c3_t: 'أيزو 22000', c3_l: 'بنغازي',
             c4_l: 'إسطنبول', c5_l: 'عمان', c6_l: 'قبرص', c7_l: 'قبرص',
             sys_lbl: 'الإنجازات الرقمية',
-            sys_hd: 'إنجازات خارج نطاق مجال الخبرة',
-            systems_intro: 'في إطار تتبع التقنيات الحديثة والاستفادة من أدوات الذكاء الاصطناعي، قمت بتصميم وتنفيذ <strong>سبع منظومات رقمية متكاملة</strong> لحل مشاكل العمل في المركز، معتمداً على التحليل الاستراتيجي للتحديات المؤسسية وإيجاد الحلول التقنية المناسبة.',
+            sys_hd: 'إنجازات رقمية من قلب الخبرة الإشعاعية',
+            systems_intro: 'في إطار تتبع التقنيات الحديثة والاستفادة من أدوات الذكاء الاصطناعي، قمت بتصميم وتنفيذ <strong>سبع منظومات رقمية متكاملة وموقع تعليمي تفاعلي</strong> لحل مشاكل العمل في المركز، معتمداً على التحليل الاستراتيجي للتحديات المؤسسية وإيجاد الحلول التقنية المناسبة.',
             wf1_t: 'تحليل التحدي الميداني',
             wf1_d: 'حصر الثغرات الورقية والرقابية في المختبرات',
             wf2_t: 'التصميم المعماري',
@@ -3498,11 +3542,13 @@
             wf3_d: 'تطوير متسارع وعالي الجودة عبر أدوات AI',
             wf4_t: 'التحقق والنشر',
             wf4_d: 'اختبارات آلية، تشفير رقمي، ونشر موثوق',
-            f_all: 'الكل (7)',
+            f_all: 'الكل (8)',
             f_lims: 'أنظمة المختبرات LIMS (3)',
             f_sources: 'المصادر والرقابة (2)',
             f_dosimetry: 'الجرعات والمعايرة (2)',
+            f_education: 'مواقع تعليمية (1)',
             btn_details: 'عرض التفاصيل',
+            btn_visit: 'زيارة الموقع',
             sk_lbl: 'القدرات',
             sk_hd: 'المهارات',
             sk_pers_hd: 'المهارات الشخصية',
@@ -3545,7 +3591,7 @@
             cta_contact: 'Contact Me',
             about_lbl: 'Introduction',
             about_hd: 'Professional Summary',
-            about_p: 'Radiation Measurements Engineer with over <strong>24 years</strong> of experience in radiological monitoring and measurements at the Libyan Atomic Energy Establishment. Progressed through leadership roles from Engineer to Department Director, Center Director, and Lab Head, specializing in radiation detection, gamma-ray spectroscopy, and survey/dosimetry instrumentation. Designed and built <strong>seven integrated digital systems</strong> to transform manual paper workflows into smart digital platforms.',
+            about_p: 'Radiation Measurements Engineer with over <strong>24 years</strong> of experience in radiological monitoring and measurements at the Libyan Atomic Energy Establishment. Progressed through leadership roles from Engineer to Department Director, Center Director, and Lab Head, specializing in radiation detection, gamma-ray spectroscopy, and survey/dosimetry instrumentation. Designed and built <strong>seven integrated digital systems and an interactive training website</strong> to transform manual paper workflows into smart digital platforms.',
             edu_hd: 'Education',
             edu_sub: 'Faculty of Science - University of Benghazi',
             edu_p: 'B.Sc. in Physics — 2000',
@@ -3583,7 +3629,7 @@
             c4_l: 'Istanbul', c5_l: 'Amman', c6_l: 'Cyprus', c7_l: 'Cyprus',
             sys_lbl: 'Digital Achievements',
             sys_hd: 'Software Systems &amp; Digital Transformation',
-            systems_intro: 'Leveraging modern software engineering and AI-native workflows, I designed and built <strong>seven integrated digital systems</strong> to solve real-world operational, regulatory, and laboratory challenges.',
+            systems_intro: 'Leveraging modern software engineering and AI-native workflows, I designed and built <strong>seven integrated digital systems and an interactive training website</strong> to solve real-world operational, regulatory, and laboratory challenges.',
             wf1_t: 'Field Challenge Analysis',
             wf1_d: 'Identifying paper &amp; regulatory bottlenecks in labs',
             wf2_t: 'System Architecture',
@@ -3592,11 +3638,13 @@
             wf3_d: 'Rapid, high-precision development using AI tools',
             wf4_t: 'Verification &amp; Release',
             wf4_d: 'Automated testing, HMAC/QR security, &amp; deployment',
-            f_all: 'All (7)',
+            f_all: 'All (8)',
             f_lims: 'Lab Systems LIMS (3)',
             f_sources: 'Sources &amp; Regulatory (2)',
             f_dosimetry: 'Dosimetry &amp; Calibration (2)',
+            f_education: 'Training Websites (1)',
             btn_details: 'Show Details',
+            btn_visit: 'Visit Website',
             sk_lbl: 'Capabilities',
             sk_hd: 'Skills',
             sk_pers_hd: 'Leadership &amp; Soft Skills',
