@@ -244,10 +244,22 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
 .win-close { flex: none; align-self: flex-start; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid #6B7178; background: transparent; color: #FFFFFF; }
 .win-close:hover { border-color: var(--ember-light); color: var(--ember-light); }
 /* Two columns, so that the whole window shows without scrolling */
-.win-body { display: grid; grid-template: 'about offer' auto 'more offer' 1fr / 5fr 6fr; gap: 20px 44px; padding: 24px 32px 28px; }
+.win-body { display: grid; grid-template: 'about offer' auto 'shot offer' auto 'more offer' 1fr / 5fr 6fr; gap: 20px 44px; padding: 24px 32px 28px; }
 .win-about { grid-area: about; }
 .win-offer { grid-area: offer; }
 .win-more { grid-area: more; }
+.win-shot { grid-area: shot; margin: 0; }
+.win-shot button { display: block; width: 100%; padding: 0; border: 1px solid var(--line); background: var(--line); cursor: zoom-in; }
+.win-shot button:hover { border-color: var(--accent); }
+.win-shot img { display: block; width: 100%; height: clamp(110px, 100dvh - 535px, 250px); object-fit: cover; object-position: top; }
+.win-shot figcaption { margin-top: 6px; font-size: 16px; line-height: 1.6; }
+.win-shot small { font-size: 15px; color: var(--sub); }
+.win-shot small::before { content: '· '; }
+.shot { width: fit-content; max-width: calc(100vw - 32px); overflow: hidden; background: #1B1E21; }
+.shot .win-head { padding: 10px 20px; }
+.shot h2 { font-size: 19px; }
+.shot-view { overflow: auto; max-height: calc(100dvh - 110px); }
+.shot-view img { display: block; width: auto; max-width: 100%; height: auto; max-height: calc(100dvh - 110px); margin: 0 auto; }
 .win-body h3 { margin-bottom: 4px; font-size: 17px; font-weight: 600; color: var(--accent); }
 #win-platform { display: inline-block; }
 .win-problem { font-size: 17px; line-height: 1.75; }
@@ -328,7 +340,10 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
     .win-head .icon { width: 52px; height: 52px; }
     .win-head h2 { font-size: 20px; line-height: 1.4; }
     .win-head p { font-size: 15px; line-height: 1.5; }
-    .win-body { grid-template: 'about' 'offer' 'more' / 1fr; gap: 14px; padding: 14px 18px 18px; font-size: 16px; }
+    .win-shot img { height: auto; }
+    /* A desktop screen is too small to read across a phone: it keeps its height and moves sideways */
+    .shot-view img { max-width: none; width: auto; height: min(68dvh, 560px); }
+    .win-body { grid-template: 'about' 'shot' 'offer' 'more' / 1fr; gap: 14px; padding: 14px 18px 18px; font-size: 16px; }
     .win-body h3 { margin-bottom: 2px; font-size: 16px; }
     .win-problem { font-size: 16px; line-height: 1.65; }
     .win-body li { padding: 6px 0; line-height: 1.55; }
@@ -699,6 +714,10 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
             <h3 data-i18n="win_problem">المشكلة</h3>
             <p class="win-problem" id="win-problem"></p>
         </div>
+        <figure class="win-shot" id="win-shot">
+            <button type="button" aria-label="تكبير الصورة" data-i18n-aria-label="shot_open"><img alt=""></button>
+            <figcaption><span></span> <small data-i18n="shot_note">شاشة حقيقية ببيانات تجريبية</small></figcaption>
+        </figure>
         <div class="win-offer">
             <h3 data-i18n="win_features">ما الذي تقدّمه</h3>
             <ul id="win-features"></ul>
@@ -759,6 +778,14 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
             <small data-i18n="det_scale">رسم تعليمي مبسّط، نسبه الخارجية قريبة من الواقع.</small>
         </div>
     </div>
+</dialog>
+
+<dialog class="shot" id="shot" aria-labelledby="shot-title">
+    <div class="win-head">
+        <div><h2 id="shot-title"></h2></div>
+        <button type="button" class="win-close" data-close aria-label="إغلاق الصورة" data-i18n-aria-label="shot_close"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18"><path d="M3 3L15 15M15 3L3 15" stroke="currentColor" stroke-width="2"/></svg></button>
+    </div>
+    <div class="shot-view" tabindex="0"><img alt=""></div>
 </dialog>
 
 <dialog class="reel" id="reel" aria-labelledby="reel-title">
@@ -922,6 +949,9 @@ const EN = {
     "win_problem": "The problem",
     "win_features": "What it offers",
     "win_tech": "Technologies",
+    "shot_note": "Real screen, demo data",
+    "shot_open": "Enlarge the picture",
+    "shot_close": "Close picture",
     "win_site": "Visit the website",
     "reel_title": "Introduction video"
 };
@@ -1028,6 +1058,7 @@ const CAREER = [
 const SYSTEMS = {
     "itqan": {
         "icon": "assets/icons/itqan-dark.webp",
+        "shot": { "ar": "إدارة الشهادات", "en": "Certificate management", "size": [1600, 902] },
         "ar": {
             "name": "منظومة إتقان",
             "kind": "تطبيق سطح المكتب",
@@ -1060,6 +1091,7 @@ const SYSTEMS = {
     },
     "enjaz": {
         "icon": "assets/icons/enjaz.webp",
+        "shot": { "ar": "ملخص الأداء", "en": "Performance summary", "size": [1600, 886] },
         "ar": {
             "name": "منظومة إنجاز 2026",
             "kind": "تطبيق سطح المكتب",
@@ -1092,6 +1124,7 @@ const SYSTEMS = {
     },
     "masar": {
         "icon": "assets/icons/masar-dark.webp",
+        "shot": { "ar": "مكتبة النظائر المشعة", "en": "Radioisotope library", "size": [1600, 886] },
         "ar": {
             "name": "منظومة مسار",
             "kind": "تطبيق سطح المكتب",
@@ -1124,6 +1157,7 @@ const SYSTEMS = {
     },
     "mydose": {
         "icon": "assets/icons/mydose-dark.webp",
+        "shot": { "ar": "حساب الجرعات الشخصية", "en": "Personal dose calculation", "size": [1600, 827] },
         "ar": {
             "name": "منظومة مايدوز",
             "kind": "تطبيق سطح المكتب",
@@ -1156,6 +1190,7 @@ const SYSTEMS = {
     },
     "enjazweb": {
         "icon": "assets/icons/enjazweb.webp",
+        "shot": { "ar": "الصفحة الرئيسية", "en": "Home page", "size": [1600, 938] },
         "ar": {
             "name": "منظومة إنجاز ويب",
             "kind": "تطبيق ويب سحابي",
@@ -1188,6 +1223,7 @@ const SYSTEMS = {
     },
     "sources": {
         "icon": "assets/icons/sources.webp",
+        "shot": { "ar": "لوحة المتابعة", "en": "Overview dashboard", "size": [1518, 606], "own": true },
         "ar": {
             "name": "منظومة مصادر",
             "kind": "تطبيق سطح المكتب",
@@ -1220,6 +1256,7 @@ const SYSTEMS = {
     },
     "calqr": {
         "icon": "assets/icons/calqr-dark.webp",
+        "shot": { "ar": "التحقق من شهادة المعايرة", "en": "Calibration certificate check", "size": [1518, 534] },
         "ar": {
             "name": "منظومة CAL-QR",
             "kind": "تطبيق سطح المكتب",
@@ -1252,6 +1289,7 @@ const SYSTEMS = {
     },
     "sourcecourse": {
         "icon": "assets/icons/course-dark.svg",
+        "shot": { "ar": "الصفحة الأولى من الموقع", "en": "The website’s opening page", "size": [1600, 766], "live": true },
         "ar": {
             "name": "موقع البحث وتأمين المصادر المشعة",
             "kind": "موقع تعليمي تفاعلي",
@@ -1342,7 +1380,22 @@ function fillSystem(key) {
     $('win-tech').textContent = s.tech.join(' · ');
     $('win-site').hidden = !s.site;
     if (s.site) $('win-site').href = s.site;
+    // The screen of the system: its file is loaded only when the window opens
+    const fig = $('win-shot'), big = $('shot').querySelector('img');
+    fig.hidden = false;
+    fig.querySelector('span').textContent = s.shot[lang()];
+    fig.querySelector('small').hidden = !!s.shot.live;
+    $('shot-title').textContent = t.name + (lang() === 'ar' ? '، ' : ', ') + s.shot[lang()];
+    const file = 'assets/screens/' + key + (s.shot.own && lang() === 'en' ? '-en' : '') + '.webp';
+    [fig.querySelector('img'), big].forEach((img) => {
+        img.removeAttribute('src');
+        [img.width, img.height] = s.shot.size;
+        img.alt = s.shot[lang()];
+        img.src = file;
+    });
 }
+$('win-shot').querySelector('img').addEventListener('error', () => { $('win-shot').hidden = true; });
+$('win-shot').querySelector('button').addEventListener('click', () => $('shot').showModal());
 function openSystem(key) {
     fillSystem(key);
     if (!win.open) win.showModal();
