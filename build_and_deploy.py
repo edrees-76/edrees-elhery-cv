@@ -9,7 +9,7 @@ zip_path = r'D:\edrees-elhery-cv.zip'
 
 # Only these are published. Anything else in the project folder stays local.
 # When the site gets a new asset folder (e.g. css/), add it to SITE_DIRS.
-SITE_DIRS = ('logo', 'media')
+SITE_DIRS = ('assets', 'logo', 'media')
 SITE_ROOT_EXTENSIONS = ('.html', '.jpg', '.jpeg', '.png', '.ico', '.svg', '.webp')
 
 
