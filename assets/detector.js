@@ -1,6 +1,8 @@
 // A generic vertical HPGe detector with its nitrogen dewar, drawn with plain WebGL.
 // index.html imports this file only when the visitor opens the detector window.
-// Lengths are roughly centimetres; the drawing is for teaching and is not to scale.
+// Lengths are centimetres. The outer sizes follow published data for a vertical dipstick
+// cryostat on a 30-litre dewar (dewar 44 wide, 61 high; end cap 7.6 wide; 90 overall);
+// the inside is simplified for teaching.
 
 // ===== Shapes =====
 const RAD = Math.PI / 180;
@@ -113,6 +115,21 @@ function tube(points, radius, sides = 14, steps = 12) {
     return { data, index, faces: [], turned: false };
 }
 
+// A flat block standing against a circle: its middle at (r, deg), its width along the circle
+function block(r, deg, low, high, half, thick) {
+    const out = [Math.cos(deg * RAD), 0, Math.sin(deg * RAD)], along = [-out[2], 0, out[0]], data = [], index = [];
+    const corner = (a, y, d) => [0, 1, 2].map((i) => out[i] * (r + d) + along[i] * a + (i === 1 ? y : 0));
+    const face = (n, ...c) => { const k = data.length / 6; c.forEach((p) => data.push(...p, ...n)); index.push(k, k + 1, k + 2, k, k + 2, k + 3); };
+    const back = out.map((v) => -v), other = along.map((v) => -v);
+    face(back, corner(-half, low, 0), corner(half, low, 0), corner(half, high, 0), corner(-half, high, 0));
+    face(out, corner(-half, low, thick), corner(half, low, thick), corner(half, high, thick), corner(-half, high, thick));
+    face(along, corner(half, low, 0), corner(half, low, thick), corner(half, high, thick), corner(half, high, 0));
+    face(other, corner(-half, low, 0), corner(-half, low, thick), corner(-half, high, thick), corner(-half, high, 0));
+    face([0, 1, 0], corner(-half, high, 0), corner(half, high, 0), corner(half, high, thick), corner(-half, high, thick));
+    face([0, -1, 0], corner(-half, low, 0), corner(half, low, 0), corner(half, low, thick), corner(-half, low, thick));
+    return { data, index, faces: [], turned: false };
+}
+
 const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
 const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 const cross3 = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
@@ -124,56 +141,67 @@ const polar = (r, deg, y) => [r * Math.cos(deg * RAD), y, r * Math.sin(deg * RAD
 const ALU = { color: [.80, .81, .83], metal: 1, rough: .38 };
 const STEEL = { color: [.60, .63, .66], metal: 1, rough: .5 };
 const BLACK = { color: [.035, .038, .042], metal: 0, rough: .5 };
+const PAINT = { color: [.66, .62, .53], metal: 0, rough: .42 };
+const COPPER = { color: [.93, .42, .22], metal: 1, rough: .3 };
+const GOLD = { color: [1, .68, .22], metal: 1, rough: .25 };
+const SIEVE = { color: [.74, .60, .34], metal: 0, rough: .95, cut: [.74, .60, .34] };
 const EMBER = [.86, .19, .03];
 
 function build() {
-    const parts = [
-        // Dewar: outer flask, vacuum gap, inner flask, liquid nitrogen
-        { part: 'dewar', ...STEEL, cut: EMBER, shape: lathe([[0, 0], [12, 0, 1.6], [12, 21, 5], [4.4, 24.6, 1.2], [4.4, 28], [4, 28], [4, 24.2, 1], [11.6, 20.7, 4.7], [11.6, .4, 1.3], [0, .4]]) },
-        { part: 'dewar', ...STEEL, rough: .3, cut: EMBER, shape: lathe([[0, 2], [9.8, 2, 2], [9.8, 19.4, 4], [3.5, 22.6, 1], [3.5, 28], [3.2, 28], [3.2, 22.4, .9], [9.5, 19.2, 3.8], [9.5, 2.3, 1.8], [0, 2.3]]) },
-        { part: 'dewar', ...STEEL, cut: EMBER, shape: lathe([[3.4, 27.6], [4.1, 27.6], [4.1, 28], [3.4, 28]]) },
-        { part: 'nitrogen', color: [.30, .62, .86], metal: 0, rough: .12, cut: [.36, .68, .90], glow: .10, shape: lathe([[0, 2.35], [9.45, 2.35, 1.75], [9.45, 15], [1.95, 15], [1.95, 3.6], [0, 3.6]]) },
-        { part: 'dewar', ...BLACK, cut: [.10, .105, .11], shape: lathe([[1.95, 28], [7, 28, .3], [7, 30.4, .5], [1.95, 30.4]]) },
-        { part: 'dewar', color: [.72, .70, .66], metal: 0, rough: .9, cut: [.62, .60, .56], shape: lathe([[1.95, 23], [3.15, 23], [3.15, 28], [1.95, 28]]) },
-        ...[205, 335].map((deg) => ({ part: 'dewar', ...ALU, shape: tube([polar(6, deg, 30.2), polar(6, deg, 31.5), polar(6, deg, 33)], .42) })),
-        ...[-1, 1].map((s) => ({ part: 'dewar', ...ALU, shape: tube([[8 * s, 22.2, -2.6], [8.7 * s, 24.6, -2.3], [8.9 * s, 25.2, 0], [8.7 * s, 24.6, 2.3], [8 * s, 22.2, 2.6]], .36) })),
-        // Cryostat: tube down into the nitrogen, copper cold finger inside it
-        { part: 'finger', ...STEEL, cut: EMBER, shape: lathe([[0, 3.65], [1.9, 3.65, .3], [1.9, 37], [1.65, 37], [1.65, 3.95], [0, 3.95]]) },
-        { part: 'finger', color: [.93, .42, .22], metal: 1, rough: .3, whole: true, shape: lathe([[0, 3.97], [1, 3.97, .1], [1, 41.2], [0, 41.2]]) },
-        // Preamplifier housing, its boards and its cables
-        { part: 'preamp', color: [.075, .08, .09], metal: .55, rough: .45, cut: EMBER, shape: lathe([[4.3, 30.4], [4.7, 30.4, .15], [4.7, 37, .15], [4.3, 37]]) },
-        ...[32.6, 34.9].map((y) => ({ part: 'preamp', color: [.03, .20, .12], metal: 0, rough: .4, whole: true, shape: lathe([[2.05, y], [4.1, y], [4.1, y + .18], [2.05, y + .18]]) })),
-        ...[[60, 32.78, .8], [84, 32.78, .5], [112, 32.78, 1], [70, 35.08, .6], [104, 35.08, .9], [124, 35.08, .5]].map(([deg, y, h]) => ({ part: 'preamp', color: [.55, .45, .25], metal: .7, rough: .4, shape: tube([polar(3.1, deg, y), polar(3.1, deg, y + h)], .3, 12, 1) })),
-        ...[298, 314, 330].flatMap((deg, i) => [
-            { part: 'preamp', ...ALU, shape: tube([polar(4.6, deg, 33.7), polar(6.3, deg, 33.7)], .46, 16, 1) },
-            { part: 'preamp', ...(i === 1 ? { color: [.75, .17, .03], metal: 0, rough: .45 } : BLACK), shape: tube([polar(6.2, deg, 33.7), polar(8.4, deg, 33.6), polar(12, deg, 30.5), polar(13.4, deg, 22), polar(13.2, deg, 9), polar(14, deg, 1.6), polar(16.5, deg, .4), polar(18, deg, .35)], .3) },
-        ]),
-        // End cap, window, and what they protect
-        { part: 'endcap', ...ALU, cut: EMBER, shape: lathe([[1.95, 37], [5, 37, .2], [5, 38.1, .2], [1.95, 38.1]]) },
-        { part: 'endcap', ...ALU, cut: EMBER, shape: lathe([[4.2, 38.1], [4.5, 38.1], [4.5, 52, .55], [3.7, 52], [3.7, 51.7], [4.2, 51.7, .25]]) },
-        { part: 'window', color: [.05, .053, .06], metal: .25, rough: .35, cut: EMBER, shape: lathe([[0, 51.7], [3.68, 51.7], [3.68, 51.9], [0, 51.9]]) },
-        { part: 'holder', color: [.88, .74, .58], metal: 1, rough: .35, cut: [.80, .62, .42], shape: lathe([[0, 41.2], [3.35, 41.2, .2], [3.35, 49.6], [3.05, 49.6], [3.05, 42.2], [0, 42.2]]) },
-        { part: 'holder', color: [.85, .84, .80], metal: 0, rough: .6, cut: [.85, .84, .80], shape: lathe([[.8, 42.2], [2.7, 42.2], [2.7, 43.58], [.8, 43.58]]) },
-        { part: 'crystal', color: [.50, .54, .62], metal: 1, rough: .16, cut: [.44, .49, .60], shape: lathe([[.6, 43.6], [3, 43.6, .15], [3, 50.2, .9], [0, 50.2], [0, 48.4], [.6, 48.4, .45]]) },
-        { part: 'contact', color: [1, .68, .22], metal: 1, rough: .25, whole: true, shape: lathe([[0, 42.6], [.28, 42.6], [.28, 45], [.5, 45.4], [.5, 47.8, .3], [0, 48]], 32) },
-        { part: 'contact', color: [1, .68, .22], metal: 1, rough: .3, inner: true, shape: tube([[0, 42.9, .2], [.6, 42.5, 1.5], [1.1, 41, 2.5], [1.2, 38.5, 2.9], [1.2, 35.1, 2.9]], .09, 10) },
+    const bead = (y) => ({ part: 'dewar', ...PAINT, cut: EMBER, shape: lathe([[21.8, y - .6], [22.5, y - .6, .5], [22.5, y + .6, .5], [21.8, y + .6]]) });
+    return [
+        // Dewar: painted outer flask with its strengthening rings, vacuum, inner flask on a long neck
+        { part: 'dewar', ...PAINT, cut: EMBER, shape: lathe([[0, 0], [22, 0, 2.6], [22, 39.8, 2], [13.6, 50.6, 14], [4.4, 58, 1.6], [4.4, 60.2], [3.9, 60.2], [3.9, 57.8, 1.4], [13.3, 50.1, 14], [21.5, 39.6, 1.9], [21.5, .5, 2.2], [0, .5]]) },
+        bead(39.6), bead(26.8), bead(23.4),
+        { part: 'dewar', ...STEEL, rough: .3, cut: EMBER, shape: lathe([[0, 4], [17, 4, 2.4], [17, 38, 8], [9, 45.6, 6], [3.6, 47.6, .8], [3.6, 60.2], [3.2, 60.2], [3.2, 47.3, .7], [8.8, 45.2, 5.8], [16.6, 37.7, 7.8], [16.6, 4.4, 2.1], [0, 4.4]]) },
+        { part: 'dewar', ...PAINT, cut: EMBER, shape: lathe([[3.2, 59.8], [4.8, 59.8, .15], [4.8, 60.9, .15], [3.2, 60.9]]) },
+        ...[-1, 1].map((s) => ({ part: 'dewar', ...PAINT, shape: tube([[14.6 * s, 46.8, -4.4], [17.6 * s, 50.6, -4.3], [18.9 * s, 52.1, -2.6], [18.9 * s, 52.1, 2.6], [17.6 * s, 50.6, 4.3], [14.6 * s, 46.8, 4.4]], .8) })),
+        { part: 'nitrogen', color: [.30, .62, .86], metal: 0, rough: .12, cut: [.36, .68, .90], glow: .10, shape: lathe([[0, 4.45], [16.55, 4.45, 2.05], [16.55, 27], [1.65, 27], [1.65, 6.1], [0, 6.1]]) },
+        // Molecular sieve: on the inner flask and around the foot of the cold finger, both in vacuum
+        { part: 'sieve', ...SIEVE, shape: lathe([[16.75, 40.4], [16.2, 41.9, 1.5], [9.2, 46.4, 6], [5, 47.9], [5, 47.15], [9, 45.7, 6], [15.9, 41.1, 1.5]]) },
+        { part: 'sieve', ...SIEVE, shape: lathe([[.92, 8], [1.42, 8], [1.42, 23], [.92, 23]], 48) },
+        // Transfer collar with its two fill and vent tubes
+        { part: 'collar', color: [.80, .20, .05], metal: 0, rough: .4, cut: [.50, .12, .03], shape: lathe([[1.65, 60.9], [4.7, 60.9, .2], [4.7, 63.3, .2], [1.65, 63.3]]) },
+        { part: 'collar', ...BLACK, cut: [.10, .105, .11], shape: lathe([[1.65, 63.3], [4.5, 63.3], [4.5, 64.5, .25], [1.65, 64.5]]) },
+        ...[-1, 1].map((s) => ({ part: 'collar', ...ALU, shape: tube([[8.2 * s, 62.1, 0], [5.4 * s, 62.1, 0], [3.1 * s, 62, 0], [2.5 * s, 61.2, 0], [2.45 * s, 58, 0], [2.45 * s, 46, 0]], .5) })),
+        // Dipstick: a steel vacuum tube with the copper cold finger inside it
+        { part: 'finger', ...STEEL, cut: EMBER, shape: lathe([[0, 6.15], [1.6, 6.15, .4], [1.6, 78.3], [1.45, 78.3], [1.45, 6.35, .3], [0, 6.35]], 64) },
+        { part: 'finger', ...COPPER, whole: true, shape: lathe([[0, 6.7], [.9, 6.7, .2], [.9, 80.6], [1.7, 80.6, .1], [1.7, 81.3], [0, 81.3]], 48) },
+        // Preamplifier housing: same width as the end cap, electronics around the tube, cables out of the bottom
+        { part: 'preamp', ...ALU, rough: .46, cut: EMBER, shape: lathe([[1.65, 66.4], [3.95, 66.4, .15], [3.95, 78.3], [3.75, 78.3], [3.75, 66.7], [1.65, 66.7]]) },
+        { part: 'preamp', color: [.03, .20, .12], metal: 0, rough: .4, shape: block(2.55, 222, 67.6, 77, 1.7, .16) },
+        ...[[222, 69, 70.4, .6], [222, 71.3, 72, .9], [222, 73.2, 75.4, .5]].map(([deg, a, b, w]) => ({ part: 'preamp', ...BLACK, shape: block(2.25, deg, a, b, w, .3) })),
+        { part: 'preamp', color: [.70, .72, .74], metal: 1, rough: .5, shape: block(2.3, 318, 69.4, 75.6, 1.4, .9) },
+        ...[288, 296, 304, 312].map((deg, i) => ({ part: 'preamp', ...(i === 2 ? { color: [.75, .17, .03], metal: 0, rough: .45 } : BLACK), shape: tube([polar(2.9, deg, 66.6), polar(3.7, deg, 65.6), polar(6.4, deg, 63.4), polar(8.6, deg, 57.6), polar(14.4, deg, 51.6), polar(20, deg - i, 45.4), polar(23.3, deg - i * 2, 38), polar(23.4, deg - i * 2, 20), polar(23.8, deg - i * 2, 4), polar(27, deg - i * 2, .5), polar(33, deg - i * 2, .4)], .32) })),
+        // Vacuum side: feedthrough plate, end cap, thin window
+        { part: 'endcap', ...ALU, cut: EMBER, shape: lathe([[1.6, 78.3], [4, 78.3, .1], [4, 79.3, .1], [1.6, 79.3]]) },
+        { part: 'endcap', ...ALU, cut: EMBER, shape: lathe([[3.6, 79.3], [3.8, 79.3], [3.8, 90.6, .4], [3.1, 90.6], [3.1, 90.4], [3.6, 90.4, .2]]) },
+        { part: 'window', ...ALU, rough: .75, color: [.70, .72, .75], cut: EMBER, shape: lathe([[0, 90.4], [3.08, 90.4], [3.08, 90.5], [0, 90.5]]) },
+        // Crystal in its cup, on the cold finger
+        { part: 'holder', ...ALU, rough: .5, cut: [.80, .78, .72], shape: lathe([[0, 81.3], [1.4, 81.3], [1.4, 82.6], [3.05, 82.6, .15], [3.05, 88.9], [2.88, 88.9], [2.88, 83.1], [0, 83.1]]) },
+        { part: 'holder', color: [.85, .84, .80], metal: 0, rough: .6, cut: [.92, .91, .88], shape: lathe([[.6, 83.1], [2.86, 83.1], [2.86, 83.9], [.6, 83.9]]) },
+        { part: 'crystal', color: [.50, .54, .62], metal: 1, rough: .16, cut: [.44, .49, .60], shape: lathe([[.5, 83.92], [2.84, 83.92, .12], [2.84, 89.7, .7], [0, 89.7], [0, 88], [.5, 88, .4]]) },
+        { part: 'contact', ...GOLD, whole: true, shape: lathe([[0, 83.2], [.2, 83.2], [.2, 85], [.38, 85.3], [.38, 87.6, .25], [0, 87.8]], 32) },
+        { part: 'contact', ...GOLD, inner: true, shape: tube([[0, 83.4, .15], [.8, 83.3, 1.3], [1.6, 82.3, 2], [1.9, 81.2, 1.9], [2.2, 79.2, 1.7]], .07, 10) },
+        ...[[2.75, 38], [2.75, 142], [2.75, 210], [2.75, 330]].map(([radius, deg]) => ({ part: 'endcap', ...GOLD, shape: tube([polar(radius, deg, 77.7), polar(radius, deg, 80)], .13, 10, 1) })),
     ];
-    return parts;
 }
 
 // Where each name points: side of the screen, height, and a point on the part
 const NAMES = {
-    window: { side: 1, y: 51.9, r: 2.4 },
-    endcap: { side: -1, y: 45.5, r: 4.3 },
-    preamp: { side: 1, y: 34.6, r: 4.4 },
-    dewar: { side: -1, y: 12, r: 11.6 },
-    crystal: { side: 1, at: polar(2, 30, 48.2) },
-    contact: { side: -1, at: [0, 46.6, .5] },
-    holder: { side: 1, at: polar(2.2, 30, 41.7) },
-    finger: { side: -1, at: [0, 20, 1] },
-    nitrogen: { side: 1, at: polar(6, 30, 9) },
+    window: { side: 1, y: 90.4, r: 2.4 },
+    endcap: { side: -1, y: 85, r: 3.6 },
+    preamp: { side: 1, y: 73, r: 3.7 },
+    collar: { side: -1, y: 62.2, r: 4.4 },
+    dewar: { side: 1, y: 30, r: 20 },
+    crystal: { side: 1, at: polar(1.8, 30, 88) },
+    contact: { side: -1, at: [0, 86.8, .4] },
+    holder: { side: 1, at: polar(2.2, 30, 82.8) },
+    finger: { side: -1, at: [0, 45, .9] },
+    nitrogen: { side: 1, at: polar(9, 30, 16) },
+    sieve: { side: -1, at: polar(1.2, 150, 18) },
 };
-const CLOSE_UP = { window: [47, 1.6], endcap: [45, 1.6], preamp: [36, 1.5], dewar: [18, 1.15], crystal: [46, 2], contact: [46, 2], holder: [45, 2], finger: [26, 1], nitrogen: [18, 1.15] };
+const CLOSE_UP = { window: [85, 3.4], endcap: [83, 3.2], preamp: [73, 3.2], collar: [63, 3], dewar: [32, 1.2], crystal: [85, 4.4], contact: [85, 4.4], holder: [84, 4.2], finger: [45, 1], nitrogen: [20, 1.5], sieve: [24, 1.7] };
 
 // ===== Shaders =====
 const VERTEX = `
@@ -230,7 +258,7 @@ void main() {
     gl_FragColor = vec4(pow(c, vec3(1. / 2.2)), 1.);
 }`;
 const SHADOW_V = 'attribute vec3 aPos; uniform mat4 uView, uProj; varying vec2 vAt; void main() { vAt = aPos.xz; gl_Position = uProj * uView * vec4(aPos, 1.); }';
-const SHADOW_F = 'precision mediump float; varying vec2 vAt; void main() { float d = length(vAt); float a = .42 * smoothstep(21., 9., d); gl_FragColor = vec4(0., 0., 0., a); }';
+const SHADOW_F = 'precision mediump float; varying vec2 vAt; void main() { float d = length(vAt); float a = .42 * smoothstep(38., 17., d); gl_FragColor = vec4(0., 0., 0., a); }';
 
 function program(gl, vertex, fragment) {
     const p = gl.createProgram();
@@ -275,16 +303,16 @@ export function createDetector(stage, { onPick }) {
         points: buffer(gl.ARRAY_BUFFER, new Float32Array(shape.data)),
         order: buffer(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array([...shape.index, ...shape.faces])),
     }));
-    const floor = buffer(gl.ARRAY_BUFFER, new Float32Array([-24, 0, -24, 24, 0, -24, -24, 0, 24, 24, 0, 24]));
+    const floor = buffer(gl.ARRAY_BUFFER, new Float32Array([-44, 0, -44, 44, 0, -44, -44, 0, 44, 44, 0, 44]));
 
-    const WHOLE = { y: 25.4, zoom: 1 };
+    const WHOLE = { y: 44.6, zoom: 1 };
     const now = { yaw: -.6, pitch: .2, open: 0, ...WHOLE }, goal = { ...now };
     let width = 0, height = 0, picked = null, opened = false, touched = false, active = false, frame = 0, last = 0;
     let view = null, proj = null, reach = 1;
 
     const camera = () => {
-        const tan = Math.tan(12 * RAD), fit = Math.max(1, .60 / (width / height));
-        const far = 29.4 / tan * fit / now.zoom, c = Math.cos(now.pitch);
+        const tan = Math.tan(12 * RAD), fit = Math.max(1, .58 / (width / height));
+        const far = 50.5 / tan * fit / now.zoom, c = Math.cos(now.pitch);
         const back = [Math.sin(now.yaw) * c, Math.sin(now.pitch), Math.cos(now.yaw) * c];
         const eye = [back[0] * far, now.y + back[1] * far, back[2] * far];
         const right = unit(cross3([0, 1, 0], back)), up = cross3(back, right);
@@ -366,12 +394,12 @@ export function createDetector(stage, { onPick }) {
             b.style.visibility = seen ? '' : 'hidden';
             b.classList.toggle('away', away);
             if (!seen) return;
-            const body = (at[1] < 26 ? 12.4 : 5.4) * reach, w = b.offsetWidth, gap = 16;
+            const body = (at[1] < 52 ? 23 : 4.6) * reach, w = b.offsetWidth, gap = 16;
             const edge = n.side > 0 ? Math.min(axis + body + gap, width - w - 6) : Math.max(axis - body - gap, w + 6);
             shown.push({ b, x, y, w, edge, away, side: n.side, h: b.offsetHeight, top: 0 });
         });
-        // Names never cover one another; on very narrow screens the two sides share the height
-        (width < 330 ? [shown] : [-1, 1].map((s) => shown.filter((o) => o.side === s))).forEach((column) => {
+        // Names never cover one another
+        [-1, 1].map((s) => shown.filter((o) => o.side === s)).forEach((column) => {
             column.sort((a, b) => a.y - b.y);
             let free = 4;
             column.forEach((o) => { o.top = Math.max(free, o.y - o.h / 2); free = o.top + o.h + 4; });
