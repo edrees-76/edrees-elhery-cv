@@ -1,4 +1,5 @@
 import os
+import sys
 import zipfile
 import json
 import urllib.request
@@ -6,31 +7,55 @@ import urllib.request
 base_dir = r'D:\edrees-elhery-cv'
 zip_path = r'D:\edrees-elhery-cv.zip'
 
-print("--- Checking Local Files ---")
-for root, dirs, files in os.walk(base_dir):
-    for f in files:
-        full = os.path.join(root, f)
-        rel = os.path.relpath(full, base_dir).replace('\\', '/')
-        print(f"  {rel} ({os.path.getsize(full)} bytes)")
+# Only these are published. Anything else in the project folder stays local.
+# When the site gets a new asset folder (e.g. css/), add it to SITE_DIRS.
+SITE_DIRS = ('logo', 'media')
+SITE_ROOT_EXTENSIONS = ('.html', '.jpg', '.jpeg', '.png', '.ico', '.svg', '.webp')
+
+
+def collect_site_files():
+    """Return (relative paths to publish, top-level names left out)."""
+    included, skipped = [], []
+    for name in sorted(os.listdir(base_dir)):
+        full = os.path.join(base_dir, name)
+        if os.path.isdir(full) and name in SITE_DIRS:
+            for root, dirs, files in os.walk(full):
+                for f in files:
+                    rel = os.path.relpath(os.path.join(root, f), base_dir)
+                    included.append(rel.replace('\\', '/'))
+        elif os.path.isfile(full) and name.lower().endswith(SITE_ROOT_EXTENSIONS):
+            included.append(name)
+        else:
+            skipped.append(name)
+    return included, skipped
+
+
+site_files, skipped = collect_site_files()
+
+print("--- Files To Publish ---")
+for rel in site_files:
+    print(f"  {ascii(rel)} ({os.path.getsize(os.path.join(base_dir, rel))} bytes)")
+
+print("\n--- Skipped (not published) ---")
+for name in skipped:
+    print(f"  {ascii(name)}")
+
+if '--dry-run' in sys.argv:
+    print("\nDRY RUN: no zip created, nothing uploaded.")
+    sys.exit(0)
 
 print("\n--- Creating Clean Zip with Linux Forward Slashes ---")
 if os.path.exists(zip_path):
     os.remove(zip_path)
 
 with zipfile.ZipFile(zip_path, 'w', compression=zipfile.ZIP_DEFLATED) as zf:
-    for root, dirs, files in os.walk(base_dir):
-        dirs[:] = [d for d in dirs if d not in ('.git', '__pycache__')]
-        for f in files:
-            if f.endswith('.py') or f.endswith('.zip') or f == '.gitignore':
-                continue
-            full = os.path.join(root, f)
-            rel = os.path.relpath(full, base_dir).replace('\\', '/')
-            # force utf-8 flag on zip entry
-            zinfo = zipfile.ZipInfo(rel)
-            zinfo.compress_type = zipfile.ZIP_DEFLATED
-            zinfo.flag_bits |= 0x800  # UTF-8 flag
-            with open(full, 'rb') as fp:
-                zf.writestr(zinfo, fp.read())
+    for rel in site_files:
+        # force utf-8 flag on zip entry
+        zinfo = zipfile.ZipInfo(rel)
+        zinfo.compress_type = zipfile.ZIP_DEFLATED
+        zinfo.flag_bits |= 0x800  # UTF-8 flag
+        with open(os.path.join(base_dir, rel), 'rb') as fp:
+            zf.writestr(zinfo, fp.read())
 
 print("\n--- Verifying Zip Entries ---")
 with zipfile.ZipFile(zip_path, 'r') as zf:

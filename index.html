@@ -2996,6 +2996,24 @@
     </div>
 </footer>
 
+<!-- EFH Executive Intro Reel Modal -->
+<div id="reelModal" class="reel-modal" role="dialog" aria-modal="true" aria-labelledby="reelModalTitle" aria-hidden="true">
+    <div class="reel-modal-dialog">
+        <div class="reel-modal-header">
+            <div class="reel-modal-title" id="reelModalTitle">
+                <i class="fas fa-film"></i>
+                <span data-i18n="reel_modal_title">العرض التعريفي — م. إدريس فتح الله الهرى</span>
+            </div>
+            <button type="button" id="closeReelBtn" class="reel-modal-close" aria-label="إغلاق">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="reel-video-wrap">
+            <video id="efhReelVideo" controls playsinline preload="none" poster="edrees_portrait_studio.jpg" data-src="media/efh_intro_reel.mp4"></video>
+        </div>
+    </div>
+</div>
+
 <!-- Floating CV Button -->
 <a class="download-fab" href="/edrees_cv_2026" target="_blank" rel="noopener" title="عرض السيرة الذاتية"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></a>
 
@@ -3428,6 +3446,7 @@
             stat_intl: 'دورات دولية',
             stat_local: 'دورات محلية',
             cta_systems: 'استعراض المنظومات الرقمية',
+            cta_reel: 'شاهد العرض التعريفي (1:39)',
             cta_cv: 'عرض السيرة الذاتية',
             cta_contact: 'تواصل معي',
             about_lbl: 'نبذة تعريفية',
@@ -3500,6 +3519,7 @@
             c_phone: 'الهاتف',
             c_email: 'البريد الإلكتروني',
             c_loc: 'الموقع',
+            reel_modal_title: 'العرض التعريفي — م. إدريس فتح الله الهرى',
             footer_p: '© 2026 م. إدريس فتح الله الهرى — جميع الحقوق محفوظة'
         },
         en: {
@@ -3520,6 +3540,7 @@
             stat_intl: 'International Courses',
             stat_local: 'Local Courses',
             cta_systems: 'Explore Digital Systems',
+            cta_reel: 'Watch Intro Reel (1:39)',
             cta_cv: 'View Full CV (PDF)',
             cta_contact: 'Contact Me',
             about_lbl: 'Introduction',
@@ -3592,6 +3613,7 @@
             c_phone: 'Phone',
             c_email: 'Email',
             c_loc: 'Location',
+            reel_modal_title: 'Intro Reel — Eng. Edrees F. Elhery',
             footer_p: '© 2026 Eng. Edrees F. Elhery — All Rights Reserved'
         }
     };
@@ -3632,23 +3654,6 @@
 })();
 </script>
 
-<!-- EFH Executive Intro Reel Modal -->
-<div id="reelModal" class="reel-modal" role="dialog" aria-modal="true" aria-labelledby="reelModalTitle" aria-hidden="true">
-    <div class="reel-modal-dialog">
-        <div class="reel-modal-header">
-            <div class="reel-modal-title" id="reelModalTitle">
-                <i class="fas fa-film"></i>
-                <span data-i18n="reel_modal_title">العرض التعريفي — م. إدريس فتح الله الهرى</span>
-            </div>
-            <button type="button" id="closeReelBtn" class="reel-modal-close" aria-label="إغلاق">
-                <i class="fas fa-times"></i>
-            </button>
-        </div>
-        <div class="reel-video-wrap">
-            <video id="efhReelVideo" controls playsinline preload="none" poster="edrees_portrait_studio.jpg" data-src="media/efh_intro_reel.mp4"></video>
-        </div>
-    </div>
-</div>
 <script>
 (function() {
     const openBtn = document.getElementById('openReelBtn');
