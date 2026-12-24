@@ -360,6 +360,13 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
     .brand img { width: 48px; }
     .period b { font-size: 15px; }
 }
+/* Back to the top: in the corner across from the text, once the first screen is behind */
+.to-top { position: fixed; inset-inline-end: 24px; bottom: calc(24px + env(safe-area-inset-bottom)); z-index: 4; display: grid; place-items: center; width: 52px; height: 52px; padding: 0; border: 0; background: var(--ember); color: #24272B; box-shadow: 0 6px 18px rgba(0, 0, 0, .28); }
+.to-top:hover { background: #AD400A; color: #FFFFFF; }
+.to-top:focus-visible { outline-color: var(--ink); }
+@media (min-width: 621px) { .contact { padding-bottom: 92px; } }   /* the last line stays clear of the button */
+@media (max-width: 860px) { .to-top { inset-inline-end: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); } }
+
 @media (prefers-reduced-motion: no-preference) {
     html { scroll-behavior: smooth; }
 }
@@ -626,6 +633,10 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
     </div>
 </footer>
 
+<button type="button" class="to-top" id="to-top" aria-label="العودة إلى أعلى الصفحة" data-i18n-aria-label="to_top" hidden>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>
+</button>
+
 <dialog id="system-window" aria-labelledby="win-name">
     <div class="win-head">
         <img class="icon" id="win-icon" alt="" width="88" height="88">
@@ -782,6 +793,7 @@ const EN = {
     "theme_label": "Switch between light and dark",
     "lang": "عربي",
     "menu": "Menu",
+    "to_top": "Back to the top of the page",
     "headline": "I measure the unseen.<br>I document the measured.",
     "intro": "Radiation measurements engineer, and designer of systems that support digital transformation in laboratories and radiation control.",
     "cta_systems": "See the achievements",
@@ -1328,6 +1340,13 @@ $('detector-btn').addEventListener('click', async () => {
     }
 });
 detector.addEventListener('close', () => { if (model) model.stop(); });
+// ===== Back to the top =====
+new IntersectionObserver((seen) => { $('to-top').hidden = seen[seen.length - 1].isIntersecting; }).observe($('hero'));
+$('to-top').addEventListener('click', () => {
+    scrollTo({ top: 0 });
+    document.querySelector('.nav a').focus({ preventScroll: true });   // the button goes away, so the keyboard needs a new place
+});
+
 $('detector-open').addEventListener('click', () => { if (model) setInside(true); });
 $('detector-shut').addEventListener('click', () => setInside(false));
 $('detector-whole').addEventListener('click', () => { model.pick(null); $('detector-stage').querySelector('canvas').focus({ preventScroll: true }); });
