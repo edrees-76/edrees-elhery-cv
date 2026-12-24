@@ -10,6 +10,8 @@ zip_path = r'D:\edrees-elhery-cv.zip'
 # Only these are published. Anything else in the project folder stays local.
 # When the site gets a new asset folder (e.g. css/), add it to SITE_DIRS.
 SITE_DIRS = ('assets', 'logo', 'media')
+# The pages use only this file of logo/. The original logos stay local (the old CVs in archive/ use them).
+LOGO_FILES = ('efh_favicon.png',)
 SITE_ROOT_EXTENSIONS = ('.html', '.jpg', '.jpeg', '.png', '.ico', '.svg', '.webp')
 
 
@@ -21,6 +23,9 @@ def collect_site_files():
         if os.path.isdir(full) and name in SITE_DIRS:
             for root, dirs, files in os.walk(full):
                 for f in files:
+                    if name == 'logo' and f not in LOGO_FILES:
+                        skipped.append('logo/' + f)
+                        continue
                     rel = os.path.relpath(os.path.join(root, f), base_dir)
                     included.append(rel.replace('\\', '/'))
         elif os.path.isfile(full) and name.lower().endswith(SITE_ROOT_EXTENSIONS):

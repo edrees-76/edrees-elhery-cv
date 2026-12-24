@@ -156,17 +156,17 @@ function build() {
         { part: 'dewar', ...STEEL, rough: .3, cut: EMBER, shape: lathe([[0, 4], [17, 4, 2.4], [17, 38, 8], [9, 45.6, 6], [3.6, 47.6, .8], [3.6, 60.2], [3.2, 60.2], [3.2, 47.3, .7], [8.8, 45.2, 5.8], [16.6, 37.7, 7.8], [16.6, 4.4, 2.1], [0, 4.4]]) },
         { part: 'dewar', ...PAINT, cut: EMBER, shape: lathe([[3.2, 59.8], [4.8, 59.8, .15], [4.8, 60.9, .15], [3.2, 60.9]]) },
         ...[-1, 1].map((s) => ({ part: 'dewar', ...PAINT, shape: tube([[14.6 * s, 46.8, -4.4], [17.6 * s, 50.6, -4.3], [18.9 * s, 52.1, -2.6], [18.9 * s, 52.1, 2.6], [17.6 * s, 50.6, 4.3], [14.6 * s, 46.8, 4.4]], .8) })),
-        { part: 'nitrogen', color: [.30, .62, .86], metal: 0, rough: .12, cut: [.36, .68, .90], glow: .10, shape: lathe([[0, 4.45], [16.55, 4.45, 2.05], [16.55, 27], [1.65, 27], [1.65, 6.1], [0, 6.1]]) },
+        { part: 'nitrogen', color: [.30, .62, .86], metal: 0, rough: .12, cut: [.36, .68, .90], glow: .10, shape: lathe([[0, 4.45], [16.55, 4.45, 2.05], [16.55, 27], [1.65, 27], [1.65, 8.1], [.95, 8.1], [.95, 5.3], [0, 5.3]]) },
         // Molecular sieve: on the inner flask and around the foot of the cold finger, both in vacuum
         { part: 'sieve', ...SIEVE, shape: lathe([[16.75, 40.4], [16.2, 41.9, 1.5], [9.2, 46.4, 6], [5, 47.9], [5, 47.15], [9, 45.7, 6], [15.9, 41.1, 1.5]]) },
-        { part: 'sieve', ...SIEVE, shape: lathe([[.92, 8], [1.42, 8], [1.42, 23], [.92, 23]], 48) },
+        { part: 'sieve', ...SIEVE, shape: lathe([[.92, 8.8], [1.42, 8.8], [1.42, 23], [.92, 23]], 48) },
         // Transfer collar with its two fill and vent tubes
         { part: 'collar', color: [.80, .20, .05], metal: 0, rough: .4, cut: [.50, .12, .03], shape: lathe([[1.65, 60.9], [4.7, 60.9, .2], [4.7, 63.3, .2], [1.65, 63.3]]) },
         { part: 'collar', ...BLACK, cut: [.10, .105, .11], shape: lathe([[1.65, 63.3], [4.5, 63.3], [4.5, 64.5, .25], [1.65, 64.5]]) },
         ...[-1, 1].map((s) => ({ part: 'collar', ...ALU, shape: tube([[8.2 * s, 62.1, 0], [5.4 * s, 62.1, 0], [3.1 * s, 62, 0], [2.5 * s, 61.2, 0], [2.45 * s, 58, 0], [2.45 * s, 46, 0]], .5) })),
-        // Dipstick: a steel vacuum tube with the copper cold finger inside it
-        { part: 'finger', ...STEEL, cut: EMBER, shape: lathe([[0, 6.15], [1.6, 6.15, .4], [1.6, 78.3], [1.45, 78.3], [1.45, 6.35, .3], [0, 6.35]], 64) },
-        { part: 'finger', ...COPPER, whole: true, shape: lathe([[0, 6.7], [.9, 6.7, .2], [.9, 80.6], [1.7, 80.6, .1], [1.7, 81.3], [0, 81.3]], 48) },
+        // Dipstick: a steel vacuum tube. The copper cold finger comes out of its foot into the nitrogen
+        { part: 'finger', ...STEEL, cut: EMBER, shape: lathe([[.9, 8.2], [1.6, 8.2, .4], [1.6, 78.3], [1.45, 78.3], [1.45, 8.5, .3], [.9, 8.5]], 64) },
+        { part: 'finger', ...COPPER, whole: true, shape: lathe([[0, 5.4], [.9, 5.4, .2], [.9, 80.6], [1.7, 80.6, .1], [1.7, 81.3], [0, 81.3]], 48) },
         // Preamplifier housing: same width as the end cap, electronics around the tube, cables out of the bottom
         { part: 'preamp', ...ALU, rough: .46, cut: EMBER, shape: lathe([[1.65, 66.4], [3.95, 66.4, .15], [3.95, 78.3], [3.75, 78.3], [3.75, 66.7], [1.65, 66.7]]) },
         { part: 'preamp', color: [.03, .20, .12], metal: 0, rough: .4, shape: block(2.55, 222, 67.6, 77, 1.7, .16) },
@@ -177,11 +177,12 @@ function build() {
         { part: 'endcap', ...ALU, cut: EMBER, shape: lathe([[1.6, 78.3], [4, 78.3, .1], [4, 79.3, .1], [1.6, 79.3]]) },
         { part: 'endcap', ...ALU, cut: EMBER, shape: lathe([[3.6, 79.3], [3.8, 79.3], [3.8, 90.6, .4], [3.1, 90.6], [3.1, 90.4], [3.6, 90.4, .2]]) },
         { part: 'window', ...ALU, rough: .75, color: [.70, .72, .75], cut: EMBER, shape: lathe([[0, 90.4], [3.08, 90.4], [3.08, 90.5], [0, 90.5]]) },
-        // Crystal in its cup, on the cold finger
+        // Crystal in its cup, on the cold finger. The bore stops 9 mm below the front face,
+        // and the contact pin fills it near the open end
         { part: 'holder', ...ALU, rough: .5, cut: [.80, .78, .72], shape: lathe([[0, 81.3], [1.4, 81.3], [1.4, 82.6], [3.05, 82.6, .15], [3.05, 88.9], [2.88, 88.9], [2.88, 83.1], [0, 83.1]]) },
         { part: 'holder', color: [.85, .84, .80], metal: 0, rough: .6, cut: [.92, .91, .88], shape: lathe([[.6, 83.1], [2.86, 83.1], [2.86, 83.9], [.6, 83.9]]) },
-        { part: 'crystal', color: [.50, .54, .62], metal: 1, rough: .16, cut: [.44, .49, .60], shape: lathe([[.5, 83.92], [2.84, 83.92, .12], [2.84, 89.7, .7], [0, 89.7], [0, 88], [.5, 88, .4]]) },
-        { part: 'contact', ...GOLD, whole: true, shape: lathe([[0, 83.2], [.2, 83.2], [.2, 85], [.38, 85.3], [.38, 87.6, .25], [0, 87.8]], 32) },
+        { part: 'crystal', color: [.50, .54, .62], metal: 1, rough: .16, cut: [.44, .49, .60], shape: lathe([[.5, 83.92], [2.84, 83.92, .12], [2.84, 89.7, .7], [0, 89.7], [0, 88.8], [.5, 88.8, .4]]) },
+        { part: 'contact', ...GOLD, whole: true, shape: lathe([[0, 83.2], [.2, 83.2], [.2, 84.5], [.5, 84.9, .1], [.5, 86.6, .2], [0, 87.3]], 32) },
         { part: 'contact', ...GOLD, inner: true, shape: tube([[0, 83.4, .15], [.8, 83.3, 1.3], [1.6, 82.3, 2], [1.9, 81.2, 1.9], [2.2, 79.2, 1.7]], .07, 10) },
         ...[[2.75, 38], [2.75, 142], [2.75, 210], [2.75, 330]].map(([radius, deg]) => ({ part: 'endcap', ...GOLD, shape: tube([polar(radius, deg, 77.7), polar(radius, deg, 80)], .13, 10, 1) })),
     ];
@@ -195,7 +196,7 @@ const NAMES = {
     collar: { side: -1, y: 62.2, r: 4.4 },
     dewar: { side: 1, y: 30, r: 20 },
     crystal: { side: 1, at: polar(1.8, 30, 88) },
-    contact: { side: -1, at: [0, 86.8, .4] },
+    contact: { side: -1, at: [0, 85.8, .5] },
     holder: { side: 1, at: polar(2.2, 30, 82.8) },
     finger: { side: -1, at: [0, 45, .9] },
     nitrogen: { side: 1, at: polar(9, 30, 16) },
