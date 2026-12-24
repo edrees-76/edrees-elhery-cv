@@ -12,6 +12,8 @@ zip_path = r'D:\edrees-elhery-cv.zip'
 SITE_DIRS = ('assets', 'logo', 'media')
 # The pages use only this file of logo/. The original logos stay local (the old CVs in archive/ use them).
 LOGO_FILES = ('efh_favicon.png',)
+# Inside those folders only these types are published, so a stray data file or document stays local.
+SITE_DIR_EXTENSIONS = ('.webp', '.svg', '.jpg', '.jpeg', '.png', '.ico', '.js', '.css', '.mp4', '.woff2')
 SITE_ROOT_EXTENSIONS = ('.html', '.jpg', '.jpeg', '.png', '.ico', '.svg', '.webp')
 
 
@@ -27,6 +29,9 @@ def collect_site_files():
                         skipped.append('logo/' + f)
                         continue
                     rel = os.path.relpath(os.path.join(root, f), base_dir)
+                    if not f.lower().endswith(SITE_DIR_EXTENSIONS):
+                        skipped.append(rel.replace('\\', '/'))
+                        continue
                     included.append(rel.replace('\\', '/'))
         elif os.path.isfile(full) and name.lower().endswith(SITE_ROOT_EXTENSIONS):
             included.append(name)

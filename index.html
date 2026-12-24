@@ -714,7 +714,7 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
                     <li data-i18n="skill_2_0">القيادة الاستراتيجية واتخاذ القرار</li>
                     <li data-i18n="skill_2_1">إدارة التحول الرقمي والتغيير</li>
                     <li data-i18n="skill_2_2">التوجيه والتدريب ونقل المعرفة</li>
-                    <li data-i18n="skill_2_3">حل المشكلات المعقدة</li>
+                    <li data-i18n="skill_2_3">إدارة الفرق المخبرية</li>
                     <li data-i18n="skill_2_4">التواصل المؤسسي</li>
                 </ul>
             </section>
@@ -900,7 +900,7 @@ const EN = {
     "skill_2_0": "Strategic leadership and decision making",
     "skill_2_1": "Digital transformation and change management",
     "skill_2_2": "Mentoring, training and knowledge transfer",
-    "skill_2_3": "Solving complex problems",
+    "skill_2_3": "Laboratory team management",
     "skill_2_4": "Institutional communication",
     "skip": "Skip to the content",
     "nav_works": "Achievements",
@@ -926,7 +926,7 @@ const EN = {
     "peak_next": "Next peak",
     "spectrum_note": "A multi-isotope calibration spectrum, showing only the named peaks, drawn as widened Gaussians for clarity. Touch a peak to read it.",
     "trust_1": "Head of the Radiological Analysis and Measurements Laboratory",
-    "trust_2": "24+ years in radiation measurement",
+    "trust_2": "24+ years in radiation measurement and monitoring",
     "trust_3": "Chair of the Subcommittee on Radiation Monitoring and Measurements, Prime Minister’s <span class=\"number\">Decree 121-2024</span>",
     "systems_title": "Digital achievements from the heart of radiation expertise",
     "systems_intro": "Seven systems and a training website that I designed and implemented. Select any of them to see the problem it solved and what it offers.",
@@ -934,7 +934,7 @@ const EN = {
     "periods_label": "Choose a period",
     "job_events": "During these years",
     "training_title": "I teach what I practise",
-    "training_intro": "I wrote and delivered a documentation course for radiological analysis laboratories to qualify technical staff, following ISO/IEC 17025 and the Libyan standard LNS 1106:2024, with an interactive web platform.",
+    "training_intro": "I wrote and delivered a training course on the document cycle of a radiological analysis laboratory, from sample intake to certificate, to qualify technical staff, following ISO/IEC 17025 and the Libyan standard LNS 1106:2024, with an interactive web platform.",
     "training_cta": "Open the course platform",
     "courses_title": "Courses and workshops I attended",
     "courses_more": "Show all courses",
@@ -1097,7 +1097,7 @@ const CAREER = [
             "years": "2025 – present",
             "events": [
                 [2026, "Seven digital systems and an interactive training website"],
-                [2026, "Author and instructor of the documentation course for radiological analysis laboratories"]
+                [2026, "Author and instructor of the course on the document cycle of a radiological analysis laboratory"]
             ]
         }
     }
@@ -1235,7 +1235,7 @@ const SYSTEMS = {
     },
     "sources": {
         "icon": "assets/icons/sources.webp",
-        "shot": { "ar": "لوحة المتابعة", "en": "Overview dashboard", "size": [1518, 606], "own": true },
+        "shot": { "ar": "مكتبة النظائر المرجعية", "en": "Isotope reference library", "size": [1518, 613], "own": true, "live": true },
         "ar": {
             "name": "منظومة مصادر",
             "kind": "تطبيق سطح المكتب",
@@ -1394,7 +1394,7 @@ function openSystem(key) {
 }
 function openFromAddress() {
     const key = location.hash.slice(1);
-    if (Object.hasOwn(SYSTEMS, key)) openSystem(key);
+    if (Object.prototype.hasOwnProperty.call(SYSTEMS, key)) openSystem(key);
 }
 all('.system').forEach((b) => b.addEventListener('click', () => openSystem(b.dataset.system)));
 win.addEventListener('close', () => {
@@ -1645,7 +1645,7 @@ addEventListener('touchstart', () => {}, { passive: true });
     new ResizeObserver(draw).observe(svg);
     // The first time it is in view, the hump separates by itself
     const first = new IntersectionObserver((views) => {
-        if (!views.at(-1).isIntersecting) { clearTimeout(waiting); return; }
+        if (!views[views.length - 1].isIntersecting) { clearTimeout(waiting); return; }
         waiting = setTimeout(() => { first.disconnect(); if (!touched) show('hpge'); }, still ? 0 : 1100);
     }, { threshold: .7 });
     first.observe(svg);
@@ -1685,7 +1685,7 @@ function drawInDepth(svg) {
     const paint = () => {
         const tone = tones[root.dataset.theme] || tones.light, scale = Math.max(.6, Math.min(1, width / 1000));
         const dx = now.x * scale, dy = -now.y * scale, layers = Math.max(5, Math.ceil(Math.hypot(dx, dy) * .8));
-        const body = paths.at(-1), peaks = paths.slice(0, -1);
+        const body = paths[paths.length - 1], peaks = paths.slice(0, -1);
         ctx.clearRect(0, 0, width, height + HEAD);
         ctx.lineJoin = 'round';
         ctx.lineWidth = 1.3;
