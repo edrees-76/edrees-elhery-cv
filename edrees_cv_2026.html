@@ -80,7 +80,7 @@ a { color: inherit; }
 .disc-base { background: radial-gradient(circle at 50% 30%, #7B8188 0%, #43484E 46%, #1B1E21 100%); }
 .disc-rim { border: 1.2mm solid var(--ember); -webkit-mask-image: linear-gradient(to bottom, transparent 58%, #000 76%); mask-image: linear-gradient(to bottom, transparent 58%, #000 76%); }
 .spectrum { width: calc(100% + 30mm); height: 15mm; margin: 3mm -15mm 0; border-bottom: .6mm solid var(--ink); }
-.contact { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2em 1.2em; padding: .75em 0; border-bottom: 1px solid var(--line); font-weight: 500; }
+.contact { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; justify-items: start; gap: .2em 1.2em; padding: .75em 0; border-bottom: 1px solid var(--line); font-weight: 500; }
 .contact a { text-decoration: none; }
 .contact a:hover { color: var(--accent); }
 
@@ -131,7 +131,7 @@ th:nth-child(3), td:nth-child(3) { width: 12%; }
     .portrait { width: min(64vw, 250px); }
     .disc-rim { border-width: 8px; }
     .spectrum { width: calc(100% + 40px); height: 72px; margin: 4px -20px 0; }
-    .contact { flex-direction: column; padding: 10px 0; font-size: 17px; }
+    .contact { display: flex; flex-direction: column; align-items: flex-start; padding: 10px 0; font-size: 17px; }
     .contact a { display: inline-flex; align-items: center; min-height: 44px; }
     .contact span { padding: 8px 0; }
     .jobs li { grid-template-columns: 1fr; padding: 14px 0; }
@@ -180,9 +180,10 @@ th:nth-child(3), td:nth-child(3) { width: 12%; }
         <img class="spectrum" src="assets/spectrum-light.svg" alt="">
         <address class="contact" style="font-style: normal">
             <a dir="ltr" href="mailto:edreeselhery@gmail.com">edreeselhery@gmail.com</a>
+            <a dir="ltr" href="https://www.linkedin.com/in/edrees-elhery/" target="_blank" rel="noopener">linkedin.com/in/edrees-elhery</a>
+            <a dir="ltr" href="https://edrees-elhery-cv.netlify.app/">edrees-elhery-cv.netlify.app</a>
             <a dir="ltr" href="tel:+218925126355">+218 92 512 6355</a>
             <a dir="ltr" href="tel:+218917730110">+218 91 773 0110</a>
-            <a dir="ltr" href="https://edrees-elhery-cv.netlify.app/">edrees-elhery-cv.netlify.app</a>
             <span>بنغازي، ليبيا</span>
         </address>
     </header>
@@ -193,10 +194,10 @@ th:nth-child(3), td:nth-child(3) { width: 12%; }
     <section>
         <h2>المسار المهني</h2>
         <ol class="jobs">
-            <li><time>2025 – الآن</time><div><h3>رئيس مختبر التحاليل والقياسات الإشعاعية</h3><p>مركز القياسات الإشعاعية والتدريب، بنغازي</p></div></li>
-            <li><time>2023 – 2025</time><div><h3>مدير مركز القياسات الإشعاعية</h3><p>مؤسسة الطاقة الذرية، بنغازي</p></div></li>
-            <li><time>2020 – 2023</time><div><h3>مدير إدارة القياسات الإشعاعية</h3><p>مؤسسة الطاقة الذرية، بنغازي</p></div></li>
-            <li><time>2002 – 2020</time><div><h3>مهندس قياسات إشعاعية</h3><p>مكتب بنغازي للقياسات الإشعاعية</p></div></li>
+            <li><time>2025 – الآن</time><div><h3>رئيس مختبر التحاليل والقياسات الإشعاعية – بنغازي</h3><p>مركز القياسات الإشعاعية والتدريب، مؤسسة الطاقة الذرية</p></div></li>
+            <li><time>2023 – 2025</time><div><h3>مدير مركز القياسات والتطبيقات الإشعاعية والتدريب</h3><p>مؤسسة الطاقة الذرية</p></div></li>
+            <li><time>2021 – 2023</time><div><h3>مدير إدارة القياسات الإشعاعية</h3><p>مؤسسة الطاقة الذرية، بنغازي</p></div></li>
+            <li><time>2002 – 2021</time><div><h3>مهندس قياسات إشعاعية</h3><p>مكتب بنغازي للقياسات الإشعاعية</p></div></li>
         </ol>
     </section>
     <section>
@@ -278,9 +279,10 @@ th:nth-child(3), td:nth-child(3) { width: 12%; }
         <img class="spectrum" src="assets/spectrum-light.svg" alt="">
         <address class="contact" style="font-style: normal">
             <a dir="ltr" href="mailto:edreeselhery@gmail.com">edreeselhery@gmail.com</a>
+            <a dir="ltr" href="https://www.linkedin.com/in/edrees-elhery/" target="_blank" rel="noopener">linkedin.com/in/edrees-elhery</a>
+            <a dir="ltr" href="https://edrees-elhery-cv.netlify.app/">edrees-elhery-cv.netlify.app</a>
             <a dir="ltr" href="tel:+218925126355">+218 92 512 6355</a>
             <a dir="ltr" href="tel:+218917730110">+218 91 773 0110</a>
-            <a dir="ltr" href="https://edrees-elhery-cv.netlify.app/">edrees-elhery-cv.netlify.app</a>
             <span>Benghazi, Libya</span>
         </address>
     </header>
@@ -291,10 +293,10 @@ th:nth-child(3), td:nth-child(3) { width: 12%; }
     <section>
         <h2>Career</h2>
         <ol class="jobs">
-            <li><time>2025 – present</time><div><h3>Head of the Radiological Analysis and Measurements Laboratory</h3><p>Radiation Measurements and Training Center, Benghazi</p></div></li>
-            <li><time>2023 – 2025</time><div><h3>Director, Radiation Measurements Center</h3><p>Atomic Energy Establishment, Benghazi</p></div></li>
-            <li><time>2020 – 2023</time><div><h3>Director, Radiation Measurements Department</h3><p>Atomic Energy Establishment, Benghazi</p></div></li>
-            <li><time>2002 – 2020</time><div><h3>Radiation Measurements Engineer</h3><p>Benghazi Office for Radiation Measurements</p></div></li>
+            <li><time>2025 – present</time><div><h3>Head of the Radiological Analysis and Measurements Laboratory, Benghazi</h3><p>Radiation Measurements and Training Center, Atomic Energy Establishment</p></div></li>
+            <li><time>2023 – 2025</time><div><h3>Director, Radiation Measurements, Applications and Training Center</h3><p>Atomic Energy Establishment</p></div></li>
+            <li><time>2021 – 2023</time><div><h3>Director, Radiation Measurements Department</h3><p>Atomic Energy Establishment, Benghazi</p></div></li>
+            <li><time>2002 – 2021</time><div><h3>Radiation Measurements Engineer</h3><p>Benghazi Office for Radiation Measurements</p></div></li>
         </ol>
     </section>
     <section>
