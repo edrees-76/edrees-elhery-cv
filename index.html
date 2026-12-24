@@ -161,6 +161,9 @@ a { color: inherit; }
 .training-intro { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 56px; margin-bottom: 56px; }
 .training-intro p { flex: 1 1 520px; max-width: 720px; }
 .training h3 { margin-bottom: 8px; font-family: var(--display); font-size: 24px; font-weight: 600; line-height: 1.5; }
+.detector-intro { display: flex; align-items: center; gap: 24px 48px; margin-bottom: 56px; padding: 8px 0; border-block: 1px solid var(--line); }
+.detector-intro img { flex: none; width: 210px; height: auto; }
+.detector-intro p { max-width: 620px; margin-bottom: 20px; font-size: 18px; line-height: 1.8; color: var(--sub); }
 .courses { width: 100%; border-collapse: collapse; line-height: 1.6; }
 .courses th, .courses td { padding: 14px 0; padding-inline-end: 12px; border-bottom: 1px solid var(--line); text-align: start; }
 .courses tbody tr:last-child > * { border-bottom: 0; }
@@ -221,6 +224,27 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
 .win-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
 .win-actions .btn { min-height: 48px; padding: 0 22px; font-size: 16px; }
 [hidden] { display: none !important; }
+.detector-body { display: grid; grid-template-columns: minmax(0, 1fr) 320px; }
+.detector-stage { position: relative; height: min(660px, calc(100dvh - 120px)); overflow: hidden; background: radial-gradient(circle at 50% 42%, #4A5057 0%, #2A2E33 52%, #1B1E21 100%); direction: ltr; }
+/* No 3D in this browser: a still picture instead */
+.detector-stage.flat { background: url(assets/detector.webp) center / contain no-repeat, #2A2E33; }
+.detector-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; }
+.detector-stage canvas:active { cursor: grabbing; }
+.detector-stage canvas:focus-visible { outline-offset: -4px; }
+.detector-stage svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.detector-stage path { fill: none; stroke: #C3C7CA; stroke-width: 1.2; }
+.detector-stage path.on { stroke: var(--ember-light); stroke-width: 2; }
+.detector-stage button { position: absolute; left: 0; top: 0; min-height: 44px; padding: 0 12px; border: 1px solid #6B7178; background: rgba(27, 30, 33, .86); color: #FFFFFF; font-size: 16px; white-space: nowrap; }
+.detector-stage button:hover { border-color: var(--ember-light); color: var(--ember-light); }
+.detector-stage button[aria-pressed="true"] { border-color: var(--ember); background: var(--ember); color: #24272B; font-weight: 600; }
+.detector-stage .away { opacity: .5; }
+.detector-side { display: flex; flex-direction: column; gap: 24px; padding: 28px; }
+.detector-tools { display: grid; gap: 10px; }
+.detector-tools .btn { min-height: 48px; padding: 0 18px; font-size: 17px; }
+.detector-note { flex: 1; }
+.detector-note h3 { margin-bottom: 6px; font-family: var(--display); font-size: 21px; font-weight: 600; line-height: 1.5; color: var(--accent); }
+.detector-note p { font-size: 18px; line-height: 1.8; }
+.detector-side small { font-size: 15px; line-height: 1.6; color: var(--sub); }
 .reel { width: min(1100px, calc(100vw - 32px)); background: #1B1E21; overflow: hidden; }
 .reel .win-head { padding: 14px 20px; }
 .reel h2 { font-size: 19px; }
@@ -263,6 +287,23 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
     .win-body li { padding: 6px 0; line-height: 1.55; }
     .win-actions { margin-top: 12px; }
     .win-actions .btn { flex: 1 1 auto; min-height: 44px; padding: 0 14px; }
+    .detector-body { display: block; }
+    .detector-stage { height: max(260px, calc(100dvh - 366px)); }
+    [lang="en"] .detector-stage { height: max(260px, calc(100dvh - 418px)); }
+    .detector-stage button { padding: 0 9px; font-size: 15px; }
+    .detector-side { gap: 12px; padding: 14px 18px 16px; }
+    .detector-tools { grid-auto-flow: column; grid-auto-columns: 1fr; }
+    .detector-tools .btn { min-height: 44px; padding: 0 8px; font-size: 16px; }
+    .detector-note { min-height: 122px; }
+    .detector-note h3 { margin-bottom: 0; font-size: 18px; }
+    .detector-note p { font-size: 16px; line-height: 1.65; }
+    .detector-side small { font-size: 14px; }
+}
+@media (max-width: 860px) and (max-height: 500px) and (orientation: landscape) {
+    /* A phone on its side: the detector and its text stand side by side */
+    .detector-body { display: grid; grid-template-columns: minmax(0, 1fr) 250px; }
+    .detector-stage, [lang="en"] .detector-stage { height: calc(100dvh - 102px); }
+    .detector-tools { grid-auto-flow: row; }
 }
 @media (max-width: 800px) {
     :root { --gutter: 20px; }
@@ -294,7 +335,12 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
     .courses th, .courses td { padding: 10px 0; padding-inline-end: 10px; }
     .courses:not(.all) tbody tr:nth-child(n+4) { display: none; }
     .courses-more { display: inline-flex; margin-top: 12px; }
-    .training-intro { margin-bottom: 32px; }
+    .training-intro { margin-bottom: 28px; }
+    .detector-intro { gap: 14px; margin-bottom: 32px; padding: 12px 0; }
+    .detector-intro img { width: 104px; }
+    .detector-intro h3 { font-size: 20px; }
+    .detector-intro p { margin-bottom: 12px; font-size: 16px; line-height: 1.65; }
+    .detector-intro .btn { min-height: 48px; padding: 0 16px; font-size: 16px; }
     /* Skills: running text, one paragraph a group */
     .about-row { margin: 20px 0 32px; }
     .about-text p { font-size: 18px; line-height: 1.8; }
@@ -486,6 +532,14 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
             <p class="lead" data-i18n="training_intro">أعددت وقدّمت «الدورة المستندية لمختبر التحاليل الإشعاعية» لتأهيل الكوادر الفنية، وفق ISO/IEC 17025 والمواصفة الليبية م ق ل 1106:2024، ومعها منصة تفاعلية على الويب.</p>
             <a class="btn" href="https://radiological-lab-2026-v2.netlify.app/" target="_blank" rel="noopener" data-i18n="training_cta">افتح منصة الدورة</a>
         </div>
+        <div class="detector-intro">
+            <img src="assets/detector.webp" alt="" width="420" height="720" loading="lazy">
+            <div>
+                <h3 data-i18n="det_title">كاشف HPGe من الداخل</h3>
+                <p data-i18n="det_intro">كاشف الجرمانيوم عالي النقاوة هو الجهاز الذي تُقاس به أطياف أشعة غاما. أدره بيدك، ثم اكشف داخله لترى البلورة وطريقة تبريدها.</p>
+                <button type="button" class="btn btn-line" id="detector-btn" aria-haspopup="dialog" data-i18n="det_open">افتح الكاشف المجسّم</button>
+            </div>
+        </div>
         <h3 data-i18n="courses_title">دورات ومشاركات تلقّيتها</h3>
         <table class="courses">
             <thead><tr><th scope="col" data-i18n="th_course">الدورة</th><th scope="col" data-i18n="th_city">المدينة</th><th scope="col" data-i18n="th_year">السنة</th></tr></thead>
@@ -596,6 +650,49 @@ dialog::backdrop { background: rgba(12, 13, 15, .72); }
     </div>
 </dialog>
 
+<dialog class="detector" id="detector" aria-labelledby="detector-title">
+    <div class="win-head">
+        <div><h2 id="detector-title" data-i18n="det_name">كاشف الجرمانيوم عالي النقاوة (HPGe)</h2></div>
+        <button type="button" class="win-close" data-close aria-label="إغلاق النافذة" data-i18n-aria-label="close"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18"><path d="M3 3L15 15M15 3L3 15" stroke="currentColor" stroke-width="2"/></svg></button>
+    </div>
+    <div class="detector-body">
+        <div class="detector-stage" id="detector-stage">
+            <canvas tabindex="0" role="img" aria-label="نموذج مجسّم لكاشف HPGe رأسي فوق وعاء النيتروجين. استعمل الأسهم لتدويره." data-i18n-aria-label="det_label"></canvas>
+            <svg aria-hidden="true"></svg>
+            <button type="button" data-part="window" aria-pressed="false" hidden data-i18n="part_window">نافذة الدخول</button>
+            <button type="button" data-part="endcap" aria-pressed="false" hidden data-i18n="part_endcap">الغطاء الطرفي</button>
+            <button type="button" data-part="preamp" aria-pressed="false" hidden data-i18n="part_preamp">المضخّم الأولي</button>
+            <button type="button" data-part="dewar" aria-pressed="false" hidden data-i18n="part_dewar">وعاء ديوار</button>
+            <button type="button" data-part="crystal" aria-pressed="false" hidden data-i18n="part_crystal">بلورة الجرمانيوم</button>
+            <button type="button" data-part="contact" aria-pressed="false" hidden data-i18n="part_contact">التلامس المركزي</button>
+            <button type="button" data-part="holder" aria-pressed="false" hidden data-i18n="part_holder">حامل البلورة</button>
+            <button type="button" data-part="finger" aria-pressed="false" hidden data-i18n="part_finger">إصبع التبريد</button>
+            <button type="button" data-part="nitrogen" aria-pressed="false" hidden data-i18n="part_nitrogen">النيتروجين السائل</button>
+        </div>
+        <div class="detector-side">
+            <div class="detector-tools">
+                <button type="button" class="btn" id="detector-open" data-i18n="det_inside">اكشف الداخل</button>
+                <button type="button" class="btn" id="detector-shut" hidden data-i18n="det_outside">أعد الغلاف</button>
+                <button type="button" class="btn btn-line" id="detector-whole" hidden data-i18n="det_whole">الكاشف كاملًا</button>
+            </div>
+            <div class="detector-note" aria-live="polite">
+            <div data-note="hint"><p data-i18n="det_hint">اسحب الكاشف لتدويره، واضغط اسم أي جزء لتعرف عمله.</p></div>
+            <div data-note="failed" hidden><p data-i18n="det_failed">تعذّر العرض المجسّم في هذا المتصفح. جرّب متصفحًا أحدث.</p></div>
+            <div data-note="window" hidden><h3 data-i18n="part_window">نافذة الدخول</h3><p data-i18n="part_window_text">طبقة رقيقة تمرّ منها أشعة غاما إلى البلورة بأقل امتصاص.</p></div>
+            <div data-note="endcap" hidden><h3 data-i18n="part_endcap">الغطاء الطرفي</h3><p data-i18n="part_endcap_text">غلاف من الألمنيوم يحفظ البلورة داخل الفراغ، فلا تصلها حرارة الغرفة.</p></div>
+            <div data-note="preamp" hidden><h3 data-i18n="part_preamp">المضخّم الأولي</h3><p data-i18n="part_preamp_text">يحوّل الشحنة الصغيرة القادمة من البلورة إلى نبضة جهد قابلة للقياس.</p></div>
+            <div data-note="dewar" hidden><h3 data-i18n="part_dewar">وعاء ديوار</h3><p data-i18n="part_dewar_text">وعاء بجدارين بينهما فراغ، يحفظ النيتروجين السائل باردًا.</p></div>
+            <div data-note="crystal" hidden><h3 data-i18n="part_crystal">بلورة الجرمانيوم</h3><p data-i18n="part_crystal_text">تتفاعل فيها أشعة غاما فتولّد شحنة تتناسب مع الطاقة التي تتركها.</p></div>
+            <div data-note="contact" hidden><h3 data-i18n="part_contact">التلامس المركزي</h3><p data-i18n="part_contact_text">يجمع الشحنة من تجويف في وسط البلورة، ومنه تصل إلى المضخّم الأولي.</p></div>
+            <div data-note="holder" hidden><h3 data-i18n="part_holder">حامل البلورة</h3><p data-i18n="part_holder_text">كأس معدني يثبّت البلورة وينقل إليها برودة إصبع التبريد.</p></div>
+            <div data-note="finger" hidden><h3 data-i18n="part_finger">إصبع التبريد</h3><p data-i18n="part_finger_text">قضيب نحاسي ينقل البرودة من النيتروجين السائل إلى البلورة.</p></div>
+            <div data-note="nitrogen" hidden><h3 data-i18n="part_nitrogen">النيتروجين السائل</h3><p data-i18n="part_nitrogen_text">يغلي عند <bdi dir="ltr">−196 °C</bdi>، وتبريد البلورة به يقلّل التشويش الحراري.</p></div>
+            </div>
+            <small data-i18n="det_scale">رسم تعليمي مبسّط لكاشف عام، وليس بمقياس حقيقي.</small>
+        </div>
+    </div>
+</dialog>
+
 <dialog class="reel" id="reel" aria-labelledby="reel-title">
     <div class="win-head">
         <div><h2 id="reel-title" data-i18n="reel_title">العرض التعريفي</h2></div>
@@ -700,6 +797,35 @@ const EN = {
     "training_cta": "Open the course platform",
     "courses_title": "Courses and workshops I attended",
     "courses_more": "Show all courses",
+    "det_title": "Inside an HPGe detector",
+    "det_intro": "A high-purity germanium detector is the instrument that measures gamma-ray spectra. Turn it by hand, then open it up to see the crystal and how it is cooled.",
+    "det_open": "Open the 3D detector",
+    "det_name": "High-purity germanium (HPGe) detector",
+    "det_label": "3D model of a vertical HPGe detector above its nitrogen dewar. Use the arrow keys to turn it.",
+    "det_inside": "Show the inside",
+    "det_outside": "Close the housing",
+    "det_whole": "Whole detector",
+    "det_hint": "Drag the detector to turn it. Press the name of a part to see what it does.",
+    "det_failed": "This browser could not show the 3D view. Try a newer one.",
+    "det_scale": "A simplified teaching drawing of a generic detector, not to scale.",
+    "part_window": "Entrance window",
+    "part_window_text": "A thin layer that lets gamma rays reach the crystal with little absorption.",
+    "part_endcap": "End cap",
+    "part_endcap_text": "An aluminium housing that keeps the crystal in a vacuum, away from the heat of the room.",
+    "part_preamp": "Preamplifier",
+    "part_preamp_text": "Turns the small charge from the crystal into a voltage pulse that can be measured.",
+    "part_dewar": "Dewar",
+    "part_dewar_text": "A flask with two walls and a vacuum between them, which keeps the liquid nitrogen cold.",
+    "part_crystal": "Germanium crystal",
+    "part_crystal_text": "Gamma rays interact here and release a charge in proportion to the energy they leave.",
+    "part_contact": "Central contact",
+    "part_contact_text": "Collects the charge from a bore in the middle of the crystal and passes it to the preamplifier.",
+    "part_holder": "Crystal holder",
+    "part_holder_text": "A metal cup that holds the crystal and brings it the cold from the cold finger.",
+    "part_finger": "Cold finger",
+    "part_finger_text": "A copper rod that carries the cold from the liquid nitrogen up to the crystal.",
+    "part_nitrogen": "Liquid nitrogen",
+    "part_nitrogen_text": "It boils at −196 °C. Cooling the crystal with it reduces thermal noise.",
     "th_course": "Course",
     "th_city": "Place",
     "th_year": "Year",
@@ -1165,6 +1291,37 @@ $('reel-btn').addEventListener('click', () => {
     video.play().catch(() => {});
 });
 reel.addEventListener('close', () => video.pause());
+
+// ===== HPGe detector: its drawing is loaded on the first opening =====
+const detector = $('detector');
+let model = null;
+const showNote = (key) => all('[data-note]').forEach((n) => { n.hidden = n.dataset.note !== key; });
+const setInside = (on) => {
+    model.open(on);
+    $('detector-open').hidden = on;
+    $('detector-shut').hidden = !on;
+    (on ? $('detector-shut') : $('detector-open')).focus();
+};
+$('detector-btn').addEventListener('click', async () => {
+    detector.showModal();
+    try {
+        if (!model) {
+            const { createDetector } = await import('./assets/detector.js');
+            model = model || createDetector($('detector-stage'), {
+                onPick: (part) => { showNote(part || 'hint'); $('detector-whole').hidden = !part; },
+            });
+        }
+        if (detector.open) model.start();
+    } catch (e) {
+        showNote('failed');
+        $('detector-stage').classList.add('flat');
+        $('detector-open').hidden = true;
+    }
+});
+detector.addEventListener('close', () => { if (model) model.stop(); });
+$('detector-open').addEventListener('click', () => { if (model) setInside(true); });
+$('detector-shut').addEventListener('click', () => setInside(false));
+$('detector-whole').addEventListener('click', () => { model.pick(null); $('detector-stage').querySelector('canvas').focus({ preventScroll: true }); });
 
 all('dialog').forEach((d) => {
     d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
